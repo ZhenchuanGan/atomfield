@@ -1,0 +1,95 @@
+{
+  "seed": 1,
+  "atomfield_reference_seed": 43,
+  "train": 256,
+  "validation": 32,
+  "cutoff_A": 3.0,
+  "source_sha256": "3f263a63c75931a37043cab62ac5b187a5b8fac989e7ca5cdc92da4d8863baf3",
+  "parameters": 10423626,
+  "atomfield_validation": {
+    "energy_mae_eV": 0.08252546017342866,
+    "force_mae_eV_A": 0.2113585262647659
+  },
+  "budgets_s": [
+    90,
+    160,
+    168.73464759159833
+  ],
+  "validation_curve": [
+    {
+      "epoch": 1,
+      "updates": 64,
+      "wall_s": 12.845670791342854,
+      "val_loss": 763.3067855834961,
+      "energy_mae_eV": 0.3470690507403585,
+      "force_mae_eV_A": 0.91874635575113
+    },
+    {
+      "epoch": 2,
+      "updates": 128,
+      "wall_s": 24.17183243483305,
+      "val_loss": 759.5818481445312,
+      "energy_mae_eV": 0.3630558489288256,
+      "force_mae_eV_A": 0.9160480095429685
+    },
+    {
+      "epoch": 3,
+      "updates": 192,
+      "wall_s": 35.53316284250468,
+      "val_loss": 753.6051254272461,
+      "energy_mae_eV": 0.43333809466255496,
+      "force_mae_eV_A": 0.9109895925894371
+    },
+    {
+      "epoch": 4,
+      "updates": 256,
+      "wall_s": 46.87087381724268,
+      "val_loss": 746.5319900512695,
+      "energy_mae_eV": 0.5280623244205992,
+      "force_mae_eV_A": 0.9047217832175715
+    },
+    {
+      "epoch": 5,
+      "updates": 320,
+      "wall_s": 58.48978698439896,
+      "val_loss": 738.3694686889648,
+      "energy_mae_eV": 0.6287198410750644,
+      "force_mae_eV_A": 0.8973901104904314
+    },
+    {
+      "epoch": 6,
+      "updates": 384,
+      "wall_s": 71.82779679726809,
+      "val_loss": 728.9849166870117,
+      "energy_mae_eV": 0.7342302055765617,
+      "force_mae_eV_A": 0.8887477043477908
+    }
+  ],
+  "at_budget": {
+    "90": {
+      "epoch": 6,
+      "updates": 384,
+      "wall_s": 71.82779679726809,
+      "val_loss": 728.9849166870117,
+      "energy_mae_eV": 0.7342302055765617,
+      "force_mae_eV_A": 0.8887477043477908
+    },
+    "160": {
+      "epoch": 6,
+      "updates": 384,
+      "wall_s": 71.82779679726809,
+      "val_loss": 728.9849166870117,
+      "energy_mae_eV": 0.7342302055765617,
+      "force_mae_eV_A": 0.8887477043477908
+    },
+    "168.73464759159833": {
+      "epoch": 6,
+      "updates": 384,
+      "wall_s": 71.82779679726809,
+      "val_loss": 728.9849166870117,
+      "energy_mae_eV": 0.7342302055765617,
+      "force_mae_eV_A": 0.8887477043477908
+    }
+  },
+  "best_rule": "Lowest 0.05 energy MSE + 0.95 all-component force MSE among completed validations in budget"
+}

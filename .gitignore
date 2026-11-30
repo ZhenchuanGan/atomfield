@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.tmp
+*.tmp.*
+/results/**/*.lock
+
+# Downloaded full datasets, installed packages and third-party checkouts.
+/data/freecg_paper/
+/data/qm9_properties.npz
+
+# Large generated weights, Jacobians and feature archives.
+/results/**/*.pt
+/results/**/*.npy
+/results/freecg_paper/**/*.npz
+/results/qm9_readout_diagnosis/**/*.npz
+/results/large_quadratic/**/*.npz
+/results/md22_field_probe/**/*.npz
+
+# Small reference models, source indices, and the complete locked C16 experiment.
+!/results/field.pt
+!/results/nequip.pt
+!/results/freecg_paper/rMD17/aspirin/splits.npz
+!/results/freecg_paper/rMD17/aspirin/paired_c16_4A_varpro/seed*/*.pt
+!/results/freecg_paper/rMD17/aspirin/paired_c16_4A_varpro/seed*/*.npy
+!/results/freecg_paper/rMD17/aspirin/paired_c16_4A_varpro/seed*/*.npz

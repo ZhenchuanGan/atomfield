@@ -1,0 +1,15 @@
+recentered inner design and QR done at 23.5s
+recentered selected 1e-22, inner holdout {'energy_mae_eV': 0.01694595461715072, 'force_mae_eV_A': 0.044081641832918635, 'joint_loss_kcal': 2.03600342601658}
+recentered_training_selected: validation {'energy_mae_eV': 0.013670701021553537, 'force_mae_eV_A': 0.04107604419747995, 'joint_loss_kcal': 1.6385108775928792}, max |w|=2.66e+06
+recentered_anchor_1e-12: validation {'energy_mae_eV': 0.027938545226783754, 'force_mae_eV_A': 0.08931026781548128, 'joint_loss_kcal': 8.276389772504768}, max |w|=777.2
+Total 84.9s
+torch.float32 30/150 frames, 2.5s
+torch.float32 60/150 frames, 4.8s
+torch.float32 90/150 frames, 7.1s
+torch.float32 120/150 frames, 9.3s
+torch.float32 150/150 frames, 11.6s
+recentered training-only FP32 choice 1e-15 {'energy_mae_eV': 0.07767897126262104, 'force_mae_eV_A': 0.06292258205877925, 'joint_loss_kcal': 4.1116912070567855}
+torch.float32 30/50 frames, 0.4s
+torch.float32 50/50 frames, 0.7s
+torch.float64 30/50 frames, 0.8s
+torch.float64 50/50 frames, 1.3s

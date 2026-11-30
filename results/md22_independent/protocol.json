@@ -1,0 +1,22 @@
+{
+  "panel": "ala3_temporal_256",
+  "subset_sha256": "852c7f0254e1a9c9d1408e6cd8858a1755a290eb3f1ff0a18a99803e1ace3bd7",
+  "variants": ["full", "spherical"],
+  "seeds": [43, 44, 45],
+  "splits": {"train": 256, "val": 32, "test": 64},
+  "time_windows": {"train": [0.56, 0.64], "val": [0.76, 0.78], "test": [0.80, 0.84]},
+  "frame_selection": "Sample nearest to each equal-duration bin midpoint by native trajectory frame ID. These windows are in gaps of both previous Ala3 panels. No label-based selection.",
+  "cutoff_A": 3.0,
+  "field": "Two interactions, four scalar channels, shared fixed input sigma 0.6 angstrom; all field parameters start identically within seed. The spherical variant averages every sender's layer-one field over directions at each radius before applying layer two.",
+  "readout": "Four linear and ten quadratic coefficients for each element, plus one molecular offset. At each candidate use full-train, column-scaled float64 rank-revealing least squares on standardized joint energy and Cartesian-force squared error.",
+  "adam_lr": 0.003,
+  "outer_updates": 8,
+  "outer_objective": "One full-batch Adam update on profiled training loss using the optimal readout for the current field; all 256 training geometries contribute.",
+  "selection": "Minimize validation energy MAE divided by train energy standard deviation plus validation force MAE divided by train force RMS over steps 0 through 8; use earliest minimum.",
+  "primary": "Mean signed paired difference in 64-frame test Cartesian component force MAE, spherical minus full, within each seed; positive favors full.",
+  "secondary": "Molecular energy MAE, validation-selected step, fresh-process elapsed time, and a paired 4-frame circular bootstrap interval conditional on these three seeds and the chronological split.",
+  "spherical_settings": {"radial_order": 12, "angular_order": 16, "grid_step": 0.08},
+  "quadrature_check": {"val_ordinals": [0, 16, 31], "radial_order": 18, "angular_order": 24, "grid_step": 0.05},
+  "numerical_check": "On the three fixed validation frames with the selected weights, report force mean absolute component change and energy change after quadrature refinement. This check does not enter checkpoint selection.",
+  "timing": "Each fresh process includes startup, graph construction, all nine readout solves, eight outer steps, validation, checkpoint write/reload and all split predictions; refinement and post-run audits are timed separately."
+}

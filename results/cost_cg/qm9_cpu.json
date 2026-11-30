@@ -1,0 +1,183 @@
+{
+  "data_sha256": "019b26563760ce366c323f93db338d13101a4c45d725a3bef00f46027fd3c309",
+  "torch": "2.12.0+cu130",
+  "nequip": "0.6.2",
+  "e3nn": "0.5.9",
+  "dtype": "float32",
+  "device": "cpu",
+  "logical_cpu": [
+    4
+  ],
+  "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900KF",
+  "threads": 1,
+  "interop_threads": 1,
+  "molecules": 64,
+  "atoms": 461,
+  "batch_size": 8,
+  "warmup_passes": 3,
+  "timed_passes": 7,
+  "timing": "Full model including graph rebuild, fresh cloned positions each call, no geometry caching. Eight prepacked batches per pass. Frozen weights, energy in no_grad; energy+forces via -dE/dR in one call, create_graph=False. No file I/O, optimizer, initial model construction, or JIT warmup in timings.",
+  "models": {
+    "field": {
+      "parameters": 103,
+      "checkpoint": "results/tuning/field_lr0.003/best.pt",
+      "trained": true,
+      "edge_tensor_product_paths": [],
+      "equivalence_to_direct_field": null,
+      "energy": {
+        "seconds_per_64": [
+          0.266923138871789,
+          0.26840599440038204,
+          0.2674640407785773,
+          0.2674421975389123,
+          0.2680997019633651,
+          0.2675786046311259,
+          0.2664927467703819
+        ],
+        "median_seconds": 0.2674640407785773
+      },
+      "energy_and_force": {
+        "seconds_per_64": [
+          1.0144219640642405,
+          0.9581445334479213,
+          1.0119135277345777,
+          1.0335373170673847,
+          1.0084877200424671,
+          1.0819117380306125,
+          1.1292010070756078
+        ],
+        "median_seconds": 1.0144219640642405
+      }
+    },
+    "field_collected": {
+      "parameters": 103,
+      "checkpoint": "results/tuning/field_lr0.003/best.pt",
+      "trained": true,
+      "edge_tensor_product_paths": [],
+      "equivalence_to_direct_field": {
+        "max_abs_energy_eV": 4.947185516357422e-06,
+        "max_abs_force_eV_A": 9.5367431640625e-07
+      },
+      "energy": {
+        "seconds_per_64": [
+          0.005792982876300812,
+          0.005790997296571732,
+          0.005943099036812782,
+          0.005910668522119522,
+          0.005901710130274296,
+          0.005895665846765041,
+          0.005850352346897125
+        ],
+        "median_seconds": 0.005895665846765041
+      },
+      "energy_and_force": {
+        "seconds_per_64": [
+          0.014316503889858723,
+          0.014372496865689754,
+          0.014308379963040352,
+          0.014441411010921001,
+          0.014441278763115406,
+          0.014354696497321129,
+          0.01434720866382122
+        ],
+        "median_seconds": 0.014354696497321129
+      }
+    },
+    "nequip_l1": {
+      "parameters": 1110,
+      "checkpoint": "results/tuning/nequip_lr0.003/best.pt",
+      "trained": true,
+      "edge_tensor_product_paths": [
+        {
+          "module": "network.layer0_convnet.conv.tp",
+          "instructions": 2,
+          "input_irreps": "4x0e",
+          "edge_irreps": "1x0e+1x1o",
+          "out_irreps": "4x0e+4x1o",
+          "weight_numel": 8
+        },
+        {
+          "module": "network.layer1_convnet.conv.tp",
+          "instructions": 5,
+          "input_irreps": "4x0e+4x1o",
+          "edge_irreps": "1x0e+1x1o",
+          "out_irreps": "4x0e+4x0e+4x1o+4x1o+4x1e",
+          "weight_numel": 20
+        }
+      ],
+      "equivalence_to_direct_field": null,
+      "energy": {
+        "seconds_per_64": [
+          0.007570155896246433,
+          0.007617265917360783,
+          0.0075240302830934525,
+          0.007541473023593426,
+          0.007632885128259659,
+          0.007530367933213711,
+          0.007771513424813747
+        ],
+        "median_seconds": 0.007570155896246433
+      },
+      "energy_and_force": {
+        "seconds_per_64": [
+          0.020273655652999878,
+          0.020256271585822105,
+          0.02047854196280241,
+          0.020281675271689892,
+          0.020283461548388004,
+          0.02047100104391575,
+          0.020249398425221443
+        ],
+        "median_seconds": 0.020281675271689892
+      }
+    },
+    "nequip_l2": {
+      "parameters": 2118,
+      "checkpoint": null,
+      "trained": false,
+      "edge_tensor_product_paths": [
+        {
+          "module": "network.layer0_convnet.conv.tp",
+          "instructions": 3,
+          "input_irreps": "4x0e",
+          "edge_irreps": "1x0e+1x1o+1x2e",
+          "out_irreps": "4x0e+4x1o+4x2e",
+          "weight_numel": 12
+        },
+        {
+          "module": "network.layer1_convnet.conv.tp",
+          "instructions": 15,
+          "input_irreps": "4x0e+4x2e+4x1o",
+          "edge_irreps": "1x0e+1x1o+1x2e",
+          "out_irreps": "4x0e+4x0e+4x0e+4x1o+4x1o+4x1o+4x1o+4x1e+4x1e+4x2o+4x2o+4x2e+4x2e+4x2e+4x2e",
+          "weight_numel": 60
+        }
+      ],
+      "equivalence_to_direct_field": null,
+      "energy": {
+        "seconds_per_64": [
+          0.010521534830331802,
+          0.01064350176602602,
+          0.010527017526328564,
+          0.010623977519571781,
+          0.010573256760835648,
+          0.010539937764406204,
+          0.010607837699353695
+        ],
+        "median_seconds": 0.010573256760835648
+      },
+      "energy_and_force": {
+        "seconds_per_64": [
+          0.03395624831318855,
+          0.033961303532123566,
+          0.03432338126003742,
+          0.03443365637212992,
+          0.03416184429079294,
+          0.034040545113384724,
+          0.0339656975120306
+        ],
+        "median_seconds": 0.034040545113384724
+      }
+    }
+  }
+}

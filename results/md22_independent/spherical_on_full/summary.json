@@ -1,0 +1,81 @@
+{
+  "panel": "ala3_temporal_256",
+  "protocol_sha256": "7473f9d63c501f901f0c69679148324ddfb1ec1247ddedc2967dbfc454d4b107",
+  "comparison": "Spherically average a validation-selected full backbone; refit its per-element quadratic readout on training data. Compare with the independently optimized spherical and full models.",
+  "adaptation_gain_definition": "Spherical-on-full test force MAE minus independently trained spherical test force MAE.",
+  "units": {
+    "energy": "eV/molecule",
+    "force": "eV/angstrom per Cartesian component"
+  },
+  "means": {
+    "refinement_max_mean_force_eV_A": 1.1110501342651938e-05,
+    "refinement_max_energy_eV": 1.9306686264523403e-05,
+    "replay_max_mean_force_eV_A": 2.405374630143342e-06,
+    "full_force": 0.47347810312207245,
+    "full_energy": 0.17752582100717973,
+    "spherical_force": 0.4571323100717228,
+    "spherical_energy": 0.1875196512759203,
+    "spherical_on_full_force": 0.5119066065961356,
+    "spherical_on_full_energy": 0.19697050871752708,
+    "projected_minus_full_force": 0.03842850347406316,
+    "independent_spherical_minus_full_force": -0.01634579305034974,
+    "adaptation_gain_force": 0.0547742965244129
+  },
+  "seeds": [
+    {
+      "seed": 43,
+      "full_step": 8,
+      "spherical_step": 8,
+      "refinement_max_mean_force_eV_A": 3.4448885344318114e-06,
+      "refinement_max_energy_eV": 4.815047986994614e-06,
+      "replay_max_mean_force_eV_A": 1.0154668643735931e-06,
+      "full_force": 0.4281297626181021,
+      "full_energy": 0.16101621449053027,
+      "spherical_force": 0.4231769942539517,
+      "spherical_energy": 0.183448399070528,
+      "spherical_on_full_force": 0.47912663729110905,
+      "spherical_on_full_energy": 0.1901019122954608,
+      "projected_minus_full_force": 0.05099687467300695,
+      "independent_spherical_minus_full_force": -0.004952768364150356,
+      "adaptation_gain_force": 0.05594964303715731
+    },
+    {
+      "seed": 44,
+      "full_step": 8,
+      "spherical_step": 8,
+      "refinement_max_mean_force_eV_A": 2.6653122404241003e-05,
+      "refinement_max_energy_eV": 4.677390825236216e-05,
+      "replay_max_mean_force_eV_A": 4.889413958153455e-06,
+      "full_force": 0.4824352896162474,
+      "full_energy": 0.19751306889247644,
+      "spherical_force": 0.4380195862039951,
+      "spherical_energy": 0.1914116869861573,
+      "spherical_on_full_force": 0.5046588662598298,
+      "spherical_on_full_energy": 0.195575157436906,
+      "projected_minus_full_force": 0.02222357664358243,
+      "independent_spherical_minus_full_force": -0.04441570341225227,
+      "adaptation_gain_force": 0.0666392800558347
+    },
+    {
+      "seed": 45,
+      "full_step": 3,
+      "spherical_step": 8,
+      "refinement_max_mean_force_eV_A": 3.2334930892830016e-06,
+      "refinement_max_energy_eV": 6.33110255421343e-06,
+      "replay_max_mean_force_eV_A": 1.3112430679029785e-06,
+      "full_force": 0.5098692571318679,
+      "full_energy": 0.17404817963853247,
+      "spherical_force": 0.5102003497572214,
+      "spherical_energy": 0.18769886777107558,
+      "spherical_on_full_force": 0.5519343162374679,
+      "spherical_on_full_energy": 0.20523445642021443,
+      "projected_minus_full_force": 0.0420650591056001,
+      "independent_spherical_minus_full_force": 0.000331092625353413,
+      "adaptation_gain_force": 0.04173396648024669
+    }
+  ],
+  "adaptation_gain_conditional_frame_interval_95": [
+    0.05160487105668511,
+    0.057820376715680855
+  ]
+}

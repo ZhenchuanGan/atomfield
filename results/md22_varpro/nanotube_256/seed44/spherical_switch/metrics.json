@@ -1,0 +1,153 @@
+{
+  "panel": "nanotube_256",
+  "seed": 44,
+  "epoch": 0,
+  "parent_sha256": "0b8adb6d6b42602b042c01370f5fd213a2461b7c2dc0689cbc802333efa0b0a4",
+  "state_sha256": "ce53cb03a621d583897cfde591eca5cbce74b3939b5d9f5d7231f74f9cf336f2",
+  "data_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+  "split_frame_sha256": {
+    "train": "5ffffb6263a933edfe059001e9b6f4d8f9419e96f8918ff953f63f1d250e1bc3",
+    "val": "f058f75ba4bba94964b7b5965232f1ad11d665305b744c7b62fbef11bcea604b",
+    "test": "3d927d0aa395d33ec777178e8e005241890d66fd769b154064e42425cc4fa1fb"
+  },
+  "reference_predictions_sha256": "b6562a022016e97568a8bc52d3f1b15fad13d8e8a457650d309a5da67194e3fe",
+  "predictions_sha256": "a522ea84c4f71239afdb1fb353ffa10ff9aa5a91a9c1954929826c3fe3fcd349",
+  "quadrature": [
+    24,
+    32,
+    0.035
+  ],
+  "validation_quadrature_check": [
+    {
+      "standard": [
+        12,
+        16,
+        0.08
+      ],
+      "refined": [
+        18,
+        24,
+        0.05
+      ],
+      "frame_idx": [
+        3279,
+        3530,
+        3766
+      ],
+      "energy_abs_diff_eV": [
+        0.11397932509134989,
+        0.11405436655331869,
+        0.11482289896230213
+      ],
+      "force_mean_abs_diff_eV_A": [
+        0.0004242166138447083,
+        0.00041775934331051936,
+        0.0004232351978619893
+      ],
+      "force_max_abs_diff_eV_A": [
+        0.002197265625,
+        0.001708984375,
+        0.002197265625
+      ]
+    },
+    {
+      "standard": [
+        18,
+        24,
+        0.05
+      ],
+      "refined": [
+        24,
+        32,
+        0.035
+      ],
+      "frame_idx": [
+        3279,
+        3530,
+        3766
+      ],
+      "energy_abs_diff_eV": [
+        0.010758906879345886,
+        0.010790260232170112,
+        0.01076694299990777
+      ],
+      "force_mean_abs_diff_eV_A": [
+        2.2440866844074147e-05,
+        2.1088364961984996e-05,
+        2.3123152084178752e-05
+      ],
+      "force_max_abs_diff_eV_A": [
+        0.000244140625,
+        0.0003662109375,
+        0.0003662109375
+      ]
+    },
+    {
+      "standard": [
+        24,
+        32,
+        0.035
+      ],
+      "refined": [
+        32,
+        40,
+        0.025
+      ],
+      "frame_idx": [
+        3279,
+        3530,
+        3766
+      ],
+      "energy_abs_diff_eV": [
+        0.000749323793570511,
+        0.000750158738810569,
+        0.0007504448149120435
+      ],
+      "force_mean_abs_diff_eV_A": [
+        2.9734528816498077e-06,
+        2.429157763988048e-06,
+        3.2102873733451776e-06
+      ],
+      "force_max_abs_diff_eV_A": [
+        0.0001220703125,
+        0.0001220703125,
+        0.000244140625
+      ]
+    }
+  ],
+  "rigid_check": {
+    "frame_idx": 3279,
+    "abs_energy_difference_eV": 1.0186340659856796e-10,
+    "mean_abs_force_difference_eV_A": 9.681520662740772e-13,
+    "max_abs_force_difference_eV_A": 2.1172397168811585e-11
+  },
+  "original": {
+    "energy_mae_eV": 0.9024831743245159,
+    "force_mae_eV_A": 0.5265825130636771,
+    "force_rmse_eV_A": 0.6831348857714764,
+    "force_norm_ratio": 0.8350965016082632,
+    "force_cosine": 0.7659008337544004,
+    "energy_loss": 0.07124398277738324,
+    "force_loss": 0.47575696400549183,
+    "joint_loss": 0.547000946782875,
+    "selection_score": 0.7504049619275301
+  },
+  "spherical": {
+    "energy_mae_eV": 1729.843420643953,
+    "force_mae_eV_A": 5.487451097551873,
+    "force_rmse_eV_A": 6.8863121564505105,
+    "force_norm_ratio": 6.719040166418635,
+    "force_cosine": 0.27172663935263097,
+    "energy_loss": 175772.68833461343,
+    "force_loss": 48.344340118957945,
+    "joint_loss": 175821.03267473239,
+    "selection_score": 424.7785886691825
+  },
+  "spherical_minus_original": {
+    "energy_mean_difference_eV": -1730.2337194698166,
+    "energy_mean_abs_change_eV": 1730.2337194698166,
+    "energy_change_about_mean_eV": 11.136597863074172,
+    "force_mean_abs_change_eV_A": 5.488956029360054,
+    "force_frame_error_increased": 64
+  }
+}

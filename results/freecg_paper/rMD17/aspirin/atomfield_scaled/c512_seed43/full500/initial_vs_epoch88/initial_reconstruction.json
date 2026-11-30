@@ -1,0 +1,45 @@
+{
+  "checkpoint_sha256": "f210cdf45d592e007e19c729727e9c41e07377b24b513d7911c1f8fc404712c6",
+  "epoch": 0,
+  "normalization_source_sha256": "87fdb92d7d7c14dc833f4a23e3558077f407b07bd9d847682896b54eedcbb4a4",
+  "data_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "seed": 43,
+  "reconstruction": "CPU torch.manual_seed(43) and the original ScaledAtomField constructor. Exact original immutable calibration buffers copied from the locked epoch-88 state. Original random head retained. Only the pre-Adam profiled intercept was recalculated on 950 training energies in native FP32 on CPU; rounding may differ from the training GPU.",
+  "deploy_validation": "All 50 validation rows, original FP32 model, forces from direct torch autograd",
+  "scored_train_frames": 950,
+  "scored_val_frames": 50,
+  "intercept_normalized": 4.123533248901367,
+  "initialized_state_sha256_by_tensor": {
+    "coeff": "1a4afdbed04dbf8aacfc2965cd9ebe71d11fa3d4938e687da8372713d802e538",
+    "feature_mean": "f450f058604574f7b4e0c3046bf3c0d0571412d9510af7d2a8c2628b9d6ef314",
+    "feature_std": "51c68054b08359165f1a17f8997b209bc74d37f0b994a86ed2b4fa9b217dc610",
+    "field.embedding.weight": "05461a2b81cb92e7ea2d51f6cd10aded95ca608abf3c9839a098a85884d68f5d",
+    "field.layers.0.gamma": "31bdc0f04533465b094924f26e19dd2e40e6a0e0dc893fb61da254e56eae7a77",
+    "field.layers.0.log_tau": "6e6a1b395ee42e87900da1db29f989e8493fd37bee8eef9814ea2bdf72ed639d",
+    "field.layers.0.self_mix.weight": "9ef2c64f3de3bc8ad284950ff945b5e49f50638beb67e30f31de56defa590ad6",
+    "field.layers.0.neighbor_mix.weight": "508cbc30062680caaad1267bece18d30a74163aee99dbda1a7f1d56c633b70ec",
+    "field.layers.1.gamma": "31bdc0f04533465b094924f26e19dd2e40e6a0e0dc893fb61da254e56eae7a77",
+    "field.layers.1.log_tau": "6e6a1b395ee42e87900da1db29f989e8493fd37bee8eef9814ea2bdf72ed639d",
+    "field.layers.1.self_mix.weight": "5847deccda594f54cde42d2f78b0e87a0ecebe2a31810b1a8dfa5d7b57a0882b",
+    "field.layers.1.neighbor_mix.weight": "1c6348194cdd15bcfe05b8163cd9ab45e9a80490f63e2c66c31277ca7c78a4b2"
+  },
+  "logged_validation": {
+    "energy_mae_eV": 0.21653418064117433,
+    "force_mae_eV_A": 1.0613191747665405,
+    "objective": 13.315274353027345,
+    "freecg_joint_loss_kcal": 1014.9858177321039
+  },
+  "cpu_validation": {
+    "energy_mae_eV": 0.21653426873963327,
+    "force_mae_eV_A": 1.0613189466297581,
+    "objective": 13.315271761143519,
+    "freecg_joint_loss_kcal": 1014.985495154355
+  },
+  "absolute_replay_difference": {
+    "energy_mae_eV": 8.809845894464097e-08,
+    "force_mae_eV_A": 2.2813678235422685e-07,
+    "objective": 2.5918838257865673e-06,
+    "freecg_joint_loss_kcal": 0.00032257774887511914
+  }
+}

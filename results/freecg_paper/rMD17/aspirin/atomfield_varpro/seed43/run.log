@@ -1,0 +1,21 @@
+BEGIN {'dataset': 'rMD17', 'target': 'aspirin', 'model': 'atomfield_varpro', 'seed': 43, 'source_sha256': '6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8', 'split_sha256': 'daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91', 'sizes': [950, 50, 99000], 'steps': 8, 'adam_lr': 0.003, 'cutoff_A': 3.0, 'probe_widths_A': [0.25, 0.5, 0.85], 'energy_scale_eV': 0.2698890518352577, 'force_scale_eV_A': 1.2702025702886073}
+0 joint 0.611195 val force 0.430921 gradient 2.7766748078452967
+1 joint 0.572091 val force 0.408101 gradient 2.1201262446302067
+2 joint 0.541117 val force 0.391239 gradient 2.0758012932370096
+3 joint 0.516176 val force 0.378033 gradient 1.45705860698802
+4 joint 0.4952 val force 0.367079 gradient 1.2791965701551573
+5 joint 0.47693 val force 0.357725 gradient 1.1709564739945397
+6 joint 0.461193 val force 0.349672 gradient 0.9873295030239317
+7 joint 0.447809 val force 0.342791 gradient 0.95197509205428
+8 joint 0.436831 val force 0.337315 gradient None
+SELECTED multiscale_mixed {'energy_mae_eV': 0.06333238791579789, 'force_mae_eV_A': 0.1960525266675812, 'force_rmse_eV_A': 0.26581299706271183, 'force_norm_ratio': 0.9780275379361266, 'force_cosine': 0.9777494664682569, 'energy_loss': 0.10059737365355272, 'force_loss': 0.04379317674464124, 'joint_loss': 0.14439055039819396, 'selection_score': 0.38900827549172495}
+TEST 10000/99000
+TEST 20000/99000
+TEST 30000/99000
+TEST 40000/99000
+TEST 50000/99000
+TEST 60000/99000
+TEST 70000/99000
+TEST 80000/99000
+TEST 90000/99000
+TEST {'dataset': 'rMD17', 'target': 'aspirin', 'model': 'atomfield_varpro', 'seed': 43, 'source_sha256': '6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8', 'split_sha256': 'daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91', 'sizes': [950, 50, 99000], 'steps': 8, 'adam_lr': 0.003, 'cutoff_A': 3.0, 'probe_widths_A': [0.25, 0.5, 0.85], 'energy_scale_eV': 0.2698890518352577, 'force_scale_eV_A': 1.2702025702886073, 'selected': 'multiscale_mixed', 'best_step': 8, 'test': {'energy_mae_eV': 0.07230849273856736, 'force_mae_eV_A': 0.20201467252807473, 'force_rmse_eV_A': 0.27955052771111716, 'force_norm_ratio': 0.9739873892641048, 'force_cosine': 0.9756348538018337, 'energy_loss': 0.12352869219945543, 'force_loss': 0.04843671243436165, 'joint_loss': 0.1719654046338171, 'selection_score': 0.4269606290726171}, 'test_mae': 1.667468508631171, 'test_force_mae': 4.658569017747371, 'n_evaluated': 99000, 'fit_seconds': 725.278861858882, 'test_seconds': 2135.409179084003, 'this_invocation_seconds': 2860.9973803022876}

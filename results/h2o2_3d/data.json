@@ -1,0 +1,38 @@
+{
+  "data_sha256": "631d8a2789fd2521487eee84af2feaa1f06ac6ace85c904dff8228f22687aa38",
+  "data_method": "RKS PBE0/6-31G*, same grid and analytic derivatives as rigid scan",
+  "base_central_bond_A": 1.475,
+  "angles_by_split_deg": {
+    "train": [
+      0,
+      36,
+      72,
+      108,
+      144,
+      180
+    ],
+    "val": [
+      24,
+      96
+    ],
+    "test": [
+      48,
+      84,
+      132,
+      168
+    ]
+  },
+  "perturbation_atom_rms_A": [
+    0.015,
+    0.035,
+    0.06
+  ],
+  "repeats": 4,
+  "seed": 21617,
+  "sizes": {
+    "train": 72,
+    "val": 24,
+    "test": 48
+  },
+  "perturbation": "Cartesian Gaussian draw with infinitesimal rigid motions projected out"
+}

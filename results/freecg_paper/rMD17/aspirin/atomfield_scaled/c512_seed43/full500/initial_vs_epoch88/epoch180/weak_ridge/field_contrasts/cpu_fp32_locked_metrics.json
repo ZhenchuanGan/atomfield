@@ -1,0 +1,22 @@
+{
+  "precision": "float32",
+  "backend": "CPU",
+  "batch": 2,
+  "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+  "head_sha256": {
+    "recentered": "ab2d23653d4c9bb420b1507415d2fcf9cdd396ac5d6dcee0c9653f125077747b",
+    "newton": "2475a333403dcd6a73dcddd122509040f798e55f22275c7a88d67712428f705e"
+  },
+  "validation": {
+    "recentered": {
+      "energy_mae_eV": 0.10220104067214257,
+      "force_mae_eV_A": 0.07381540890828843,
+      "joint_loss_kcal": 5.201966481883627
+    },
+    "newton": {
+      "energy_mae_eV": 0.14494437403696223,
+      "force_mae_eV_A": 0.06459429935821599,
+      "joint_loss_kcal": 4.703076707798876
+    }
+  }
+}

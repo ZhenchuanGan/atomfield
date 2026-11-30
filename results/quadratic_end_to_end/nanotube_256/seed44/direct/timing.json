@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 97.71859497390687,
+  "command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "field_quadratic",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/nanotube_256.npz",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/quadratic_end_to_end/nanotube_256/seed44/direct",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "44"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

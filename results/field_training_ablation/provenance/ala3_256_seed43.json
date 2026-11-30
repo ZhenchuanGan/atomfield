@@ -1,0 +1,41 @@
+{
+  "worker_initial_sha256": "0537375b5a03534fd51b2497aeca6bf90c9a43d0eabbcd71d53869b37ae17318",
+  "replay": {
+    "epoch": 1,
+    "train_objective": 54.082210540771484,
+    "val": {
+      "energy_mae_eV": 0.28601380594557213,
+      "energy_mae_meV_per_atom": 6.809852522513622,
+      "force_mae_eV_A": 0.9191547896610033,
+      "force_rmse_eV_A": 1.2257392884673122,
+      "selection_score": 1.5321807153792295
+    }
+  },
+  "panel": "ala3_256",
+  "seed": 43,
+  "species": [
+    1,
+    6,
+    7,
+    8
+  ],
+  "historical": {
+    "epoch": 1,
+    "train_objective": 54.082210540771484,
+    "val": {
+      "energy_mae_eV": 0.2860148713785975,
+      "energy_mae_meV_per_atom": 6.809877889966607,
+      "force_mae_eV_A": 0.9191547686144875,
+      "force_rmse_eV_A": 1.225739264097815,
+      "selection_score": 1.5321833435600178
+    }
+  },
+  "reconstructed_initial_sha256": "0537375b5a03534fd51b2497aeca6bf90c9a43d0eabbcd71d53869b37ae17318",
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "trained_checkpoint_sha256": "cc10c4b5383564ad01d552b7bb0c18eb906a32b4442bd8669b0c31aa69486892",
+  "train_order_sha256": "9648b8123e0763b6584bc1b39da43e6e3f58860e8f758c83c3e0a52d058bce52",
+  "history_sha256": "d4578fb97c1738b02af34eb4933aac5ef3b1ae6da9aedd04e140c4d5dfd734b6",
+  "torch": "2.12.0+cu130",
+  "max_abs_delta_val_energy_eV": 1.0654330253601074e-06,
+  "max_abs_delta_val_force_eV_A": 2.104651575240979e-08
+}

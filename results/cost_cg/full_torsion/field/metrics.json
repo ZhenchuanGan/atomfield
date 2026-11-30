@@ -1,0 +1,64 @@
+{
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.12.0+cu130",
+  "dtype": "float64",
+  "cpu_affinity": [
+    10
+  ],
+  "data_sha256": "eb76bc66793dc2be59a0a9ce6fa7fe37e190be3084bc588cca97940680c4bb2c",
+  "seed": 45,
+  "n_epochs": 200,
+  "batch_size": 8,
+  "parameters": 92,
+  "selection_epoch": 198,
+  "selection_validation": {
+    "energy_mae_eV": 0.05706024794347163,
+    "cartesian_force_mae_eV_A": 0.10129050218255158,
+    "torque_mae_eV_rad": 0.04369208605758641,
+    "selection_score": 0.45775613848707275
+  },
+  "init_sha256": "811fed7dc34563f999d1f390f0e21f41fff92a4a7871db743989c4970c4041f1",
+  "batch_order_sha256": "a744c270cd640f538893a4ed1c995deff3c99ed79a9fa890d4158d8bc7595f4c",
+  "rank": 7,
+  "end_to_end_parameters_before_refit": 88,
+  "wall_during_fit_s": 9.510778747498989,
+  "wall_refit_save_and_full_scan_s": 0.8136118352413177,
+  "peak_allocated_gpu_MiB": 125.51220703125,
+  "checkpoint_sha256": "e49d41b7bb6d8294ed92a513653147d3117a455ce6b7c807d9953e498cb8d7fc",
+  "metrics": {
+    "min_angle_deg": 126.0,
+    "signed_180_minus_128_meV": 14.36648948583752,
+    "trans_minus_own_min_meV": 14.37249663285911,
+    "torque_136_eV_rad": -0.016476209345914983,
+    "weights": [
+      87.09529494139706,
+      -0.5790764207099457,
+      -44904.406767538894,
+      -1.5628315090852247,
+      29963.143102667425,
+      -29127.059595112536,
+      9242.739382672977,
+      66623.88336746009
+    ],
+    "train_normalized_loss": 0.013266859253985418,
+    "train": {
+      "energy_mae_eV": 0.0023448858475688234,
+      "cartesian_force_mae_eV_A": 0.056218579440355416,
+      "torque_mae_eV_rad": 0.010334864831200965,
+      "selection_score": 0.05880163919757759
+    },
+    "val": {
+      "energy_mae_eV": 0.0008189570974233599,
+      "cartesian_force_mae_eV_A": 0.039156478615763685,
+      "torque_mae_eV_rad": 0.005819970883121905,
+      "selection_score": 0.030888476561949454
+    },
+    "test": {
+      "energy_mae_eV": 0.004851516727285343,
+      "cartesian_force_mae_eV_A": 0.0645214574120103,
+      "torque_mae_eV_rad": 0.007685477648986409,
+      "selection_score": 0.05751491157389346
+    }
+  }
+}

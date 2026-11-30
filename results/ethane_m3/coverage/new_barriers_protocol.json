@@ -1,0 +1,85 @@
+{
+  "reference": "PySCF 2.10.0 RKS pbe0/6-31g*",
+  "grid_level": 3,
+  "grid_response": true,
+  "scf_tolerance_hartree": 1e-11,
+  "design_sha256": "a309d29630ced670569960627a32a00be47c970dc549e095c1a6129126462dab",
+  "datasets_sha256": {
+    "sector": "db30877e96395e161ffc02c10dcffa1bd31e6c5a031c90c6208a2c90bc90ea6d",
+    "orbit": "f396752d372c58e5046b1b5b4233dc6b35d50d547cf538fd09b613a891b8b1cf"
+  },
+  "reference_sha256": "9af925420f5e86d6bc769047696d3105f31847ff1581f204c22922b741318461",
+  "curves": [
+    {
+      "curve_id": "confirm_0",
+      "cc_A": 1.509,
+      "grid_barrier_meV": 190.20802996192288,
+      "min_deg": 180.0,
+      "period120_lower_bound": {
+        "energy_MAE_floor_meV": 1.6704489450679223,
+        "torque_MAE_floor_eV_rad": 0.0016634174835536489,
+        "max_energy_range_meV": 5.335693313554657,
+        "max_torque_range_eV_rad": 0.008069796380484995,
+        "nonperiodic_energy_rms_meV": 2.1262929556156247,
+        "nonperiodic_torque_rms_eV_rad": 0.002310786726842025,
+        "triples": 8,
+        "unique_angles": 24
+      }
+    },
+    {
+      "curve_id": "confirm_1",
+      "cc_A": 1.522,
+      "grid_barrier_meV": 150.8979032505522,
+      "min_deg": 180.0,
+      "period120_lower_bound": {
+        "energy_MAE_floor_meV": 1.0216604013256376,
+        "torque_MAE_floor_eV_rad": 0.001435528758652047,
+        "max_energy_range_meV": 3.9947826135176,
+        "max_torque_range_eV_rad": 0.008096921053137307,
+        "nonperiodic_energy_rms_meV": 1.4203039663296821,
+        "nonperiodic_torque_rms_eV_rad": 0.0020159196408684374,
+        "triples": 8,
+        "unique_angles": 24
+      }
+    },
+    {
+      "curve_id": "confirm_2",
+      "cc_A": 1.538,
+      "grid_barrier_meV": 145.0387269692328,
+      "min_deg": 300.0,
+      "period120_lower_bound": {
+        "energy_MAE_floor_meV": 1.752589518919952,
+        "torque_MAE_floor_eV_rad": 0.0017447528205777954,
+        "max_energy_range_meV": 6.664724399342958,
+        "max_torque_range_eV_rad": 0.009307037226611026,
+        "nonperiodic_energy_rms_meV": 2.2368952356004312,
+        "nonperiodic_torque_rms_eV_rad": 0.0025982713908324724,
+        "triples": 8,
+        "unique_angles": 24
+      }
+    },
+    {
+      "curve_id": "confirm_3",
+      "cc_A": 1.551,
+      "grid_barrier_meV": 171.593537658282,
+      "min_deg": 180.0,
+      "period120_lower_bound": {
+        "energy_MAE_floor_meV": 0.24193828405335202,
+        "torque_MAE_floor_eV_rad": 0.00031248052629650677,
+        "max_energy_range_meV": 0.9558128081152972,
+        "max_torque_range_eV_rad": 0.001320481565458942,
+        "nonperiodic_energy_rms_meV": 0.3164618666908103,
+        "nonperiodic_torque_rms_eV_rad": 0.0004193854508675867,
+        "triples": 8,
+        "unique_angles": 24
+      }
+    }
+  ],
+  "seed": 296011,
+  "directional_FD_error_eV_A": 1.4061568576195782e-09,
+  "n_primary_unique": 64,
+  "n_scan_unique": 96,
+  "force_units": "eV/Angstrom",
+  "torque_units": "eV/rad",
+  "independent_curves": "Each has 24 distinct phases 0..345 in steps of 15 degrees plus a duplicate endpoint at 360 degrees. For averages and 120-degree orbit residuals omit the duplicate endpoint."
+}

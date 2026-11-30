@@ -1,0 +1,70 @@
+{
+  "data_sha256": "eb76bc66793dc2be59a0a9ce6fa7fe37e190be3084bc588cca97940680c4bb2c",
+  "seed": 45,
+  "settings": {
+    "lmax": 4,
+    "edge_sh_components": 25,
+    "num_layers": 2,
+    "num_features": 4,
+    "parity": true,
+    "num_basis": 8,
+    "invariant_layers": 1,
+    "invariant_neurons": 8,
+    "average_neighbors": 1.5
+  },
+  "best_epoch": 11,
+  "torch_version": "2.12.0+cu130",
+  "nequip": "0.6.2",
+  "e3nn": "0.5.9",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "cpu_affinity": [
+    10
+  ],
+  "parameters": 4890,
+  "edge_coupling": [
+    {
+      "module": "layer0_convnet.conv.tp",
+      "instructions": 5,
+      "node_input": "4x0e",
+      "edge_sh": "1x0e+1x1o+1x2e+1x3o+1x4e",
+      "coupled_output": "4x0e+4x1o+4x2e+4x3o+4x4e"
+    },
+    {
+      "module": "layer1_convnet.conv.tp",
+      "instructions": 65,
+      "node_input": "4x0e+4x2e+4x4e+4x1o+4x3o",
+      "edge_sh": "1x0e+1x1o+1x2e+1x3o+1x4e",
+      "coupled_output": "4x0e+4x0e+4x0e+4x0e+4x0e+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1e+4x1e+4x1e+4x1e+4x2o+4x2o+4x2o+4x2o+4x2o+4x2o+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3e+4x3e+4x3e+4x3e+4x3e+4x3e+4x3e+4x4o+4x4o+4x4o+4x4o+4x4o+4x4o+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e"
+    }
+  ],
+  "batch_order_sha256": "a744c270cd640f538893a4ed1c995deff3c99ed79a9fa890d4158d8bc7595f4c",
+  "checkpoint_sha256": "8880d9d58e1913110bb5ec6d8b989b01c22455319e5c36bdd38553a10645749e",
+  "fit_seconds": 55.723707707598805,
+  "epochs": 200,
+  "score": {
+    "train": {
+      "energy_mae_eV": 0.30835336480654496,
+      "cartesian_force_mae_eV_A": 0.2450729922561095,
+      "torque_mae_eV_rad": 0.16183478322677766,
+      "selection_score": 2.1258689378045896
+    },
+    "val": {
+      "energy_mae_eV": 0.48692731224831115,
+      "cartesian_force_mae_eV_A": 0.23378787318719121,
+      "torque_mae_eV_rad": 0.1548127523925,
+      "selection_score": 2.8852152087645155
+    },
+    "test": {
+      "energy_mae_eV": 0.39880797349840563,
+      "cartesian_force_mae_eV_A": 0.25611746325689466,
+      "torque_mae_eV_rad": 0.21189751438289842,
+      "selection_score": 2.761610886231633
+    }
+  },
+  "peak_torch_allocated_MiB": 21.93115234375,
+  "min_angle_deg": 8.0,
+  "torque136_eV_rad": 5.551115123125783e-17,
+  "energy180_minus128_meV": 8.326672684688674e-14,
+  "own_grid_barrier_meV": 3.0531133177191805e-13
+}

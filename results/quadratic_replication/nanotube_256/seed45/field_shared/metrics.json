@@ -1,0 +1,48 @@
+{
+  "splits": {
+    "train": {
+      "energy_mae_eV": 1.2600740099153445,
+      "force_mae_eV_A": 0.5474034720268042,
+      "force_rmse_eV_A": 0.7014068124120814,
+      "force_norm_ratio": 0.7944002082553956,
+      "force_cosine": 0.710929103326675,
+      "energy_loss": 0.1620684294426764,
+      "force_loss": 0.5015476330666181,
+      "joint_loss": 0.6636160625092945,
+      "selection_score": 0.8580918782858923
+    },
+    "val": {
+      "energy_mae_eV": 1.4790302620148452,
+      "force_mae_eV_A": 0.5602660917317093,
+      "force_rmse_eV_A": 0.7190062302794301,
+      "force_norm_ratio": 0.7965187225465117,
+      "force_cosine": 0.7146539077564797,
+      "energy_loss": 0.16929167241924747,
+      "force_loss": 0.5270326648973962,
+      "joint_loss": 0.6963243373166437,
+      "selection_score": 0.9241444473350109
+    },
+    "test": {
+      "energy_mae_eV": 1.1535036723305936,
+      "force_mae_eV_A": 0.5773776479528229,
+      "force_rmse_eV_A": 0.7374630153667485,
+      "force_norm_ratio": 0.7833511456480068,
+      "force_cosine": 0.7188958960668311,
+      "energy_loss": 0.11823262446330299,
+      "force_loss": 0.5544376518609613,
+      "joint_loss": 0.6726702763242642,
+      "selection_score": 0.8625284043998891
+    }
+  },
+  "parent_epoch": 14,
+  "seed": 45,
+  "device": "cuda:0",
+  "topology_storage": "cuda:0",
+  "data_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+  "checkpoint_sha256": "b993a8ac1fc857608e378f0add1dc9f3400846c143313b5a232142d46c070d45",
+  "n_train": 256,
+  "n_head_weights": 28,
+  "head_rank": 28,
+  "affine_constants": 1,
+  "refit_peak_tensor_MiB": 8801.896484375
+}

@@ -1,0 +1,39 @@
+{
+  "system": "neutral singlet gas-phase H2O2, unrelaxed rigid torsion scan",
+  "geometry_source": "https://cccbdb.nist.gov/exp2x.asp?casno=7722841",
+  "geometry": {
+    "OO_A": 1.475,
+    "OH_A": 0.95,
+    "HOO_deg": 94.8,
+    "atoms": [
+      "H",
+      "O",
+      "O",
+      "H"
+    ],
+    "phi_zero": "cis",
+    "phi_180": "trans"
+  },
+  "program": "PySCF",
+  "version": "2.10.0",
+  "method": "RKS PBE0",
+  "basis": "6-31g*",
+  "grid_level": 3,
+  "xc_grid_gradient_response": true,
+  "scf_energy_tolerance_Ha": 1e-11,
+  "scf_gradient_tolerance": 1e-07,
+  "all_converged": true,
+  "n_structures": 91,
+  "dihedral_step_deg": 2,
+  "energy": "eV; absolute electronic + nuclear repulsion",
+  "force": "eV/Å; analytic negative gradient of total energy, all 4 atoms",
+  "tangent": "Å/rad; d(position)/d(phi), only fourth H moves",
+  "torque": "eV/rad; sum_i F_i dot d(r_i)/d(phi) = -dE/dphi",
+  "Hartree_to_eV": 27.211386245981,
+  "Bohr_to_Angstrom": 0.52917721092,
+  "interior_stencil": "5-point central, omits first/last 2 frames",
+  "torque_fd_max_error_eV_per_rad": 2.6181231961852625e-06,
+  "torque_fd_rms_error_eV_per_rad": 1.1848877848745726e-06,
+  "maximum_net_force_eV_per_A": 2.5209125481655657e-12,
+  "sha256": "eb76bc66793dc2be59a0a9ce6fa7fe37e190be3084bc588cca97940680c4bb2c"
+}

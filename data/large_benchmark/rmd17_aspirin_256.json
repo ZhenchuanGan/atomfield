@@ -1,0 +1,127 @@
+{
+  "name": "rmd17_aspirin_256",
+  "atoms": 21,
+  "source_rows": 100000,
+  "source_filename": "rmd17_aspirin.npz",
+  "raw_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "subset_sha256": "3f263a63c75931a37043cab62ac5b187a5b8fac989e7ca5cdc92da4d8863baf3",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [352,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265757",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 2,
+  "source_frame_max": 211761,
+  "absent_frame_ids_within_source_span": 111760,
+  "split_method": "Keep the same fractional train/validation/test blocks in native trajectory time, exclude all 56 earlier pilot frame IDs, and take the valid original frame nearest the midpoint of each equal-duration bin. An exact tie uses the earlier frame. No labels involved.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      230,
+      116243
+    ],
+    "val": [
+      137977,
+      158491
+    ],
+    "test": [
+      180246,
+      211513
+    ]
+  },
+  "excluded_subset_sha256": "2a4d6bd6742d3b07059f7939288e7e0bcdd2aadba5a919e7a81452fd7b1dcf78",
+  "excluded_frame_ids": [
+    1770,
+    5367,
+    8911,
+    12568,
+    16226,
+    20012,
+    23698,
+    27256,
+    30851,
+    34501,
+    38168,
+    41875,
+    45477,
+    49023,
+    52632,
+    56284,
+    59975,
+    63543,
+    67193,
+    70915,
+    74642,
+    78140,
+    81863,
+    85478,
+    89038,
+    92655,
+    96246,
+    99959,
+    103632,
+    107285,
+    110945,
+    114586,
+    138975,
+    141626,
+    144280,
+    146773,
+    149437,
+    152139,
+    154816,
+    157473,
+    181083,
+    183033,
+    185000,
+    186911,
+    188898,
+    190851,
+    192846,
+    194870,
+    196862,
+    198860,
+    200828,
+    202732,
+    204768,
+    206769,
+    208795,
+    210818
+  ]
+}

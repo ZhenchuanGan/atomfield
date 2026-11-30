@@ -1,0 +1,37 @@
+{
+  "wall_seconds": 149.0945863360539,
+  "direct_seconds": 98.09633564576507,
+  "refit_seconds": 50.99825069028884,
+  "direct_worker_wall_seconds": 98.0719671761617,
+  "fit_plus_validation_seconds": 79.7527208281681,
+  "direct_command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--model",
+    "field_quadratic",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/quadratic_end_to_end/nanotube_256/seed43/direct",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/nanotube_256.npz",
+    "--seed",
+    "43",
+    "--device",
+    "cuda:0"
+  ],
+  "refit_command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_e2e_quadratic.py",
+    "--refit",
+    "--panel",
+    "nanotube_256",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/quadratic_end_to_end/nanotube_256/seed43",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/nanotube_256.npz",
+    "--seed",
+    "43",
+    "--device",
+    "cuda:0"
+  ],
+  "scope": "Two fresh processes including direct training, validation, checkpoint selection/reload and evaluation, then topology, train-only force Jacobians and least squares, checkpoint save/reload, evaluation of all splits and test-prediction output."
+}

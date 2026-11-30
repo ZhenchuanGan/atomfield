@@ -1,0 +1,38 @@
+Finished 1/50 in 5.1 s
+Finished 10/50 in 12.1 s
+Finished 20/50 in 17.3 s
+Finished 30/50 in 22.2 s
+Finished 40/50 in 28.9 s
+Finished 50/50 in 35.2 s
+{
+  "termwise_fp64_fp64": {
+    "energy_mae_eV": 0.013955018573883753,
+    "force_mae_eV_A": 0.040192936032326244,
+    "max_energy_difference_vs_native_fp64": 1.689887245692745e-07,
+    "max_force_difference_vs_native_fp64": 8.504684956278652e-08
+  },
+  "late_fp32_fp64": {
+    "energy_mae_eV": 9.14654495479497,
+    "force_mae_eV_A": 0.2135882979001554,
+    "max_energy_difference_vs_native_fp64": 22.265798452596762,
+    "max_force_difference_vs_native_fp64": 1.78074780121824
+  },
+  "late_fp32_fp32": {
+    "energy_mae_eV": 15.310345858198781,
+    "force_mae_eV_A": 3.8807198068935507,
+    "max_energy_difference_vs_native_fp64": 53.60147107110844,
+    "max_force_difference_vs_native_fp64": 34.28918489345233
+  },
+  "termwise_fp32_fp64": {
+    "energy_mae_eV": 2.89539584143038,
+    "force_mae_eV_A": 0.13674317195709204,
+    "max_energy_difference_vs_native_fp64": 8.149072584637311,
+    "max_force_difference_vs_native_fp64": 1.2480739916845778
+  },
+  "termwise_fp32_fp32": {
+    "energy_mae_eV": 9.893086607859983,
+    "force_mae_eV_A": 3.933888148390162,
+    "max_energy_difference_vs_native_fp64": 27.63996307356612,
+    "max_force_difference_vs_native_fp64": 33.78955128817506
+  }
+}

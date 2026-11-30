@@ -1,0 +1,133 @@
+{
+  "panel": "nanotube_256",
+  "seed": 45,
+  "data_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+  "split_frame_sha256": {
+    "train": "5ffffb6263a933edfe059001e9b6f4d8f9419e96f8918ff953f63f1d250e1bc3",
+    "val": "f058f75ba4bba94964b7b5965232f1ad11d665305b744c7b62fbef11bcea604b",
+    "test": "3d927d0aa395d33ec777178e8e005241890d66fd769b154064e42425cc4fa1fb"
+  },
+  "initial_state_sha256": "609196fba3c693485fc1bdd4365322f60572932381f26a5197972332f87157e9",
+  "field_sha256": "a863f3e4081f1aebb2b4306fbee24b4096798cdc6e7d994587087441fe5374ee",
+  "checkpoint_sha256": "0a89b0e58d2b48e75521362e5ef3ff387d6ea3695c84520a748e95d6f2ead092",
+  "splits": {
+    "train": {
+      "energy_mae_eV": 1.682148481313675,
+      "force_mae_eV_A": 0.4923374201898483,
+      "force_rmse_eV_A": 0.6415881411105148,
+      "force_norm_ratio": 0.8413042262713002,
+      "force_cosine": 0.7655645056095817,
+      "energy_loss": 0.31201480053146535,
+      "force_loss": 0.4196477335605204,
+      "joint_loss": 0.7316625340919858,
+      "selection_score": 0.9047847795066202
+    },
+    "val": {
+      "energy_mae_eV": 1.1631902537171754,
+      "force_mae_eV_A": 0.5083954085072627,
+      "force_rmse_eV_A": 0.6596817313293346,
+      "force_norm_ratio": 0.8370933761906872,
+      "force_cosine": 0.7664746264636358,
+      "energy_loss": 0.11969606629798821,
+      "force_loss": 0.4436506686723131,
+      "joint_loss": 0.5633467349703013,
+      "selection_score": 0.795225639952084
+    },
+    "test": {
+      "energy_mae_eV": 0.882969947186325,
+      "force_mae_eV_A": 0.5151736909144004,
+      "force_rmse_eV_A": 0.6669976833317534,
+      "force_norm_ratio": 0.8207212892599729,
+      "force_cosine": 0.7767090207476982,
+      "energy_loss": 0.07190426280933306,
+      "force_loss": 0.45354551523179126,
+      "joint_loss": 0.5254497780411244,
+      "selection_score": 0.7341564914853829
+    }
+  },
+  "train_mean_eV": -338230.6016402397,
+  "parent_sha256": null,
+  "selected_step": null,
+  "radius_graph_sha256": null,
+  "field_source": "archived_initialization",
+  "train_scales": {
+    "energy_eV": 4.126160954520239,
+    "force_eV_A": 0.9904074238395286
+  },
+  "inner": {
+    "objective": 0.7316625130152623,
+    "rank": 28,
+    "n_weights": 28,
+    "n_train": 256,
+    "stationarity": 1.253751867528667e-13,
+    "column_seconds": 52.034993471577764,
+    "solve_seconds": 0.1658541178330779,
+    "elapsed_seconds": 52.20084779988974
+  },
+  "reloaded_objective_discrepancy": 2.1076723477619907e-08,
+  "spherical_settings": {
+    "radial_order": 12,
+    "angular_order": 16,
+    "grid_step": 0.08
+  },
+  "validation_quadrature_check": {
+    "config": {
+      "radial_order": 18,
+      "angular_order": 24,
+      "grid_step": 0.05
+    },
+    "frame_idx": [
+      3279,
+      3530,
+      3766
+    ],
+    "abs_delta_energy_eV": [
+      0.0031011018436402082,
+      0.003044282377231866,
+      0.002928313821030315
+    ],
+    "mean_abs_delta_force_eV_A": [
+      5.342255099094473e-05,
+      5.360268187359907e-05,
+      5.2116891311015934e-05
+    ],
+    "max_abs_delta_force_eV_A": [
+      0.00025004148483276367,
+      0.0002301037311553955,
+      0.00021988153457641602
+    ],
+    "unchanged_head_validation": [
+      {
+        "abs_delta_energy_eV": 0.005488870741828578,
+        "mean_abs_delta_force_eV_A": 9.613611837266944e-06
+      },
+      {
+        "abs_delta_energy_eV": 0.005530151189304888,
+        "mean_abs_delta_force_eV_A": 9.641427823225968e-06
+      },
+      {
+        "abs_delta_energy_eV": 0.005523106268810807,
+        "mean_abs_delta_force_eV_A": 1.1161225302203093e-05
+      }
+    ]
+  },
+  "unchanged_head_test": {
+    "energy_mae_eV": 927.8143746757464,
+    "force_mae_eV_A": 13.588740828877636,
+    "force_rmse_eV_A": 22.972202047337095,
+    "force_norm_ratio": 21.816837365728418,
+    "force_cosine": 0.09361786349142476,
+    "energy_loss": 50621.59540949484,
+    "force_loss": 537.9940600150544,
+    "joint_loss": 51159.58946950989,
+    "selection_score": 238.58176547717446
+  },
+  "full_fitted_checkpoint_sha256": "d6dcb0dc9f2db22ff8f93b2e4428d97de0ee7b9a20adf1ff8447c40af6552172",
+  "device": "cuda:1",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "peak_MiB": 2848.44775390625,
+  "cpu_affinity": [
+    9
+  ],
+  "torch": "2.12.0+cu130"
+}

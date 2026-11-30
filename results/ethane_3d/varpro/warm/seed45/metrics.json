@@ -1,0 +1,58 @@
+{
+  "molecule": "ethane",
+  "start": "warm",
+  "seed": 45,
+  "data_sha256": "6c8e24c2289193ef61e5b985be9082d45f94edefa8aaa8b26d251e39970c6360",
+  "outer_updates": 8,
+  "train_n": 72,
+  "val_n": 24,
+  "test_n": 48,
+  "best_step": 8,
+  "lr": 0.0003,
+  "initial_field_sha256": "cbe8adaacd2c5a4328424e89bec34950c9ae4358dc2a22ac9d16266b81cf6d33",
+  "source_sha256": "816674510895c4dfe28e4f92775b4ebdb9b5712b7d783c6a1e9b0c5468ff7707",
+  "best_sha256": "033740cfa7a0b9a2542723a2a4872496a48595f5121955a3d350b0072f3e22b2",
+  "step0_sha256": "13e37135088c962523a6ea127d619fe7ad017c584d00bfcf2368515145a32fcd",
+  "splits": {
+    "step0": {
+      "train": {
+        "energy_mae_eV": 0.007212946100469569,
+        "force_mae_eV_A": 0.07783987671663656,
+        "force_rmse_eV_A": 0.12013912516936422,
+        "selection": 0.09489978525638545
+      },
+      "val": {
+        "energy_mae_eV": 0.006682106999723676,
+        "force_mae_eV_A": 0.0732909727730826,
+        "force_rmse_eV_A": 0.11230964121645994,
+        "selection": 0.08888392725566702
+      },
+      "test": {
+        "energy_mae_eV": 0.00848873974983396,
+        "force_mae_eV_A": 0.07970761963360305,
+        "force_rmse_eV_A": 0.1289516654764407,
+        "selection": 0.10191766945170935
+      }
+    },
+    "best": {
+      "train": {
+        "energy_mae_eV": 0.006875648083191916,
+        "force_mae_eV_A": 0.07465288350332869,
+        "force_rmse_eV_A": 0.11518830651698868,
+        "selection": 0.09083383491103167
+      },
+      "val": {
+        "energy_mae_eV": 0.006266826817660369,
+        "force_mae_eV_A": 0.06923738310741373,
+        "force_rmse_eV_A": 0.10705308316783904,
+        "selection": 0.08377142562811354
+      },
+      "test": {
+        "energy_mae_eV": 0.007505849717839889,
+        "force_mae_eV_A": 0.07458348200012122,
+        "force_rmse_eV_A": 0.11982948545497656,
+        "selection": 0.0934862194122848
+      }
+    }
+  }
+}

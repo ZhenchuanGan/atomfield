@@ -1,0 +1,71 @@
+{
+  "name": "stachyose",
+  "atoms": 87,
+  "source_rows": 27272,
+  "source_filename": "af-stachyose.parquet",
+  "raw_sha256": "ebb1b226bd1e69c6499d2d374450a0268b5d475a9b515145683c1abd93ead7fb",
+  "subset_sha256": "2f558c678db7fc22fa9709abb945860b93ca958db219f4f0bbd5b24c95dd57c7",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_stachyose/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_stachyose",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 27271,
+  "absent_frame_ids_within_source_span": 0,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      234,
+      14764
+    ],
+    "val": [
+      17896,
+      20283
+    ],
+    "test": [
+      23308,
+      27144
+    ]
+  }
+}

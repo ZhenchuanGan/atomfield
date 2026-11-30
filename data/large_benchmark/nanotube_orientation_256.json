@@ -1,0 +1,180 @@
+{
+  "name": "nanotube_orientation_256",
+  "molecule": "dw_nanotube",
+  "atoms": 370,
+  "source_rows": 5032,
+  "source_filename": "md22_dw_nanotube.npz",
+  "raw_sha256": "8695d9505da709f125b6e7eb38377ff9debf490eb0fb80ad93bbf0620451ceff",
+  "subset_sha256": "9f893cec1e5b8ae973d6bf98e446a3d019cc60e61d4bba52f3c7311391e4e434",
+  "primary_source": "https://www.sgdml.org/#datasets",
+  "frame_id_source": "Zero-based row of official MD22 NPZ",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 0.04336410390059322,
+  "confirmation_role": "primary",
+  "reused_splits": {},
+  "sampling_note": "All three intervals are new relative to the archived panels.",
+  "split_method": "Sample the nearest available frame to each equal-duration bin midpoint in raw trajectory time, breaking ties by earlier frame. Selection uses only time and prior frame IDs.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.56,
+        0.64
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.76,
+        0.78
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.8,
+        0.84
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      2819,
+      3220
+    ],
+    "val": [
+      3826,
+      3923
+    ],
+    "test": [
+      4027,
+      4225
+    ]
+  },
+  "split_frame_sha256": {
+    "train": "491a44d4991fa6c04edcad7d2b79b481b539a4b105daeb68782b1ce366aeae93",
+    "val": "100fff7d8f01be7322797658081628daf38e0cafcdd0f8629c322bba52dce1f9",
+    "test": "8d6238fd88d96ebd9226c73eb1be83f14940350d451ede4e95d6c31c2a9005c7"
+  },
+  "historical_panels": {
+    "nanotube": {
+      "subset_sha256": "94611b97be986d435d35c7b0dfce37fc9628e28dc33e616d47e0c72359ac19f7",
+      "blocks": [
+        {
+          "split": "train",
+          "samples": 32,
+          "fraction_range": [
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "split": "val",
+          "samples": 8,
+          "fraction_range": [
+            0.65,
+            0.75
+          ]
+        },
+        {
+          "split": "test",
+          "samples": 16,
+          "fraction_range": [
+            0.85,
+            1.0
+          ]
+        }
+      ],
+      "frame_spans": {
+        "train": [
+          43,
+          2723
+        ],
+        "val": [
+          3301,
+          3742
+        ],
+        "test": [
+          4300,
+          5008
+        ]
+      },
+      "source_agreement_max_abs": {
+        "position_A": 4.999999999988347e-05,
+        "energy_eV": 2.1606683731079102e-07,
+        "force_eV_A": 2.1597933913319878e-05
+      }
+    },
+    "nanotube_256": {
+      "subset_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+      "blocks": [
+        {
+          "split": "train",
+          "samples": 256,
+          "fraction_range": [
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "split": "val",
+          "samples": 32,
+          "fraction_range": [
+            0.65,
+            0.75
+          ]
+        },
+        {
+          "split": "test",
+          "samples": 64,
+          "fraction_range": [
+            0.85,
+            1.0
+          ]
+        }
+      ],
+      "frame_spans": {
+        "train": [
+          5,
+          2762
+        ],
+        "val": [
+          3279,
+          3766
+        ],
+        "test": [
+          4283,
+          5026
+        ]
+      },
+      "source_agreement_max_abs": {
+        "position_A": 4.999999999988347e-05,
+        "energy_eV": 2.1548476070165634e-07,
+        "force_eV_A": 2.107673594675674e-05
+      }
+    }
+  },
+  "unique_previously_selected_frames": 408,
+  "historical_frame_overlap": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+  },
+  "minimum_frame_distance_from_any_historical_example": {
+    "train": 57,
+    "val": 60,
+    "test": 58
+  }
+}

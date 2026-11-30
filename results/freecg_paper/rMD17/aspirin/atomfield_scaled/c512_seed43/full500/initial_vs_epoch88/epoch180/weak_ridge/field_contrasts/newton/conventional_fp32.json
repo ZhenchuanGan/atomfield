@@ -1,0 +1,295 @@
+{
+  "basis": "newton",
+  "field_evaluation": "conventional_fp32",
+  "metrics": {
+    "selected_fp32": {
+      "fit_sha256": "c29754a578c22e14471c05976dff300c8a03106ff822fd8160e17e5b2a690423",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-23,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 7.949266413236708,
+      "force_mae_eV_A": 2.035622308787045,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 7.947456454733874,
+        "max_abs_energy_eV": 24.92798038816636,
+        "mean_abs_force_eV_A": 2.0348968055200904,
+        "max_abs_force_eV_A": 24.631223764037713
+      },
+      "baseline": "weak_ridge/direct_predictions.npz",
+      "baseline_array_prefix": "fp32_",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 34,
+          "ties": 0,
+          "delta_baseline_minus_new": 5.342639448299907,
+          "delta_mean_percentile95": [
+            2.3283439884798742,
+            8.381181352495137
+          ]
+        },
+        "force": {
+          "new_wins": 49,
+          "ties": 0,
+          "delta_baseline_minus_new": 1.903621004405649,
+          "delta_mean_percentile95": [
+            1.6861022526209268,
+            2.1186706289438537
+          ]
+        }
+      }
+    },
+    "selected_mixed": {
+      "fit_sha256": "c29754a578c22e14471c05976dff300c8a03106ff822fd8160e17e5b2a690423",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-23,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 8.595984365248812,
+      "force_mae_eV_A": 0.6663425295964863,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 8.592999919197936,
+        "max_abs_energy_eV": 23.316469340316694,
+        "mean_abs_force_eV_A": 0.664670308275923,
+        "max_abs_force_eV_A": 5.6094145672395825
+      },
+      "baseline": "weak_ridge/mixed_precision_predictions.npz",
+      "baseline_array_prefix": "",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 14,
+          "ties": 0,
+          "delta_baseline_minus_new": -2.499981714114823,
+          "delta_mean_percentile95": [
+            -3.741550044136075,
+            -1.2532143539704075
+          ]
+        },
+        "force": {
+          "new_wins": 0,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.3937833231721068,
+          "delta_mean_percentile95": [
+            -0.43062466924110415,
+            -0.35795375668920204
+          ]
+        }
+      }
+    },
+    "anchor_fp32": {
+      "fit_sha256": "99a48d35e1d1e6050c14141f0ab70d5f0d970f2df3f1b8c1152c8b448ecccc58",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-12,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 0.29082337410841913,
+      "force_mae_eV_A": 0.11222343076169825,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 0.2936227511209002,
+        "max_abs_energy_eV": 0.7143165934049263,
+        "mean_abs_force_eV_A": 0.07850035172171747,
+        "max_abs_force_eV_A": 0.5658798386875314
+      },
+      "baseline": "direct_predictions.npz",
+      "baseline_array_prefix": "fp32_",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 3,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.24997305557321173,
+          "delta_mean_percentile95": [
+            -0.2987172933368139,
+            -0.20063584486041244
+          ]
+        },
+        "force": {
+          "new_wins": 0,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.03027909969426815,
+          "delta_mean_percentile95": [
+            -0.0340623484642719,
+            -0.026630841337344658
+          ]
+        }
+      }
+    },
+    "anchor_mixed": {
+      "fit_sha256": "99a48d35e1d1e6050c14141f0ab70d5f0d970f2df3f1b8c1152c8b448ecccc58",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-12,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 0.29352476031496283,
+      "force_mae_eV_A": 0.11161379189721034,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 0.29632413732744395,
+        "max_abs_energy_eV": 0.7224297465653542,
+        "mean_abs_force_eV_A": 0.07780147579041483,
+        "max_abs_force_eV_A": 0.554847734195344
+      },
+      "baseline": "direct_predictions.npz",
+      "baseline_array_prefix": "fp32_",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 3,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.2526744417797555,
+          "delta_mean_percentile95": [
+            -0.3012605818961893,
+            -0.20386468764038196
+          ]
+        },
+        "force": {
+          "new_wins": 0,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.02966946082978023,
+          "delta_mean_percentile95": [
+            -0.033553745988081536,
+            -0.025950131468870923
+          ]
+        }
+      }
+    }
+  },
+  "validation_frames": 50
+}

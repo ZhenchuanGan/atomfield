@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 29.702514476142824,
+  "command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "field_shared",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/stachyose_256.npz",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/quadratic_replication/stachyose_256/seed44/field_shared/backbone",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "44"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

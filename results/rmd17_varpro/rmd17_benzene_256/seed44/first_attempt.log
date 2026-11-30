@@ -1,0 +1,28 @@
+0 joint 0.145088 val force 0.139358 gradient 592.4123228492244
+1 joint 0.137899 val force 0.125151 gradient 6.776755962091469
+2 joint 0.131262 val force 0.119211 gradient 354.37269773457996
+3 joint 0.12507 val force 0.114357 gradient 487.5886010146833
+4 joint 0.12217 val force 0.113366 gradient 374.73943927064835
+5 joint 0.117956 val force 0.111795 gradient 249.03203473027503
+6 joint 0.11606 val force 0.110932 gradient 197.7816456381154
+7 joint 0.114384 val force 0.110853 gradient 556.9638466645757
+8 joint 0.111126 val force 0.110075 gradient None
+Traceback (most recent call last):
+  File "/home/ganzhenchuan/code/atom_field_gnn/benchmark_md22_varpro.py", line 262, in <module>
+    main()
+  File "/home/ganzhenchuan/code/atom_field_gnn/benchmark_md22_varpro.py", line 238, in main
+    worker(args,folder)
+  File "/home/ganzhenchuan/code/atom_field_gnn/benchmark_md22_varpro.py", line 208, in worker
+    np.testing.assert_allclose(np.median(scores),best_score,rtol=.001,atol=1e-5)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1715, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 921, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0.001, atol=1e-05
+
+Mismatched elements: 1 / 1 (100%)
+Max absolute difference among violations: 0.00138358
+Max relative difference among violations: 0.00398286
+ ACTUAL: array(0.348767)
+ DESIRED: array(0.347384)

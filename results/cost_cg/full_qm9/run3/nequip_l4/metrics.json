@@ -1,0 +1,57 @@
+{
+  "model": "nequip_l4",
+  "config": {
+    "elements": 5,
+    "features": 4,
+    "layers": 2,
+    "cutoff_A": 3.0,
+    "lmax": 4,
+    "cg_by_layer": [
+      {
+        "instructions": 5,
+        "input": "4x0e",
+        "edge": "1x0e+1x1o+1x2e+1x3o+1x4e",
+        "output": "4x0e+4x1o+4x2e+4x3o+4x4e"
+      },
+      {
+        "instructions": 65,
+        "input": "4x0e+4x2e+4x4e+4x1o+4x3o",
+        "edge": "1x0e+1x1o+1x2e+1x3o+1x4e",
+        "output": "4x0e+4x0e+4x0e+4x0e+4x0e+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1o+4x1e+4x1e+4x1e+4x1e+4x2o+4x2o+4x2o+4x2o+4x2o+4x2o+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x2e+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3o+4x3e+4x3e+4x3e+4x3e+4x3e+4x3e+4x3e+4x4o+4x4o+4x4o+4x4o+4x4o+4x4o+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e+4x4e"
+      }
+    ],
+    "parameters": 5766
+  },
+  "dtype": "float32",
+  "seed": 43,
+  "epochs": 200,
+  "batch_size": 8,
+  "lr": 0.003,
+  "threads": 1,
+  "torch_version": "2.12.0+cu130",
+  "cpu_affinity": [
+    4
+  ],
+  "energy_scale": 0.5091223646621679,
+  "reference_eV": [
+    -2.776757063707978,
+    -6.397046928096639,
+    -3.9660135440463824,
+    -4.152866582079979,
+    -3.50174452899929
+  ],
+  "order_sha256": "261f8d57e52e9c76e74dd36c6028dfc4fe39cec970eaaa7b8141c7d8fa809e47",
+  "initial_mae_eV": {
+    "train": 0.7035584593348099,
+    "val": 0.8119128503709245
+  },
+  "time_to_validation_mae_030": 8.159771828912199,
+  "best_epoch": 115,
+  "best_val_mae_eV": 0.2797451330578766,
+  "test_mae_eV": {
+    "original16": 0.27035390039909424,
+    "extra12": 0.3499239741826174,
+    "combined28": 0.3044553605920327
+  },
+  "epochs_seconds": 25.83006961736828
+}

@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "checkpoint_sha256": "021c2667ba6c7b08a387251e0b5cb61e8a688c527f13c55a0137be3ed19eb4c4",
+    "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+    "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+    "epoch": 500,
+    "channels": [
+      0,
+      16,
+      33,
+      49,
+      66,
+      82,
+      99,
+      115,
+      132,
+      148,
+      165,
+      181,
+      198,
+      214,
+      231,
+      247,
+      264,
+      280,
+      297,
+      313,
+      330,
+      346,
+      363,
+      379,
+      396,
+      412,
+      429,
+      445,
+      462,
+      478,
+      495,
+      511
+    ],
+    "train_rows": 950,
+    "val_rows": 50,
+    "dtype": "float64",
+    "derivative": "dh[frame, coordinate_atom, xyz, feature_atom, probe, channel] = -d(h)/d(position)"
+  },
+  "reference_check": {
+    "max_feature_abs_difference": 5.331325658719521e-13,
+    "max_force_contraction_abs_difference": 1.4391265956703592e-14
+  },
+  "workers": 8,
+  "elapsed_s": 61.082170453853905
+}

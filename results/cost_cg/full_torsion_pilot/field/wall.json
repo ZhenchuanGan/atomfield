@@ -1,0 +1,15 @@
+{
+  "elapsed_wall_s": 11.593847728334367,
+  "command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_full_torsion_field.py",
+    "--worker",
+    "--device",
+    "cuda:1",
+    "--output",
+    "results/cost_cg/full_torsion_pilot/field",
+    "--seed",
+    "45"
+  ],
+  "timing_scope": "Fresh Python process launch through exit after loading existing DFT scan, new random initialization, 200 optimizer epochs, per-epoch validation and checkpoint/history saves, best-checkpoint reload, element-readout refit on 43 training geometries, save and reload, 91-geometry energy/force/torque evaluation and result writes."
+}

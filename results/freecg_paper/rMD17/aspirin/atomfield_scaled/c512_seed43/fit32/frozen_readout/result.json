@@ -1,0 +1,149 @@
+{
+  "checkpoint_sha256": "ea5afd71ff62a914ecf3f42801be6cbb8c7a7a9faa2d3b2a3d8a08e8e06a81f8",
+  "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "train_rows": [
+    47798,
+    24394,
+    65927,
+    24389,
+    14079,
+    2125,
+    71420,
+    68931,
+    87797,
+    39484,
+    15304,
+    79925,
+    29848,
+    62625,
+    43090,
+    36574,
+    66252,
+    86943,
+    66712,
+    17150,
+    74537,
+    19778,
+    66807,
+    10498,
+    47380,
+    2813,
+    25051,
+    2228,
+    70019,
+    77861,
+    78595,
+    25467
+  ],
+  "frames": 32,
+  "test_frames": 0,
+  "validation_frames": 0,
+  "channels": 512,
+  "coefficients": 1186560,
+  "intercept": true,
+  "replay_device": "cpu",
+  "threads": 10,
+  "force_weight": 10.0,
+  "estimated_grid": {
+    "1e-06": {
+      "energy_mae_eV": 0.020650749113741117,
+      "force_mae_eV_A": 0.22887965865326768
+    },
+    "1e-08": {
+      "energy_mae_eV": 0.011945158061769663,
+      "force_mae_eV_A": 0.167072749080025
+    },
+    "1e-10": {
+      "energy_mae_eV": 0.007197095453279581,
+      "force_mae_eV_A": 0.11269534176401635
+    },
+    "1e-12": {
+      "energy_mae_eV": 0.0026899604433213166,
+      "force_mae_eV_A": 0.0617204912885487
+    },
+    "1e-14": {
+      "energy_mae_eV": 0.0004886200024666969,
+      "force_mae_eV_A": 0.02671530861307651
+    }
+  },
+  "epoch": 480,
+  "updates": 960,
+  "estimated_grid_description": "Dual FP64 ridge residuals on the same 32 training frames. Direct replay decides the attainable errors.",
+  "selected_by": "minimum force MAE among replayed heads on those same 32 frames per precision",
+  "spectrum": {
+    "largest": 251466.2546569149,
+    "resolved_above_1e14_inverse": 1079
+  },
+  "replay": {
+    "fp64": {
+      "batch_size": 1,
+      "original": {
+        "energy_mae_eV": 0.051435838295720945,
+        "force_mae_eV_A": 0.35539346772310154
+      },
+      "grid": {
+        "1e-06": {
+          "energy_mae_eV": 0.020650749115201584,
+          "force_mae_eV_A": 0.22887965864898407
+        },
+        "1e-08": {
+          "energy_mae_eV": 0.011945158098763462,
+          "force_mae_eV_A": 0.16707274900802013
+        },
+        "1e-10": {
+          "energy_mae_eV": 0.007197090602006529,
+          "force_mae_eV_A": 0.1126953322956496
+        },
+        "1e-12": {
+          "energy_mae_eV": 0.002690084169462419,
+          "force_mae_eV_A": 0.06171944881367238
+        },
+        "1e-14": {
+          "energy_mae_eV": 0.0004823112556307135,
+          "force_mae_eV_A": 0.026765766584920102
+        }
+      },
+      "best": {
+        "energy_mae_eV": 0.0004823112556307135,
+        "force_mae_eV_A": 0.026765766584920102
+      },
+      "best_relative_ridge": 1e-14
+    },
+    "fp32": {
+      "batch_size": 16,
+      "original": {
+        "energy_mae_eV": 0.05143694374693853,
+        "force_mae_eV_A": 0.35539347745617905
+      },
+      "grid": {
+        "1e-06": {
+          "energy_mae_eV": 0.020647999935243737,
+          "force_mae_eV_A": 0.22887981776316857
+        },
+        "1e-08": {
+          "energy_mae_eV": 0.011958109242888978,
+          "force_mae_eV_A": 0.16707172256967712
+        },
+        "1e-10": {
+          "energy_mae_eV": 0.007793764163437869,
+          "force_mae_eV_A": 0.11269978559560404
+        },
+        "1e-12": {
+          "energy_mae_eV": 0.005426588827900359,
+          "force_mae_eV_A": 0.061728086973089874
+        },
+        "1e-14": {
+          "energy_mae_eV": 0.02554177426355212,
+          "force_mae_eV_A": 0.028614446073225948
+        }
+      },
+      "best": {
+        "energy_mae_eV": 0.02554177426355212,
+        "force_mae_eV_A": 0.028614446073225948
+      },
+      "best_relative_ridge": 1e-14
+    }
+  },
+  "elapsed_seconds": 212.90320865437388
+}

@@ -1,0 +1,87 @@
+{
+  "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+  "fit_sha256": "def0ec57fce07722b4ed02e3c305c85fa54a903d183154eea867cb4a0c786022",
+  "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "epoch": 180,
+  "channel_ids": [
+    0,
+    16,
+    33,
+    49,
+    66,
+    82,
+    99,
+    115,
+    132,
+    148,
+    165,
+    181,
+    198,
+    214,
+    231,
+    247,
+    264,
+    280,
+    297,
+    313,
+    330,
+    346,
+    363,
+    379,
+    396,
+    412,
+    429,
+    445,
+    462,
+    478,
+    495,
+    511
+  ],
+  "fitted_coefficients": 5040,
+  "intercept_eV": 8602238.919221941,
+  "relative_ridge": 1e-23,
+  "energy_center_kcal_mol": -406274.6015789474,
+  "field_and_normalization_unchanged": true,
+  "unselected_coefficients_zero": true,
+  "readout": "fixed epoch180 lambda 1e-23",
+  "workers": 5,
+  "n_frames": 50,
+  "cpu_seconds_elapsed": 35.24565232452005,
+  "direct_reference_check": {
+    "feature": 1.700029006457271e-16,
+    "random_coordinate_gradient": 2.7755575615628914e-16
+  },
+  "validation": {
+    "termwise_fp64_fp64": {
+      "energy_mae_eV": 0.013955018573883753,
+      "force_mae_eV_A": 0.040192936032326244,
+      "max_energy_difference_vs_native_fp64": 1.689887245692745e-07,
+      "max_force_difference_vs_native_fp64": 8.504684956278652e-08
+    },
+    "late_fp32_fp64": {
+      "energy_mae_eV": 9.14654495479497,
+      "force_mae_eV_A": 0.2135882979001554,
+      "max_energy_difference_vs_native_fp64": 22.265798452596762,
+      "max_force_difference_vs_native_fp64": 1.78074780121824
+    },
+    "late_fp32_fp32": {
+      "energy_mae_eV": 15.310345858198781,
+      "force_mae_eV_A": 3.8807198068935507,
+      "max_energy_difference_vs_native_fp64": 53.60147107110844,
+      "max_force_difference_vs_native_fp64": 34.28918489345233
+    },
+    "termwise_fp32_fp64": {
+      "energy_mae_eV": 2.89539584143038,
+      "force_mae_eV_A": 0.13674317195709204,
+      "max_energy_difference_vs_native_fp64": 8.149072584637311,
+      "max_force_difference_vs_native_fp64": 1.2480739916845778
+    },
+    "termwise_fp32_fp32": {
+      "energy_mae_eV": 9.893086607859983,
+      "force_mae_eV_A": 3.933888148390162,
+      "max_energy_difference_vs_native_fp64": 27.63996307356612,
+      "max_force_difference_vs_native_fp64": 33.78955128817506
+    }
+  }
+}

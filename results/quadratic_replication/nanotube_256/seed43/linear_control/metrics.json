@@ -1,0 +1,78 @@
+{
+  "panel": "nanotube_256",
+  "seed": 43,
+  "source_checkpoint_sha256": "6e417503bfcf62f1ada530f4bcc5866c2a69d6e51bb2bda3c12fc802644ec424",
+  "data_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+  "test_predictions_sha256": "88ea1574acef65cab5f24907a4e3060e8ea3d0f7ad0c72a3b4eac71b96a12467",
+  "selected_backbone_epoch": 14,
+  "species": [
+    1,
+    6
+  ],
+  "n_train": 256,
+  "n_head_weights": 8,
+  "weights": [
+    -114.89044964283262,
+    85.38946252210766,
+    -117.06074194105935,
+    83.78397972362623,
+    -155.84229464326472,
+    1.8348410708119687,
+    142.86599102975933,
+    -168.09511012246386
+  ],
+  "relative_intercept_eV": 10202.868826201584,
+  "solver": {
+    "rank": 8,
+    "columns": 8,
+    "singular_values": [
+      9.741323997030268,
+      1.3801270157356005,
+      0.31611422524838384,
+      0.28521895813707887,
+      0.1831939665405344,
+      0.03637125752336032,
+      0.00743286215263875,
+      0.0055767298498754034
+    ],
+    "condition_number": 1746.7806867581924,
+    "relative_stationarity_residual": 1.3876850873328432e-14,
+    "train_residual_sumsq_per_frame": 1.4125953737896952
+  },
+  "train_order_sha256": "973493643e8caabf7827f354fbf22c0e98181c8d4e1916b67112e0cf9475168e",
+  "splits": {
+    "train": {
+      "energy_mae_eV": 2.435164492141851,
+      "force_mae_eV_A": 0.693649812079796,
+      "force_rmse_eV_A": 0.8859846277170537,
+      "force_norm_ratio": 0.42976595930604944,
+      "force_cosine": 0.4472792317472934,
+      "energy_loss": 0.6123473702305209,
+      "force_loss": 0.8002480035591516,
+      "joint_loss": 1.4125953737896726,
+      "selection_score": 1.2905449526172421
+    },
+    "val": {
+      "energy_mae_eV": 1.4342955519261409,
+      "force_mae_eV_A": 0.7061623296191084,
+      "force_rmse_eV_A": 0.901014631714298,
+      "force_norm_ratio": 0.43165341786141953,
+      "force_cosine": 0.47199022594732426,
+      "energy_loss": 0.164693460228096,
+      "force_loss": 0.8276294063867753,
+      "joint_loss": 0.9923228666148713,
+      "selection_score": 1.060612034163658
+    },
+    "test": {
+      "energy_mae_eV": 1.0674159765292757,
+      "force_mae_eV_A": 0.7385061636178857,
+      "force_rmse_eV_A": 0.938677597385654,
+      "force_norm_ratio": 0.413948947094822,
+      "force_cosine": 0.46115571457246024,
+      "energy_loss": 0.10730474042531474,
+      "force_loss": 0.8982663523893659,
+      "joint_loss": 1.0055710928146806,
+      "selection_score": 1.0043536554373589
+    }
+  }
+}

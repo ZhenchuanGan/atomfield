@@ -1,0 +1,151 @@
+{
+  "basis": "newton",
+  "field_evaluation": "conventional_fp64",
+  "metrics": {
+    "selected_fp64": {
+      "fit_sha256": "c29754a578c22e14471c05976dff300c8a03106ff822fd8160e17e5b2a690423",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-23,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 0.012966636315486136,
+      "force_mae_eV_A": 0.03976414530464625,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 2.1479506587748776e-08,
+        "max_abs_energy_eV": 7.191707429576866e-08,
+        "mean_abs_force_eV_A": 8.445860482556243e-09,
+        "max_abs_force_eV_A": 1.1283191270194948e-07
+      },
+      "baseline": "weak_ridge/direct_predictions.npz",
+      "baseline_array_prefix": "fp64_",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 28,
+          "ties": 0,
+          "delta_baseline_minus_new": 0.0009883754183778106,
+          "delta_mean_percentile95": [
+            -0.0012141754564205,
+            0.0035894764641212743
+          ]
+        },
+        "force": {
+          "new_wins": 28,
+          "ties": 0,
+          "delta_baseline_minus_new": 0.0004287903505042336,
+          "delta_mean_percentile95": [
+            -0.0008695725371801116,
+            0.0016475232329567235
+          ]
+        }
+      }
+    },
+    "anchor_fp64": {
+      "fit_sha256": "99a48d35e1d1e6050c14141f0ab70d5f0d970f2df3f1b8c1152c8b448ecccc58",
+      "normalization_sha256": "ee64c9ae494d40300c168f126b12728b2f7e250ff07bc1f0bff1a2760caf0df5",
+      "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+      "ridge": 1e-12,
+      "channel_ids": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115,
+        132,
+        148,
+        165,
+        181,
+        198,
+        214,
+        231,
+        247,
+        264,
+        280,
+        297,
+        313,
+        330,
+        346,
+        363,
+        379,
+        396,
+        412,
+        429,
+        445,
+        462,
+        478,
+        495,
+        511
+      ],
+      "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+      "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+      "energy_mae_eV": 0.024802391522611596,
+      "force_mae_eV_A": 0.07442184775944473,
+      "matrix_disagreement": {
+        "mean_abs_energy_eV": 7.562943590052467e-10,
+        "max_abs_energy_eV": 2.248541075555721e-09,
+        "mean_abs_force_eV_A": 2.339259052812117e-10,
+        "max_abs_force_eV_A": 1.6343193465218064e-09
+      },
+      "baseline": "direct_predictions.npz",
+      "baseline_array_prefix": "fp64_",
+      "paired_versus_original_probes": {
+        "energy": {
+          "new_wins": 24,
+          "ties": 0,
+          "delta_baseline_minus_new": -0.001197811669617008,
+          "delta_mean_percentile95": [
+            -0.0054051235368176,
+            0.0029077788564526408
+          ]
+        },
+        "force": {
+          "new_wins": 42,
+          "ties": 0,
+          "delta_baseline_minus_new": 0.0069720080715844545,
+          "delta_mean_percentile95": [
+            0.004649368114959222,
+            0.009377569301684117
+          ]
+        }
+      }
+    }
+  },
+  "validation_frames": 50
+}

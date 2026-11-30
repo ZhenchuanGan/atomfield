@@ -1,0 +1,130 @@
+{
+  "name": "nanotube_256",
+  "atoms": 370,
+  "source_rows": 5032,
+  "source_filename": "atomfield-md22-nanotube.parquet",
+  "raw_sha256": "f697c985fec571bbaa744e03f717dabb362191d1d9f2540368f80d52079c0376",
+  "subset_sha256": "622bae28c9cd73a8034738e494ffd1761e208e0a9077f6ffcbc25fdf6b7d5bf9",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [352,atoms,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_double_walled_nanotube/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_double_walled_nanotube",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 5031,
+  "absent_frame_ids_within_source_span": 0,
+  "split_method": "Keep the same fractional train/validation/test blocks in native trajectory time, exclude all 56 earlier pilot frame IDs, and take the valid original frame nearest the midpoint of each equal-duration bin. An exact tie uses the earlier frame. No labels involved.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      5,
+      2762
+    ],
+    "val": [
+      3279,
+      3766
+    ],
+    "test": [
+      4283,
+      5026
+    ]
+  },
+  "excluded_subset_sha256": "94611b97be986d435d35c7b0dfce37fc9628e28dc33e616d47e0c72359ac19f7",
+  "excluded_frame_ids": [
+    43,
+    129,
+    216,
+    302,
+    389,
+    475,
+    562,
+    648,
+    734,
+    821,
+    907,
+    994,
+    1080,
+    1167,
+    1253,
+    1340,
+    1426,
+    1513,
+    1599,
+    1686,
+    1772,
+    1859,
+    1945,
+    2032,
+    2118,
+    2204,
+    2291,
+    2377,
+    2464,
+    2550,
+    2637,
+    2723,
+    3301,
+    3364,
+    3427,
+    3490,
+    3553,
+    3616,
+    3679,
+    3742,
+    4300,
+    4347,
+    4394,
+    4442,
+    4489,
+    4536,
+    4583,
+    4630,
+    4678,
+    4725,
+    4772,
+    4819,
+    4866,
+    4914,
+    4961,
+    5008
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "model": "tied",
+  "depth": 4,
+  "seed": 43,
+  "graph": "bond",
+  "parameters": 53,
+  "epochs": 120,
+  "batch": 16,
+  "best_epoch": 120,
+  "history": [
+    {
+      "epoch": 0,
+      "energy_mae_eV": 0.21995098816773603,
+      "cartesian_force_mae_eV_A": 2.9098458731069186,
+      "torque_mae_eV_rad": 0.12473608252766943,
+      "selection_score": 1.690495858672206
+    },
+    {
+      "epoch": 1,
+      "energy_mae_eV": 0.2624998741175539,
+      "cartesian_force_mae_eV_A": 2.1197282291290938,
+      "torque_mae_eV_rad": 0.12629545573628995,
+      "selection_score": 1.9184582615289214
+    },
+    {
+      "epoch": 2,
+      "energy_mae_eV": 0.28673583738222247,
+      "cartesian_force_mae_eV_A": 1.6140276623434155,
+      "torque_mae_eV_rad": 0.12765924713732738,
+      "selection_score": 2.0503934910011985
+    },
+    {
+      "epoch": 3,
+      "energy_mae_eV": 0.300193441243543,
+      "cartesian_force_mae_eV_A": 1.2633269912712144,
+      "torque_mae_eV_rad": 0.12832164382756273,
+      "selection_score": 2.1232372895876286
+    },
+    {
+      "epoch": 4,
+      "energy_mae_eV": 0.3062464432838232,
+      "cartesian_force_mae_eV_A": 0.9934308937214634,
+      "torque_mae_eV_rad": 0.12784360690461702,
+      "selection_score": 2.15259554476295
+    },
+    {
+      "epoch": 5,
+      "energy_mae_eV": 0.30491372401818945,
+      "cartesian_force_mae_eV_A": 0.7656461436222024,
+      "torque_mae_eV_rad": 0.12587514660045732,
+      "selection_score": 2.1370303102813413
+    },
+    {
+      "epoch": 6,
+      "energy_mae_eV": 0.2952082596749274,
+      "cartesian_force_mae_eV_A": 0.5625489490232195,
+      "torque_mae_eV_rad": 0.12188181258978384,
+      "selection_score": 2.0690665699199147
+    },
+    {
+      "epoch": 7,
+      "energy_mae_eV": 0.27492616102102113,
+      "cartesian_force_mae_eV_A": 0.37418320841773545,
+      "torque_mae_eV_rad": 0.11543826912634594,
+      "selection_score": 1.935384379644511
+    },
+    {
+      "epoch": 8,
+      "energy_mae_eV": 0.24109924872457328,
+      "cartesian_force_mae_eV_A": 0.21225259860872123,
+      "torque_mae_eV_rad": 0.10583920131806952,
+      "selection_score": 1.7174631285106632
+    },
+    {
+      "epoch": 9,
+      "energy_mae_eV": 0.19247694023003217,
+      "cartesian_force_mae_eV_A": 0.22873046773295347,
+      "torque_mae_eV_rad": 0.09377759130848502,
+      "selection_score": 1.4118451947233803
+    },
+    {
+      "epoch": 10,
+      "energy_mae_eV": 0.13887631351707214,
+      "cartesian_force_mae_eV_A": 0.35023345632735764,
+      "torque_mae_eV_rad": 0.08312264429688523,
+      "selection_score": 1.0865295665237806
+    },
+    {
+      "epoch": 11,
+      "energy_mae_eV": 0.10264553766245836,
+      "cartesian_force_mae_eV_A": 0.3549367160833845,
+      "torque_mae_eV_rad": 0.07748075694234832,
+      "selection_score": 0.8734835005645476
+    },
+    {
+      "epoch": 12,
+      "energy_mae_eV": 0.08975558172313726,
+      "cartesian_force_mae_eV_A": 0.26537354876595703,
+      "torque_mae_eV_rad": 0.07567612147351425,
+      "selection_score": 0.7985765064267176
+    },
+    {
+      "epoch": 13,
+      "energy_mae_eV": 0.07815274906627902,
+      "cartesian_force_mae_eV_A": 0.2474052308625221,
+      "torque_mae_eV_rad": 0.074069311556349,
+      "selection_score": 0.7312266814903712
+    },
+    {
+      "epoch": 14,
+      "energy_mae_eV": 0.05842383205353933,
+      "cartesian_force_mae_eV_A": 0.2604773800242158,
+      "torque_mae_eV_rad": 0.07224529956620844,
+      "selection_score": 0.6206938618794384
+    },
+    {
+      "epoch": 15,
+      "energy_mae_eV": 0.045142270863898284,
+      "cartesian_force_mae_eV_A": 0.26766034850919357,
+      "torque_mae_eV_rad": 0.07103894853145273,
+      "selection_score": 0.5463775708367891
+    },
+    {
+      "epoch": 16,
+      "energy_mae_eV": 0.042131762647372,
+      "cartesian_force_mae_eV_A": 0.27610362493313856,
+      "torque_mae_eV_rad": 0.07071169385808387,
+      "selection_score": 0.5292962473759264
+    },
+    {
+      "epoch": 17,
+      "energy_mae_eV": 0.0416722612791216,
+      "cartesian_force_mae_eV_A": 0.2852460754413242,
+      "torque_mae_eV_rad": 0.07050957936790649,
+      "selection_score": 0.5260212487045105
+    },
+    {
+      "epoch": 18,
+      "energy_mae_eV": 0.04154373051819059,
+      "cartesian_force_mae_eV_A": 0.29221625186846456,
+      "torque_mae_eV_rad": 0.07037502273529682,
+      "selection_score": 0.5247627451741599
+    },
+    {
+      "epoch": 19,
+      "energy_mae_eV": 0.04122387296940884,
+      "cartesian_force_mae_eV_A": 0.29469360243804893,
+      "torque_mae_eV_rad": 0.07026007704007303,
+      "selection_score": 0.5225960227405049
+    },
+    {
+      "epoch": 20,
+      "energy_mae_eV": 0.041249934536228355,
+      "cartesian_force_mae_eV_A": 0.29670786910401187,
+      "torque_mae_eV_rad": 0.07018471661478082,
+      "selection_score": 0.5224007115523583
+    },
+    {
+      "epoch": 21,
+      "energy_mae_eV": 0.04129357398420352,
+      "cartesian_force_mae_eV_A": 0.2982319451884601,
+      "torque_mae_eV_rad": 0.07010907507783976,
+      "selection_score": 0.5222955155135474
+    },
+    {
+      "epoch": 22,
+      "energy_mae_eV": 0.041005697289318854,
+      "cartesian_force_mae_eV_A": 0.2985214314338572,
+      "torque_mae_eV_rad": 0.07000662898590998,
+      "selection_score": 0.5203498508310325
+    },
+    {
+      "epoch": 23,
+      "energy_mae_eV": 0.04110823076813725,
+      "cartesian_force_mae_eV_A": 0.2990193534670255,
+      "torque_mae_eV_rad": 0.0699212957281371,
+      "selection_score": 0.520508180060968
+    },
+    {
+      "epoch": 24,
+      "energy_mae_eV": 0.040907699760727126,
+      "cartesian_force_mae_eV_A": 0.29904719665878504,
+      "torque_mae_eV_rad": 0.0698074259758211,
+      "selection_score": 0.51896629722996
+    },
+    {
+      "epoch": 25,
+      "energy_mae_eV": 0.04106798523537215,
+      "cartesian_force_mae_eV_A": 0.2996871783800207,
+      "torque_mae_eV_rad": 0.06971143453053599,
+      "selection_score": 0.5193779750784384
+    },
+    {
+      "epoch": 26,
+      "energy_mae_eV": 0.041110413359517234,
+      "cartesian_force_mae_eV_A": 0.29971874923507136,
+      "torque_mae_eV_rad": 0.0696140122462105,
+      "selection_score": 0.5191708908325268
+    },
+    {
+      "epoch": 27,
+      "energy_mae_eV": 0.04044047655245093,
+      "cartesian_force_mae_eV_A": 0.29787202882108554,
+      "torque_mae_eV_rad": 0.06947905031619425,
+      "selection_score": 0.5150970239175093
+    },
+    {
+      "epoch": 28,
+      "energy_mae_eV": 0.03986371924955025,
+      "cartesian_force_mae_eV_A": 0.2956893806181076,
+      "torque_mae_eV_rad": 0.06931636900624168,
+      "selection_score": 0.5113857360607573
+    },
+    {
+      "epoch": 29,
+      "energy_mae_eV": 0.04017735362251882,
+      "cartesian_force_mae_eV_A": 0.2966555530374142,
+      "torque_mae_eV_rad": 0.0692248069319479,
+      "selection_score": 0.5126137790598251
+    },
+    {
+      "epoch": 30,
+      "energy_mae_eV": 0.040558414318778054,
+      "cartesian_force_mae_eV_A": 0.2977162855260838,
+      "torque_mae_eV_rad": 0.06913752709879749,
+      "selection_score": 0.5142110181404549
+    },
+    {
+      "epoch": 31,
+      "energy_mae_eV": 0.039614384745931625,
+      "cartesian_force_mae_eV_A": 0.2938423462348771,
+      "torque_mae_eV_rad": 0.0689603194953148,
+      "selection_score": 0.508527331698885
+    },
+    {
+      "epoch": 32,
+      "energy_mae_eV": 0.03977313224601154,
+      "cartesian_force_mae_eV_A": 0.29353305242555683,
+      "torque_mae_eV_rad": 0.06887321654069702,
+      "selection_score": 0.5089700275449388
+    },
+    {
+      "epoch": 33,
+      "energy_mae_eV": 0.03976090891932039,
+      "cartesian_force_mae_eV_A": 0.29266596396465633,
+      "torque_mae_eV_rad": 0.06876213294500197,
+      "selection_score": 0.5084189721508394
+    },
+    {
+      "epoch": 34,
+      "energy_mae_eV": 0.03933112648855637,
+      "cartesian_force_mae_eV_A": 0.289922307407954,
+      "torque_mae_eV_rad": 0.06859561044242897,
+      "selection_score": 0.5054546262897022
+    },
+    {
+      "epoch": 35,
+      "energy_mae_eV": 0.03953280715991891,
+      "cartesian_force_mae_eV_A": 0.2906063578312977,
+      "torque_mae_eV_rad": 0.06849978501240893,
+      "selection_score": 0.5060821557495927
+    },
+    {
+      "epoch": 36,
+      "energy_mae_eV": 0.03944732179824659,
+      "cartesian_force_mae_eV_A": 0.28990278070918474,
+      "torque_mae_eV_rad": 0.06837532948058243,
+      "selection_score": 0.5050916835642556
+    },
+    {
+      "epoch": 37,
+      "energy_mae_eV": 0.03909805663182349,
+      "cartesian_force_mae_eV_A": 0.28812841216546303,
+      "torque_mae_eV_rad": 0.06821910413320506,
+      "selection_score": 0.5025909636871787
+    },
+    {
+      "epoch": 38,
+      "energy_mae_eV": 0.03932733022729344,
+      "cartesian_force_mae_eV_A": 0.28869974604259485,
+      "torque_mae_eV_rad": 0.0681270759730555,
+      "selection_score": 0.5033785541218052
+    },
+    {
+      "epoch": 39,
+      "energy_mae_eV": 0.0387797472998459,
+      "cartesian_force_mae_eV_A": 0.2857345479660494,
+      "torque_mae_eV_rad": 0.06793743041093235,
+      "selection_score": 0.49970053697222006
+    },
+    {
+      "epoch": 40,
+      "energy_mae_eV": 0.03882948752949547,
+      "cartesian_force_mae_eV_A": 0.28560660594599985,
+      "torque_mae_eV_rad": 0.06782156022201842,
+      "selection_score": 0.49945048662799973
+    },
+    {
+      "epoch": 41,
+      "energy_mae_eV": 0.03891624590594564,
+      "cartesian_force_mae_eV_A": 0.28455950915263317,
+      "torque_mae_eV_rad": 0.0677106308856546,
+      "selection_score": 0.49941449740641575
+    },
+    {
+      "epoch": 42,
+      "energy_mae_eV": 0.03856657384763434,
+      "cartesian_force_mae_eV_A": 0.2824391027957595,
+      "torque_mae_eV_rad": 0.06754020285725444,
+      "selection_score": 0.49684932906129686
+    },
+    {
+      "epoch": 43,
+      "energy_mae_eV": 0.03875953420347834,
+      "cartesian_force_mae_eV_A": 0.2831418036992956,
+      "torque_mae_eV_rad": 0.06743765860712857,
+      "selection_score": 0.49740205256854775
+    },
+    {
+      "epoch": 44,
+      "energy_mae_eV": 0.038592148413737065,
+      "cartesian_force_mae_eV_A": 0.28213943592334934,
+      "torque_mae_eV_rad": 0.06729378667411157,
+      "selection_score": 0.49590074304115583
+    },
+    {
+      "epoch": 45,
+      "energy_mae_eV": 0.038169279349681486,
+      "cartesian_force_mae_eV_A": 0.28032669722082154,
+      "torque_mae_eV_rad": 0.06709830356559328,
+      "selection_score": 0.49284521987867724
+    },
+    {
+      "epoch": 46,
+      "energy_mae_eV": 0.038678566568200505,
+      "cartesian_force_mae_eV_A": 0.28128763951681873,
+      "torque_mae_eV_rad": 0.06702564155375158,
+      "selection_score": 0.4951729838169434
+    },
+    {
+      "epoch": 47,
+      "energy_mae_eV": 0.03858805927183662,
+      "cartesian_force_mae_eV_A": 0.27987744273564824,
+      "torque_mae_eV_rad": 0.06689688860914673,
+      "selection_score": 0.49413755274031257
+    },
+    {
+      "epoch": 48,
+      "energy_mae_eV": 0.037682736608555735,
+      "cartesian_force_mae_eV_A": 0.2761369739297582,
+      "torque_mae_eV_rad": 0.06662471468668069,
+      "selection_score": 0.4882382225546066
+    },
+    {
+      "epoch": 49,
+      "energy_mae_eV": 0.0378108646610454,
+      "cartesian_force_mae_eV_A": 0.275572594904339,
+      "torque_mae_eV_rad": 0.06650181387395643,
+      "selection_score": 0.4883646822682156
+    },
+    {
+      "epoch": 50,
+      "energy_mae_eV": 0.03798753367006587,
+      "cartesian_force_mae_eV_A": 0.2758655364580265,
+      "torque_mae_eV_rad": 0.06637509663885272,
+      "selection_score": 0.488726650293028
+    },
+    {
+      "epoch": 51,
+      "energy_mae_eV": 0.037360662137855855,
+      "cartesian_force_mae_eV_A": 0.2724752526104961,
+      "torque_mae_eV_rad": 0.06612857011435797,
+      "selection_score": 0.48438694131629556
+    },
+    {
+      "epoch": 52,
+      "energy_mae_eV": 0.038068357856050596,
+      "cartesian_force_mae_eV_A": 0.27397813887013456,
+      "torque_mae_eV_rad": 0.06611189512186283,
+      "selection_score": 0.48799151717985134
+    },
+    {
+      "epoch": 53,
+      "energy_mae_eV": 0.03725778307137327,
+      "cartesian_force_mae_eV_A": 0.27048468771565354,
+      "torque_mae_eV_rad": 0.0658745799738215,
+      "selection_score": 0.4827375648950831
+    },
+    {
+      "epoch": 54,
+      "energy_mae_eV": 0.03716260596947395,
+      "cartesian_force_mae_eV_A": 0.268591529295269,
+      "torque_mae_eV_rad": 0.06571485517472836,
+      "selection_score": 0.48154193382915644
+    },
+    {
+      "epoch": 55,
+      "energy_mae_eV": 0.03758602475298144,
+      "cartesian_force_mae_eV_A": 0.26860680878323223,
+      "torque_mae_eV_rad": 0.06561323203134982,
+      "selection_score": 0.48329634872550775
+    },
+    {
+      "epoch": 56,
+      "energy_mae_eV": 0.03689270565519836,
+      "cartesian_force_mae_eV_A": 0.26500299946610395,
+      "torque_mae_eV_rad": 0.0653565856160246,
+      "selection_score": 0.47856690931469775
+    },
+    {
+      "epoch": 57,
+      "energy_mae_eV": 0.03683052154139453,
+      "cartesian_force_mae_eV_A": 0.2642597135910138,
+      "torque_mae_eV_rad": 0.06519222978229794,
+      "selection_score": 0.47752241147644736
+    },
+    {
+      "epoch": 58,
+      "energy_mae_eV": 0.036475092978854755,
+      "cartesian_force_mae_eV_A": 0.26191617409453644,
+      "torque_mae_eV_rad": 0.06493864581071036,
+      "selection_score": 0.47456236583161815
+    },
+    {
+      "epoch": 59,
+      "energy_mae_eV": 0.03660820983383827,
+      "cartesian_force_mae_eV_A": 0.26216363462768033,
+      "torque_mae_eV_rad": 0.06481126183033177,
+      "selection_score": 0.47469507530051924
+    },
+    {
+      "epoch": 60,
+      "energy_mae_eV": 0.03642926428261308,
+      "cartesian_force_mae_eV_A": 0.2602142899297966,
+      "torque_mae_eV_rad": 0.0646343234773394,
+      "selection_score": 0.4729885671827637
+    },
+    {
+      "epoch": 61,
+      "energy_mae_eV": 0.03629862540450984,
+      "cartesian_force_mae_eV_A": 0.2589400651489914,
+      "torque_mae_eV_rad": 0.0644703540034651,
+      "selection_score": 0.47159001860102234
+    },
+    {
+      "epoch": 62,
+      "energy_mae_eV": 0.035884072825808744,
+      "cartesian_force_mae_eV_A": 0.2558022280540789,
+      "torque_mae_eV_rad": 0.06418240755721079,
+      "selection_score": 0.4681719037171028
+    },
+    {
+      "epoch": 63,
+      "energy_mae_eV": 0.03610333521893192,
+      "cartesian_force_mae_eV_A": 0.25659400661699083,
+      "torque_mae_eV_rad": 0.06407590897641544,
+      "selection_score": 0.4688439588247266
+    },
+    {
+      "epoch": 64,
+      "energy_mae_eV": 0.035739890450722386,
+      "cartesian_force_mae_eV_A": 0.2536435298366416,
+      "torque_mae_eV_rad": 0.0638285559732145,
+      "selection_score": 0.46586960147996037
+    },
+    {
+      "epoch": 65,
+      "energy_mae_eV": 0.03545375566685177,
+      "cartesian_force_mae_eV_A": 0.2507798636965301,
+      "torque_mae_eV_rad": 0.06357383013428368,
+      "selection_score": 0.4632646509420472
+    },
+    {
+      "epoch": 66,
+      "energy_mae_eV": 0.0352859047911517,
+      "cartesian_force_mae_eV_A": 0.24875364517381637,
+      "torque_mae_eV_rad": 0.0633256001761424,
+      "selection_score": 0.46130290912160843
+    },
+    {
+      "epoch": 67,
+      "energy_mae_eV": 0.03529650607306996,
+      "cartesian_force_mae_eV_A": 0.24915627864282708,
+      "torque_mae_eV_rad": 0.06319342177642005,
+      "selection_score": 0.4607778862307624
+    },
+    {
+      "epoch": 68,
+      "energy_mae_eV": 0.03498988612350461,
+      "cartesian_force_mae_eV_A": 0.24621899501750258,
+      "torque_mae_eV_rad": 0.06292770398109339,
+      "selection_score": 0.4580182357421809
+    },
+    {
+      "epoch": 69,
+      "energy_mae_eV": 0.034875497549698015,
+      "cartesian_force_mae_eV_A": 0.2449979779292412,
+      "torque_mae_eV_rad": 0.06276390895294466,
+      "selection_score": 0.4567049025332687
+    },
+    {
+      "epoch": 70,
+      "energy_mae_eV": 0.034707030316245134,
+      "cartesian_force_mae_eV_A": 0.24268946176510742,
+      "torque_mae_eV_rad": 0.0625570496907766,
+      "selection_score": 0.4549215288289409
+    },
+    {
+      "epoch": 71,
+      "energy_mae_eV": 0.03451434225601492,
+      "cartesian_force_mae_eV_A": 0.2393265078912259,
+      "torque_mae_eV_rad": 0.06225953190257542,
+      "selection_score": 0.4526143942707913
+    },
+    {
+      "epoch": 72,
+      "energy_mae_eV": 0.03473505232926989,
+      "cartesian_force_mae_eV_A": 0.23959558097171965,
+      "torque_mae_eV_rad": 0.06217602753934837,
+      "selection_score": 0.453394891665011
+    },
+    {
+      "epoch": 73,
+      "energy_mae_eV": 0.03426684096199381,
+      "cartesian_force_mae_eV_A": 0.2335787000529804,
+      "torque_mae_eV_rad": 0.06174355440199341,
+      "selection_score": 0.4490636112605389
+    },
+    {
+      "epoch": 74,
+      "energy_mae_eV": 0.034098995752580186,
+      "cartesian_force_mae_eV_A": 0.2326489602233996,
+      "torque_mae_eV_rad": 0.0616130923106248,
+      "selection_score": 0.44761876846372395
+    },
+    {
+      "epoch": 75,
+      "energy_mae_eV": 0.033972941595192714,
+      "cartesian_force_mae_eV_A": 0.23122216906742665,
+      "torque_mae_eV_rad": 0.061416616749273255,
+      "selection_score": 0.4461013803395859
+    },
+    {
+      "epoch": 76,
+      "energy_mae_eV": 0.033708431639117666,
+      "cartesian_force_mae_eV_A": 0.22799297719602293,
+      "torque_mae_eV_rad": 0.06108161735455247,
+      "selection_score": 0.44325649855915716
+    },
+    {
+      "epoch": 77,
+      "energy_mae_eV": 0.033684578133413495,
+      "cartesian_force_mae_eV_A": 0.22899343183055937,
+      "torque_mae_eV_rad": 0.060977470478285,
+      "selection_score": 0.44267544779067475
+    },
+    {
+      "epoch": 78,
+      "energy_mae_eV": 0.03345832515867841,
+      "cartesian_force_mae_eV_A": 0.22439595508942603,
+      "torque_mae_eV_rad": 0.06046563518816897,
+      "selection_score": 0.43925326795119013
+    },
+    {
+      "epoch": 79,
+      "energy_mae_eV": 0.0333430440606357,
+      "cartesian_force_mae_eV_A": 0.2264475859094407,
+      "torque_mae_eV_rad": 0.06043292703813686,
+      "selection_score": 0.43851062164382837
+    },
+    {
+      "epoch": 80,
+      "energy_mae_eV": 0.033222615185698155,
+      "cartesian_force_mae_eV_A": 0.2190192980292015,
+      "torque_mae_eV_rad": 0.05991816961189932,
+      "selection_score": 0.43562556467045876
+    },
+    {
+      "epoch": 81,
+      "energy_mae_eV": 0.0328216791394888,
+      "cartesian_force_mae_eV_A": 0.2193478776885164,
+      "torque_mae_eV_rad": 0.05984975961130794,
+      "selection_score": 0.4332417324502502
+    },
+    {
+      "epoch": 82,
+      "energy_mae_eV": 0.03262218058427964,
+      "cartesian_force_mae_eV_A": 0.21488292630258352,
+      "torque_mae_eV_rad": 0.05946141153965406,
+      "selection_score": 0.43050056140846193
+    },
+    {
+      "epoch": 83,
+      "energy_mae_eV": 0.03242780552713302,
+      "cartesian_force_mae_eV_A": 0.21254267329324442,
+      "torque_mae_eV_rad": 0.059181320446991856,
+      "selection_score": 0.4282611436028641
+    },
+    {
+      "epoch": 84,
+      "energy_mae_eV": 0.03232730327630092,
+      "cartesian_force_mae_eV_A": 0.20969887652552568,
+      "torque_mae_eV_rad": 0.05882096659618839,
+      "selection_score": 0.4261573009918579
+    },
+    {
+      "epoch": 85,
+      "energy_mae_eV": 0.032091130741505186,
+      "cartesian_force_mae_eV_A": 0.20710759834144354,
+      "torque_mae_eV_rad": 0.058544075363536674,
+      "selection_score": 0.4237147134352782
+    },
+    {
+      "epoch": 86,
+      "energy_mae_eV": 0.03186806331190951,
+      "cartesian_force_mae_eV_A": 0.20500749294480428,
+      "torque_mae_eV_rad": 0.05825201984586357,
+      "selection_score": 0.4212736763289159
+    },
+    {
+      "epoch": 87,
+      "energy_mae_eV": 0.03172672063065006,
+      "cartesian_force_mae_eV_A": 0.20249433531521746,
+      "torque_mae_eV_rad": 0.05790641039734161,
+      "selection_score": 0.4190223052237032
+    },
+    {
+      "epoch": 88,
+      "energy_mae_eV": 0.031534278240379,
+      "cartesian_force_mae_eV_A": 0.1997267750680834,
+      "torque_mae_eV_rad": 0.057602509203749805,
+      "selection_score": 0.41668843133613404
+    },
+    {
+      "epoch": 89,
+      "energy_mae_eV": 0.031226306633330977,
+      "cartesian_force_mae_eV_A": 0.1984390548766463,
+      "torque_mae_eV_rad": 0.05732156522145751,
+      "selection_score": 0.41385493056235456
+    },
+    {
+      "epoch": 90,
+      "energy_mae_eV": 0.031046139026747906,
+      "cartesian_force_mae_eV_A": 0.19591063711313786,
+      "torque_mae_eV_rad": 0.0569711811460135,
+      "selection_score": 0.41138083839415274
+    },
+    {
+      "epoch": 91,
+      "energy_mae_eV": 0.030767370222658047,
+      "cartesian_force_mae_eV_A": 0.19573153680548952,
+      "torque_mae_eV_rad": 0.05664858786543513,
+      "selection_score": 0.40851630508712855
+    },
+    {
+      "epoch": 92,
+      "energy_mae_eV": 0.030881931397718193,
+      "cartesian_force_mae_eV_A": 0.18970782153254978,
+      "torque_mae_eV_rad": 0.05620109593964046,
+      "selection_score": 0.4071476673728913
+    },
+    {
+      "epoch": 93,
+      "energy_mae_eV": 0.030278554305026812,
+      "cartesian_force_mae_eV_A": 0.19505501032632183,
+      "torque_mae_eV_rad": 0.055998213460225744,
+      "selection_score": 0.4031216032216135
+    },
+    {
+      "epoch": 94,
+      "energy_mae_eV": 0.0304697741435427,
+      "cartesian_force_mae_eV_A": 0.1850024962502498,
+      "torque_mae_eV_rad": 0.055490835117690304,
+      "selection_score": 0.40188851147601967
+    },
+    {
+      "epoch": 95,
+      "energy_mae_eV": 0.029924847176472175,
+      "cartesian_force_mae_eV_A": 0.18687212966556094,
+      "torque_mae_eV_rad": 0.05524646473924731,
+      "selection_score": 0.397984115945337
+    },
+    {
+      "epoch": 96,
+      "energy_mae_eV": 0.029707130510770643,
+      "cartesian_force_mae_eV_A": 0.18590086358305682,
+      "torque_mae_eV_rad": 0.05486310882469361,
+      "selection_score": 0.3951701788385634
+    },
+    {
+      "epoch": 97,
+      "energy_mae_eV": 0.029410032415122897,
+      "cartesian_force_mae_eV_A": 0.18789220739283682,
+      "torque_mae_eV_rad": 0.054493187651464776,
+      "selection_score": 0.3920026750189441
+    },
+    {
+      "epoch": 98,
+      "energy_mae_eV": 0.029388695737151097,
+      "cartesian_force_mae_eV_A": 0.18459284887744357,
+      "torque_mae_eV_rad": 0.05401453885009328,
+      "selection_score": 0.3897910579947934
+    },
+    {
+      "epoch": 99,
+      "energy_mae_eV": 0.029336557616778336,
+      "cartesian_force_mae_eV_A": 0.18111626466617353,
+      "torque_mae_eV_rad": 0.05356027107677076,
+      "selection_score": 0.387526377232441
+    },
+    {
+      "epoch": 100,
+      "energy_mae_eV": 0.028537469444951037,
+      "cartesian_force_mae_eV_A": 0.19053031896056574,
+      "torque_mae_eV_rad": 0.053443119316701856,
+      "selection_score": 0.3828595019401166
+    },
+    {
+      "epoch": 101,
+      "energy_mae_eV": 0.028703274475667957,
+      "cartesian_force_mae_eV_A": 0.17700927364058824,
+      "torque_mae_eV_rad": 0.052876046496262645,
+      "selection_score": 0.38123234208171747
+    },
+    {
+      "epoch": 102,
+      "energy_mae_eV": 0.028558163431895753,
+      "cartesian_force_mae_eV_A": 0.1791413254567904,
+      "torque_mae_eV_rad": 0.05240289499186299,
+      "selection_score": 0.37840162014587764
+    },
+    {
+      "epoch": 103,
+      "energy_mae_eV": 0.028093696687873565,
+      "cartesian_force_mae_eV_A": 0.18155414852400617,
+      "torque_mae_eV_rad": 0.052084636869435215,
+      "selection_score": 0.3745910763587962
+    },
+    {
+      "epoch": 104,
+      "energy_mae_eV": 0.028315710835576394,
+      "cartesian_force_mae_eV_A": 0.17344305695412635,
+      "torque_mae_eV_rad": 0.05153950417021703,
+      "selection_score": 0.37335231728533413
+    },
+    {
+      "epoch": 105,
+      "energy_mae_eV": 0.027802223923280193,
+      "cartesian_force_mae_eV_A": 0.17901675693718094,
+      "torque_mae_eV_rad": 0.0511730603065248,
+      "selection_score": 0.36907554331921827
+    },
+    {
+      "epoch": 106,
+      "energy_mae_eV": 0.027990776652331045,
+      "cartesian_force_mae_eV_A": 0.17582823982306234,
+      "torque_mae_eV_rad": 0.050652866594400194,
+      "selection_score": 0.3677723459331197
+    },
+    {
+      "epoch": 107,
+      "energy_mae_eV": 0.027409179688092155,
+      "cartesian_force_mae_eV_A": 0.18107420148306333,
+      "torque_mae_eV_rad": 0.05025510849039635,
+      "selection_score": 0.36300418235236764
+    },
+    {
+      "epoch": 108,
+      "energy_mae_eV": 0.02767370422587975,
+      "cartesian_force_mae_eV_A": 0.17537527996863184,
+      "torque_mae_eV_rad": 0.04978771722983666,
+      "selection_score": 0.3623275399199985
+    },
+    {
+      "epoch": 109,
+      "energy_mae_eV": 0.027251503982354174,
+      "cartesian_force_mae_eV_A": 0.17771836550578873,
+      "torque_mae_eV_rad": 0.049378252237317725,
+      "selection_score": 0.358336350695369
+    },
+    {
+      "epoch": 110,
+      "energy_mae_eV": 0.02648823023131193,
+      "cartesian_force_mae_eV_A": 0.18417771517184373,
+      "torque_mae_eV_rad": 0.04904302770718185,
+      "selection_score": 0.3528984999355966
+    },
+    {
+      "epoch": 111,
+      "energy_mae_eV": 0.026387924172705014,
+      "cartesian_force_mae_eV_A": 0.18287815686570236,
+      "torque_mae_eV_rad": 0.04855065958422929,
+      "selection_score": 0.3502162814922022
+    },
+    {
+      "epoch": 112,
+      "energy_mae_eV": 0.026835230763391296,
+      "cartesian_force_mae_eV_A": 0.17429300468501951,
+      "torque_mae_eV_rad": 0.04808054065350852,
+      "selection_score": 0.35047755130705915
+    },
+    {
+      "epoch": 113,
+      "energy_mae_eV": 0.025780246446740696,
+      "cartesian_force_mae_eV_A": 0.18162445329301008,
+      "torque_mae_eV_rad": 0.047757833000261346,
+      "selection_score": 0.34357867116902024
+    },
+    {
+      "epoch": 114,
+      "energy_mae_eV": 0.02590461834328419,
+      "cartesian_force_mae_eV_A": 0.18070391343299244,
+      "torque_mae_eV_rad": 0.04721983025619849,
+      "selection_score": 0.3418637763778503
+    },
+    {
+      "epoch": 115,
+      "energy_mae_eV": 0.025959775136208164,
+      "cartesian_force_mae_eV_A": 0.17750340773556184,
+      "torque_mae_eV_rad": 0.04678069113918181,
+      "selection_score": 0.34022308486545483
+    },
+    {
+      "epoch": 116,
+      "energy_mae_eV": 0.02527803538951467,
+      "cartesian_force_mae_eV_A": 0.18077762728311028,
+      "torque_mae_eV_rad": 0.04643209287681304,
+      "selection_score": 0.3351502551014738
+    },
+    {
+      "epoch": 117,
+      "energy_mae_eV": 0.02426205097854215,
+      "cartesian_force_mae_eV_A": 0.19174845014606542,
+      "torque_mae_eV_rad": 0.04628019707552002,
+      "selection_score": 0.3292037235863402
+    },
+    {
+      "epoch": 118,
+      "energy_mae_eV": 0.02505305200153918,
+      "cartesian_force_mae_eV_A": 0.18300736122079195,
+      "torque_mae_eV_rad": 0.04551379198690229,
+      "selection_score": 0.3299507424517881
+    },
+    {
+      "epoch": 119,
+      "energy_mae_eV": 0.026051755408336118,
+      "cartesian_force_mae_eV_A": 0.17941751065105424,
+      "torque_mae_eV_rad": 0.04495004343337682,
+      "selection_score": 0.33266658737550686
+    },
+    {
+      "epoch": 120,
+      "energy_mae_eV": 0.023994677156656916,
+      "cartesian_force_mae_eV_A": 0.1908724743137893,
+      "torque_mae_eV_rad": 0.04471822730740538,
+      "selection_score": 0.3209589274601837
+    }
+  ],
+  "splits": {
+    "train": [
+      1.46,
+      1.475
+    ],
+    "val": [
+      1.49
+    ],
+    "test": [
+      1.45,
+      1.5
+    ]
+  },
+  "scores": {
+    "train": {
+      "energy_mae_eV": 0.02841299564044239,
+      "cartesian_force_mae_eV_A": 0.116823343543784,
+      "torque_mae_eV_rad": 0.04810704889960928,
+      "selection_score": 0.35879323789096323,
+      "1.46": {
+        "energy_mae_eV": 0.02982185649513106,
+        "cartesian_force_mae_eV_A": 0.11780581747444145,
+        "torque_mae_eV_rad": 0.04929867703271998,
+        "selection_score": 0.37134473902252596,
+        "min_angle_deg": 144.0,
+        "target_min_angle_deg": 126.0,
+        "trans_minus_128_meV": -2.444552773110509,
+        "target_trans_minus_128_meV": 19.84810017984273,
+        "torque_136_eV_rad": 0.028111023207320174,
+        "target_torque_136_eV_rad": -0.021326009823873004,
+        "torsion_relative_energy_mae_eV": 0.029176958299238116
+      },
+      "1.475": {
+        "energy_mae_eV": 0.027004134785753725,
+        "cartesian_force_mae_eV_A": 0.11584086961312655,
+        "torque_mae_eV_rad": 0.04691542076649855,
+        "selection_score": 0.3462417367594004,
+        "min_angle_deg": 148.0,
+        "target_min_angle_deg": 128.0,
+        "trans_minus_128_meV": -2.7713974377645556,
+        "target_trans_minus_128_meV": 18.628258853823354,
+        "torque_136_eV_rad": 0.02761688512981919,
+        "target_torque_136_eV_rad": -0.019376822728505605,
+        "torsion_relative_energy_mae_eV": 0.027004134785753725
+      }
+    },
+    "val": {
+      "energy_mae_eV": 0.023994677156656916,
+      "cartesian_force_mae_eV_A": 0.1908724743137893,
+      "torque_mae_eV_rad": 0.04471822730740538,
+      "selection_score": 0.3209589274601837,
+      "1.49": {
+        "energy_mae_eV": 0.023994677156656916,
+        "cartesian_force_mae_eV_A": 0.1908724743137893,
+        "torque_mae_eV_rad": 0.04471822730740538,
+        "selection_score": 0.3209589274601837,
+        "min_angle_deg": 148.0,
+        "target_min_angle_deg": 128.0,
+        "trans_minus_128_meV": -3.0758834449136074,
+        "target_trans_minus_128_meV": 17.466023701672384,
+        "torque_136_eV_rad": 0.027120151549985316,
+        "target_torque_136_eV_rad": -0.017530376884941745,
+        "torsion_relative_energy_mae_eV": 0.025454628779519286
+      }
+    },
+    "test": {
+      "energy_mae_eV": 0.02705154589294451,
+      "cartesian_force_mae_eV_A": 0.20911424175876786,
+      "torque_mae_eV_rad": 0.0472047381806467,
+      "selection_score": 0.3477579040390404,
+      "1.45": {
+        "energy_mae_eV": 0.03097726472767768,
+        "cartesian_force_mae_eV_A": 0.17666508771840497,
+        "torque_mae_eV_rad": 0.05097457500765505,
+        "selection_score": 0.3847044993784402,
+        "min_angle_deg": 144.0,
+        "target_min_angle_deg": 126.0,
+        "trans_minus_128_meV": -2.21387931137329,
+        "target_trans_minus_128_meV": 20.69610749003914,
+        "torque_136_eV_rad": 0.028438746968714568,
+        "target_torque_136_eV_rad": -0.022687491008154204,
+        "torsion_relative_energy_mae_eV": 0.030826674082259798
+      },
+      "1.5": {
+        "energy_mae_eV": 0.02312582705821134,
+        "cartesian_force_mae_eV_A": 0.24156339579913075,
+        "torque_mae_eV_rad": 0.04343490135363839,
+        "selection_score": 0.3108113086996408,
+        "min_angle_deg": 148.0,
+        "target_min_angle_deg": 128.0,
+        "trans_minus_128_meV": -3.2667989674495246,
+        "target_trans_minus_128_meV": 16.72071373286599,
+        "torque_136_eV_rad": 0.026787793522645154,
+        "target_torque_136_eV_rad": -0.016352029984215255,
+        "torsion_relative_energy_mae_eV": 0.025042571734963364
+      }
+    }
+  },
+  "data_sha256": "571eaadd9aa3ece736310d16dd88cb108377b81ab801e39b41d7bdc23a2eb049",
+  "checkpoint_sha256": "6dfac6bff61636b15cd3d6d1761181e14df472c785769e5c396d97803205b5c7",
+  "device": "cuda:1",
+  "initial_state_sha256": "d1869d1ee79dea21ff8b94596e979830bb6827550940e6fe3461c284656ca399",
+  "batch_order_sha256": "b86f5265d9efe2e482a3812ac4a0e250cd929604cf712ec8bb66fc78f3f61db6"
+}

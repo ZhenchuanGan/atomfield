@@ -1,0 +1,127 @@
+{
+  "name": "rmd17_naphthalene_256",
+  "atoms": 18,
+  "source_rows": 100000,
+  "source_filename": "rmd17_naphthalene.npz",
+  "raw_sha256": "0359330803cf09a90b51e10476c03505b7ecccdb2db1a4b01d69a29179dd0bf6",
+  "subset_sha256": "fe67467e73a82d57dbc3aae8f6c3f21003ea20af05aad5e4d5ae01f642f1ffd2",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [352,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265751",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 2,
+  "source_frame_max": 326246,
+  "absent_frame_ids_within_source_span": 226245,
+  "split_method": "Keep the same fractional train/validation/test blocks in native trajectory time, exclude all 56 earlier pilot frame IDs, and take the valid original frame nearest the midpoint of each equal-duration bin. An exact tie uses the earlier frame. No labels involved.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      352,
+      179083
+    ],
+    "val": [
+      212572,
+      244176
+    ],
+    "test": [
+      277696,
+      325865
+    ]
+  },
+  "excluded_subset_sha256": "8a5b5e2848d496927fdd0350f2bb3110c4d06d353334631b7ca07d7431a35216",
+  "excluded_frame_ids": [
+    2853,
+    8424,
+    14004,
+    19620,
+    25319,
+    30828,
+    36339,
+    42023,
+    47504,
+    53296,
+    59059,
+    64519,
+    70111,
+    75924,
+    81407,
+    86905,
+    92698,
+    98463,
+    103976,
+    109673,
+    115212,
+    120822,
+    126299,
+    131854,
+    137517,
+    142973,
+    148539,
+    154441,
+    160062,
+    165756,
+    171430,
+    177037,
+    213810,
+    217950,
+    222010,
+    226137,
+    230224,
+    234300,
+    238347,
+    242366,
+    278614,
+    281807,
+    284786,
+    287774,
+    290868,
+    293873,
+    296919,
+    300085,
+    303242,
+    306153,
+    309371,
+    312376,
+    315527,
+    318551,
+    321657,
+    324708
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "rmd17_toluene",
+  "atoms": 15,
+  "source_rows": 100000,
+  "source_filename": "rmd17_toluene.npz",
+  "raw_sha256": "d654cc5035c99ba0a129264a46c8d11b63a6ab85206b5f9e41077d5df3717d2e",
+  "subset_sha256": "caeb6aa8d44264f287f6e77bf594bf024c050dc37ad4a9fc513ea4ad1c8ed78c",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265742",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 2,
+  "source_frame_max": 442788,
+  "absent_frame_ids_within_source_span": 342787,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      3752,
+      239027
+    ],
+    "val": [
+      290167,
+      329301
+    ],
+    "test": [
+      377988,
+      440682
+    ]
+  }
+}

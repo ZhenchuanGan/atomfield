@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 95.18765582796186,
+  "command": [
+    "/tmp/atomfield-mace/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "mace",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/buckyball_256.npz",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/mace_comparison/buckyball_256/seed45",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "45"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

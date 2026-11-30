@@ -1,0 +1,116 @@
+{
+  "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+  "validation_positions": [
+    0,
+    17,
+    33
+  ],
+  "rotation": "new_coordinates = old_coordinates[:, [1, 2, 0]], an exact proper cyclic axis permutation. Forces compared after the identical component permutation.",
+  "definition": "Consistency of each model with itself under rotation. Values do not use energy or force labels. Each arithmetic is used in the original model forward and Cartesian autograd.",
+  "strong": {
+    "ridge": 1e-12,
+    "fitted_npz_sha256": "0aea7d755c71811e5840eb89386d293db759d350cdd1bfedcacfda206be035f4",
+    "official_validation_rows": [
+      33356,
+      68075,
+      99683
+    ],
+    "arithmetic": {
+      "fp64": {
+        "mean_abs_energy_difference_eV": 7.367301213534461e-13,
+        "max_abs_energy_difference_eV": 2.210190364060338e-12,
+        "mean_abs_force_component_difference_eV_A": 7.571909002212288e-13,
+        "max_abs_force_component_difference_eV_A": 1.4438228390645236e-11,
+        "each_frame_energy_abs_difference_eV": [
+          2.210190364060338e-12,
+          0.0,
+          0.0
+        ],
+        "each_frame_force_mean_abs_difference_eV_A": [
+          2.156581791452828e-12,
+          1.1346126859915251e-13,
+          1.5296406117057713e-15
+        ]
+      },
+      "fp32": {
+        "mean_abs_energy_difference_eV": 0.011294582237799963,
+        "max_abs_energy_difference_eV": 0.018853604793548584,
+        "mean_abs_force_component_difference_eV_A": 0.0025665599202352855,
+        "max_abs_force_component_difference_eV_A": 0.0185546875,
+        "each_frame_energy_abs_difference_eV": [
+          0.0030323974788188934,
+          0.01199774444103241,
+          0.018853604793548584
+        ],
+        "each_frame_force_mean_abs_difference_eV_A": [
+          0.002213606758723183,
+          0.0022926671164376394,
+          0.0031934058855450343
+        ]
+      }
+    }
+  },
+  "weak": {
+    "ridge": 1e-23,
+    "fitted_npz_sha256": "def0ec57fce07722b4ed02e3c305c85fa54a903d183154eea867cb4a0c786022",
+    "official_validation_rows": [
+      33356,
+      68075,
+      99683
+    ],
+    "arithmetic": {
+      "fp64": {
+        "mean_abs_energy_difference_eV": 5.3647214171004265e-09,
+        "max_abs_energy_difference_eV": 1.609416425130128e-08,
+        "mean_abs_force_component_difference_eV_A": 1.0298042489300733e-09,
+        "max_abs_force_component_difference_eV_A": 1.206353772431612e-08,
+        "each_frame_energy_abs_difference_eV": [
+          1.609416425130128e-08,
+          0.0,
+          0.0
+        ],
+        "each_frame_force_mean_abs_difference_eV_A": [
+          2.9757728274460765e-09,
+          1.1355690990707704e-10,
+          8.300943706657678e-14
+        ]
+      },
+      "fp32": {
+        "mean_abs_energy_difference_eV": 26.641505897045135,
+        "max_abs_energy_difference_eV": 41.04231935739517,
+        "mean_abs_force_component_difference_eV_A": 3.5213443816654264,
+        "max_abs_force_component_difference_eV_A": 14.0048828125,
+        "each_frame_energy_abs_difference_eV": [
+          41.04231935739517,
+          8.640487670898438,
+          30.241710662841797
+        ],
+        "each_frame_force_mean_abs_difference_eV_A": [
+          3.4759618365575395,
+          2.757655552455357,
+          4.330415755983383
+        ]
+      }
+    }
+  },
+  "weak_head_mixed_precision_at_original_coordinates": {
+    "validation_positions": [
+      0,
+      17,
+      33
+    ],
+    "definition": "Mean absolute differences in energies and Cartesian force components against float64 design predictions on the three original validation geometries. In all three variants the additive molecular energy intercept, probe-minus-center operation, normalization, feature products, final dot product, physical energy scaling, and stored field weights after conversion are used as in the frozen experiment. Gaussian-center field evaluations vary in arithmetic; coeff_to_fp32_back_to_fp64 rounds only the final 5,040 readout weights.",
+    "float64_fields_float64_coeff": {
+      "mean_abs_energy_difference_eV": 1.3659397761027018e-08,
+      "mean_abs_force_difference_eV_A": 1.681801433625809e-08
+    },
+    "float32_fields_float64_coeff": {
+      "mean_abs_energy_difference_eV": 4.568244941532612,
+      "mean_abs_force_difference_eV_A": 0.282574939665616
+    },
+    "float64_fields_coeff_to_fp32_back_to_fp64": {
+      "mean_abs_energy_difference_eV": 3.1129833397765956,
+      "mean_abs_force_difference_eV_A": 1.0047184979278725
+    }
+  }
+}

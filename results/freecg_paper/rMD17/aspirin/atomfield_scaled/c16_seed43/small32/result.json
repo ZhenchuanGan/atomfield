@@ -1,0 +1,88 @@
+{
+  "final": {
+    "epoch": 16,
+    "updates": 32,
+    "train_online": {
+      "energy_mae_eV": 0.10552266240119934,
+      "force_mae_eV_A": 0.6970157027244568,
+      "objective": 6.96248459815979,
+      "freecg_joint_loss_kcal": 499.0744462508329
+    },
+    "train": {
+      "energy_mae_eV": 0.10527082532644272,
+      "force_mae_eV_A": 0.6929886937141418,
+      "objective": 6.916765451431274,
+      "freecg_joint_loss_kcal": 497.0277243323283
+    },
+    "val": {
+      "energy_mae_eV": 0.21389234066009521,
+      "force_mae_eV_A": 0.6915380358695984,
+      "objective": 8.542449951171875,
+      "freecg_joint_loss_kcal": 486.8459568229066
+    },
+    "lr_field": 4.2426406871192855e-05,
+    "lr_readout": 0.00016,
+    "epoch_seconds": 0.03930880315601826,
+    "wall_s": 1.6374503774568439
+  },
+  "best": {
+    "epoch": 16,
+    "updates": 32,
+    "train_online": {
+      "energy_mae_eV": 0.10552266240119934,
+      "force_mae_eV_A": 0.6970157027244568,
+      "objective": 6.96248459815979,
+      "freecg_joint_loss_kcal": 499.0744462508329
+    },
+    "train": {
+      "energy_mae_eV": 0.10527082532644272,
+      "force_mae_eV_A": 0.6929886937141418,
+      "objective": 6.916765451431274,
+      "freecg_joint_loss_kcal": 497.0277243323283
+    },
+    "val": {
+      "energy_mae_eV": 0.21389234066009521,
+      "force_mae_eV_A": 0.6915380358695984,
+      "objective": 8.542449951171875,
+      "freecg_joint_loss_kcal": 486.8459568229066
+    },
+    "lr_field": 4.2426406871192855e-05,
+    "lr_readout": 0.00016,
+    "epoch_seconds": 0.03930880315601826,
+    "wall_s": 1.6374503774568439
+  },
+  "first": {
+    "epoch": 0,
+    "train": {
+      "energy_mae_eV": 0.2923232764005661,
+      "force_mae_eV_A": 0.9651276767253876,
+      "objective": 14.736147403717041,
+      "freecg_joint_loss_kcal": 850.4241994204398
+    },
+    "val": {
+      "energy_mae_eV": 0.3089893162250519,
+      "force_mae_eV_A": 0.9645999073982239,
+      "objective": 15.032651901245117,
+      "freecg_joint_loss_kcal": 824.5363079209347
+    },
+    "wall_s": 0.8900416810065508
+  },
+  "n_train": 32,
+  "n_val": 16,
+  "parameters": 2475,
+  "freecg_validation_reference": {
+    "epoch500": {
+      "epoch": 500,
+      "joint_loss_kcal": 0.054802512153983116,
+      "energy_mae_eV": 0.004644975641789911,
+      "force_mae_eV_A": 0.006341036758911422
+    },
+    "best_within_500": {
+      "epoch": 463,
+      "joint_loss_kcal": 0.05300701007246971,
+      "energy_mae_eV": 0.006489190703193513,
+      "force_mae_eV_A": 0.006403234550375477
+    }
+  },
+  "validation_only": true
+}

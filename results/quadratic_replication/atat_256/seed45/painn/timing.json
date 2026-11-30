@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 23.58025890029967,
+  "command": [
+    "/tmp/atomfield-painn/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "painn",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/atat_256.npz",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/quadratic_replication/atat_256/seed45/painn",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "45"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

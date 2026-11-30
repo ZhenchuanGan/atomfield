@@ -1,0 +1,33 @@
+{
+  "seed": 43,
+  "cut_A": 4,
+  "n_train": 64,
+  "n_select": 25,
+  "n_evaluate": 25,
+  "readout": "multiscale_mixed",
+  "layout": "Same study samples and order as pilot.json. Per-width validation selects ridge. held = final 25-frame development subset.",
+  "widths": {
+    "0.35": {
+      "ridge": 1e-12,
+      "val": {
+        "energy_mae_eV": 0.052372517283365595,
+        "force_mae_eV_A": 0.12465069061768241
+      },
+      "held": {
+        "energy_mae_eV": 0.06845521827999619,
+        "force_mae_eV_A": 0.14157899613506192
+      }
+    },
+    "0.85": {
+      "ridge": 1e-12,
+      "val": {
+        "energy_mae_eV": 0.04685328106861562,
+        "force_mae_eV_A": 0.11251770855091343
+      },
+      "held": {
+        "energy_mae_eV": 0.06929845846432726,
+        "force_mae_eV_A": 0.1303742343730427
+      }
+    }
+  }
+}

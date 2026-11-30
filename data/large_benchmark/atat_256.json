@@ -1,0 +1,130 @@
+{
+  "name": "atat_256",
+  "atoms": 60,
+  "source_rows": 19999,
+  "source_filename": "af-md22-atat.parquet",
+  "raw_sha256": "f890d29554ec19a80b8ace73d649791187c0bc36dbbf8278cec91870819a4c04",
+  "subset_sha256": "1db249b69d9a38e3c2aac7ec1a02d5d7c99dc27c1e60b244cf18c4f7da4e975f",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [352,atoms,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_AT_AT/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_AT_AT",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 20000,
+  "absent_frame_ids_within_source_span": 2,
+  "split_method": "Keep the same fractional train/validation/test blocks in native trajectory time, exclude all 56 earlier pilot frame IDs, and take the valid original frame nearest the midpoint of each equal-duration bin. An exact tie uses the earlier frame. No labels involved.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      21,
+      10979
+    ],
+    "val": [
+      13032,
+      14969
+    ],
+    "test": [
+      17024,
+      19978
+    ]
+  },
+  "excluded_subset_sha256": "9d508cdb872ab9eb0a586da4469d1c08c0f3e8de6fa69b0586d1d2f7864bda66",
+  "excluded_frame_ids": [
+    171,
+    515,
+    859,
+    1203,
+    1546,
+    1890,
+    2234,
+    2577,
+    2921,
+    3265,
+    3609,
+    3952,
+    4296,
+    4640,
+    4983,
+    5327,
+    5671,
+    6015,
+    6358,
+    6702,
+    7046,
+    7389,
+    7733,
+    8077,
+    8421,
+    8764,
+    9108,
+    9453,
+    9796,
+    10140,
+    10484,
+    10828,
+    13125,
+    13375,
+    13625,
+    13875,
+    14125,
+    14375,
+    14626,
+    14876,
+    17094,
+    17282,
+    17469,
+    17657,
+    17844,
+    18032,
+    18219,
+    18407,
+    18594,
+    18782,
+    18969,
+    19157,
+    19344,
+    19532,
+    19719,
+    19907
+  ]
+}

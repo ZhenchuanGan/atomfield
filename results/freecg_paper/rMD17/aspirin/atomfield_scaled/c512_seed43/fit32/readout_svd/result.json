@@ -1,0 +1,168 @@
+{
+  "checkpoint_sha256": "ea5afd71ff62a914ecf3f42801be6cbb8c7a7a9faa2d3b2a3d8a08e8e06a81f8",
+  "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "train_rows": [
+    47798,
+    24394,
+    65927,
+    24389,
+    14079,
+    2125,
+    71420,
+    68931,
+    87797,
+    39484,
+    15304,
+    79925,
+    29848,
+    62625,
+    43090,
+    36574,
+    66252,
+    86943,
+    66712,
+    17150,
+    74537,
+    19778,
+    66807,
+    10498,
+    47380,
+    2813,
+    25051,
+    2228,
+    70019,
+    77861,
+    78595,
+    25467
+  ],
+  "validation_frames": 0,
+  "test_frames": 0,
+  "selection_seed": 7913,
+  "channels": 512,
+  "selected_coefficients": 24576,
+  "full_coefficients": 1186560,
+  "total_singular_values": 2048,
+  "largest_singular_value": 70.58221688496064,
+  "solver": "QR of un-squared design followed by truncated SVD",
+  "spectral_estimates": {
+    "1e-06": {
+      "rank": 594,
+      "energy_mae_eV": 0.0028457871680445486,
+      "force_mae_eV_A": 0.0701531575688343
+    },
+    "1e-07": {
+      "rank": 1054,
+      "energy_mae_eV": 0.0004687472049901823,
+      "force_mae_eV_A": 0.031988664013906855
+    },
+    "1e-08": {
+      "rank": 1571,
+      "energy_mae_eV": 6.223337467756714e-05,
+      "force_mae_eV_A": 0.008884170327662968
+    },
+    "1e-09": {
+      "rank": 1834,
+      "energy_mae_eV": 1.7646065764725471e-06,
+      "force_mae_eV_A": 0.0013299566894050241
+    },
+    "1e-10": {
+      "rank": 1855,
+      "energy_mae_eV": 4.7120536859579475e-11,
+      "force_mae_eV_A": 3.995369408998079e-06
+    },
+    "1e-11": {
+      "rank": 1855,
+      "energy_mae_eV": 4.7120536859579475e-11,
+      "force_mae_eV_A": 3.995369408998079e-06
+    },
+    "1e-12": {
+      "rank": 1855,
+      "energy_mae_eV": 4.7120536859579475e-11,
+      "force_mae_eV_A": 3.995369408998079e-06
+    }
+  },
+  "replay": {
+    "fp64": {
+      "grid": {
+        "1e-06": {
+          "energy_mae_eV": 0.002845787170986165,
+          "force_mae_eV_A": 0.07015315756857848
+        },
+        "1e-07": {
+          "energy_mae_eV": 0.0004687472053327947,
+          "force_mae_eV_A": 0.03198866401468871
+        },
+        "1e-08": {
+          "energy_mae_eV": 6.223342708262068e-05,
+          "force_mae_eV_A": 0.008884170324908203
+        },
+        "1e-09": {
+          "energy_mae_eV": 1.764522169519814e-06,
+          "force_mae_eV_A": 0.0013299566942358086
+        },
+        "1e-10": {
+          "energy_mae_eV": 3.310439622406479e-09,
+          "force_mae_eV_A": 3.995365743699887e-06
+        },
+        "1e-11": {
+          "energy_mae_eV": 3.310439622406479e-09,
+          "force_mae_eV_A": 3.995365743699887e-06
+        },
+        "1e-12": {
+          "energy_mae_eV": 3.326849930550312e-09,
+          "force_mae_eV_A": 3.995363575129449e-06
+        }
+      },
+      "batch_size": 1,
+      "best": {
+        "energy_mae_eV": 3.326849930550312e-09,
+        "force_mae_eV_A": 3.995363575129449e-06
+      },
+      "cutoff": 1e-12,
+      "max_coefficient": 19278.305728299234
+    },
+    "fp32": {
+      "grid": {
+        "1e-06": {
+          "energy_mae_eV": 0.0139175652584345,
+          "force_mae_eV_A": 0.0699992270247136
+        },
+        "1e-07": {
+          "energy_mae_eV": 0.045874909277477824,
+          "force_mae_eV_A": 0.034882943551297965
+        },
+        "1e-08": {
+          "energy_mae_eV": 0.15487733028894546,
+          "force_mae_eV_A": 0.06878136361340764
+        },
+        "1e-09": {
+          "energy_mae_eV": 0.6951100828628344,
+          "force_mae_eV_A": 0.16559297970961676
+        },
+        "1e-10": {
+          "energy_mae_eV": 0.8458912550002573,
+          "force_mae_eV_A": 0.23489610390200485
+        },
+        "1e-11": {
+          "energy_mae_eV": 0.8458912550002573,
+          "force_mae_eV_A": 0.23489610390200485
+        },
+        "1e-12": {
+          "energy_mae_eV": 0.8458912550002573,
+          "force_mae_eV_A": 0.23489610390200485
+        }
+      },
+      "batch_size": 16,
+      "best": {
+        "energy_mae_eV": 0.045874909277477824,
+        "force_mae_eV_A": 0.034882943551297965
+      },
+      "cutoff": 1e-07,
+      "max_coefficient": 1211.4942379958732
+    }
+  },
+  "epoch": 480,
+  "updates": 960,
+  "elapsed_seconds": 168.80129317939281
+}

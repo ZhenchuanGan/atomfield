@@ -1,0 +1,71 @@
+{
+  "name": "buckyball",
+  "atoms": 148,
+  "source_rows": 6102,
+  "source_filename": "af-md22-buckyball.parquet",
+  "raw_sha256": "8ff76340ff52dc5419cbdefbf6a5f25a177c8c69e5fb2cd0ecbc56a20de1e5e5",
+  "subset_sha256": "488c86f3cfca7cca6b25ef73393eaf7e37601b0b12311b738b45a36c366a840f",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_buckyball_catcher/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_buckyball_catcher",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 6101,
+  "absent_frame_ids_within_source_span": 0,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      52,
+      3303
+    ],
+    "val": [
+      4004,
+      4537
+    ],
+    "test": [
+      5214,
+      6073
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "provenance": {
+    "dataset": "rMD17",
+    "target": "aspirin",
+    "model": "atomfield_varpro",
+    "seed": 43,
+    "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+    "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+    "sizes": [
+      950,
+      50,
+      99000
+    ],
+    "steps": 8,
+    "adam_lr": 0.003,
+    "cutoff_A": 3.0,
+    "probe_widths_A": [
+      0.25,
+      0.5,
+      0.85
+    ],
+    "energy_scale_eV": 0.2698890518352577,
+    "force_scale_eV_A": 1.2702025702886073
+  },
+  "readout": "multiscale_mixed",
+  "widths": {
+    "4": {
+      "train": {
+        "energy_mae_eV": 0.06413449392896023,
+        "force_mae_eV_A": 0.19912736187964605,
+        "force_rmse_eV_A": 0.2750042825312799,
+        "force_norm_ratio": 0.9760602709446737,
+        "force_cosine": 0.9762817537430166,
+        "energy_loss": 0.09220760710192268,
+        "force_loss": 0.04687409971189471,
+        "joint_loss": 0.13908170681381737,
+        "selection_score": 0.39440100371811493
+      },
+      "val": {
+        "energy_mae_eV": 0.06333238791579789,
+        "force_mae_eV_A": 0.1960525266675812,
+        "force_rmse_eV_A": 0.26581299706271183,
+        "force_norm_ratio": 0.9780275379361266,
+        "force_cosine": 0.9777494664682569,
+        "energy_loss": 0.10059737365355272,
+        "force_loss": 0.04379317674464124,
+        "joint_loss": 0.14439055039819396,
+        "selection_score": 0.38900827549172495
+      },
+      "val_oracle_basis_mae_eV_A": 0.1633653845982998,
+      "val_oracle_deployed_mae_eV_A": 0.16337405506226088,
+      "rank": 126,
+      "coefficients": 126,
+      "selected_head": "multiscale_mixed",
+      "checkpoint_sha256": "e4d3e7b44cb07e5d728f2ab003759349edccc06768cefd2691e06240e4d4fd59",
+      "fit_seconds": 725.278861858882
+    },
+    "8": {
+      "train": {
+        "energy_mae_eV": 0.04072661984452344,
+        "force_mae_eV_A": 0.13547965373950052,
+        "force_rmse_eV_A": 0.18746724650637334,
+        "force_norm_ratio": 0.9912793028878104,
+        "force_cosine": 0.9890512384999963,
+        "energy_loss": 0.03785786171479425,
+        "force_loss": 0.02178235474971323,
+        "joint_loss": 0.059640216464507484,
+        "selection_score": 0.25756122101830276
+      },
+      "val": {
+        "energy_mae_eV": 0.037869766029216406,
+        "force_mae_eV_A": 0.13800721689604484,
+        "force_rmse_eV_A": 0.19027798202955712,
+        "force_norm_ratio": 0.9822722539365459,
+        "force_cosine": 0.9886817307776141,
+        "energy_loss": 0.027801136179814855,
+        "force_loss": 0.022440426117473062,
+        "joint_loss": 0.05024156229728792,
+        "selection_score": 0.24896582107773285
+      },
+      "val_oracle_basis_mae_eV_A": 0.08776393218099206,
+      "val_oracle_deployed_mae_eV_A": 0.08928844072393491,
+      "rank": 396,
+      "coefficients": 396,
+      "selected_head": "multiscale_mixed",
+      "checkpoint_sha256": "76d7cb1d7b18e5972f302b04f6b2b4b192305408b1db14094e7f3733af7ee6da",
+      "fit_seconds": 1591.7977164853364
+    }
+  }
+}

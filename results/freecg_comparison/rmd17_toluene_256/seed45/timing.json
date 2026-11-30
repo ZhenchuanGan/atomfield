@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 109.7413434740156,
+  "command": [
+    "/tmp/atomfield-freecg/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "freecg",
+    "--data",
+    "/home/ganzhenchuan/code/atom_field_gnn/data/large_benchmark/rmd17_toluene_256.npz",
+    "--output",
+    "/home/ganzhenchuan/code/atom_field_gnn/results/freecg_comparison/rmd17_toluene_256/seed45",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "45"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

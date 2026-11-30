@@ -1,0 +1,53 @@
+{
+  "model": [
+    "abb",
+    "direct",
+    "compressed"
+  ],
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "stages": [
+    "rigid",
+    "cc",
+    "ch",
+    "angle"
+  ],
+  "budgets": [
+    8,
+    24
+  ],
+  "steps": 8,
+  "lr": 0.003,
+  "targets_eV_A": [
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "criterion": "Smallest budget below target on validation per seed, checked on test",
+  "mean": "Equal seeds within each setup. MAE over held-out frames/components.",
+  "loss": "Train-standardized energy and all Cartesian forces; torque is evaluation only.",
+  "head": "Same 2x(4 linear + 10 quadratic) atom-local coefficients and fitted molecular intercept.",
+  "regularization": "Ridge selected by validation energy+force MAE at step zero; column scales and penalty then fixed.",
+  "test_angles": [
+    0,
+    7,
+    8,
+    14,
+    16,
+    22,
+    23,
+    30,
+    31,
+    37,
+    38,
+    44,
+    46,
+    52,
+    53,
+    60
+  ]
+}

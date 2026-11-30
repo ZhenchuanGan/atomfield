@@ -1,0 +1,89 @@
+{
+  "panel": "ala3_256",
+  "seed": 45,
+  "epoch": 8,
+  "parent_sha256": "2b6b366d757cb3128103a0933258f892bc53d2043cc21916cb3208cb63296cad",
+  "state_sha256": "1c8ccaf663a8158e5522f393385e2bac7b0382e65a8a5292eaf372dc9a212384",
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "split_frame_sha256": {
+    "train": "0620c62663cd91dca1a68ed938202c2955649c76b34a5767023e1a12881b0218",
+    "val": "2c98a0f0c716f66aa70be520a05592be8b2062fe7923a6088908675e0f5d9d59",
+    "test": "a0a811e72ba07db186b4def96adf8ab6cbdb504eccdcc5e35585db3aa95e17b7"
+  },
+  "reference_predictions_sha256": "fa735a317bb8c2c181e426be5f858a0614acd0b237cc466d4f4952df92bc1862",
+  "predictions_sha256": "92a254eb49029436f6a96d2ff4a6c847ea723fe836f2280202689ec1fea914e8",
+  "quadrature": [
+    12,
+    16,
+    0.08
+  ],
+  "validation_quadrature_check": [
+    {
+      "standard": [
+        12,
+        16,
+        0.08
+      ],
+      "refined": [
+        18,
+        24,
+        0.05
+      ],
+      "frame_idx": [
+        55454,
+        59709,
+        63699
+      ],
+      "energy_abs_diff_eV": [
+        0.00024787975553408614,
+        0.00024823209707847127,
+        0.00024074784141703276
+      ],
+      "force_mean_abs_diff_eV_A": [
+        2.0849799352978902e-05,
+        2.6662198324052113e-05,
+        2.5902002576797727e-05
+      ],
+      "force_max_abs_diff_eV_A": [
+        0.00016129016876220703,
+        0.000125885009765625,
+        0.0001544952392578125
+      ]
+    }
+  ],
+  "rigid_check": {
+    "frame_idx": 55454,
+    "abs_energy_difference_eV": 6.821210263296962e-13,
+    "mean_abs_force_difference_eV_A": 3.253658365659407e-14,
+    "max_abs_force_difference_eV_A": 1.9984014443252818e-13
+  },
+  "original": {
+    "energy_mae_eV": 0.21558922267365688,
+    "force_mae_eV_A": 0.42738020311472935,
+    "force_rmse_eV_A": 0.6134088565235756,
+    "force_norm_ratio": 0.8555807355462667,
+    "force_cosine": 0.8407023750019077,
+    "energy_loss": 0.44345575950502847,
+    "force_loss": 0.3006374730375508,
+    "joint_loss": 0.7440932325425793,
+    "selection_score": 0.9176361176529384
+  },
+  "spherical": {
+    "energy_mae_eV": 81.25335713620741,
+    "force_mae_eV_A": 6.34529331255325,
+    "force_rmse_eV_A": 7.6465785678403915,
+    "force_norm_ratio": 6.800611527747667,
+    "force_cosine": 0.12126613254364217,
+    "energy_loss": 40820.541722625174,
+    "force_loss": 46.71725735273337,
+    "joint_loss": 40867.25897997791,
+    "selection_score": 207.54008859421592
+  },
+  "spherical_minus_original": {
+    "energy_mean_difference_eV": 81.19976036083955,
+    "energy_mean_abs_change_eV": 81.19976036083955,
+    "energy_change_about_mean_eV": 2.651472823605383,
+    "force_mean_abs_change_eV_A": 6.354461262546783,
+    "force_frame_error_increased": 64
+  }
+}

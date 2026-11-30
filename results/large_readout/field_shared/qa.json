@@ -1,0 +1,41 @@
+{
+  "model": "field_shared",
+  "data": "data/large_benchmark/ala3_256.npz",
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "checkpoint": "results/large_benchmark/ala3_256/field_shared/best.pt",
+  "checkpoint_sha256": "b794773c06373531071f113ff5e2d8b75b3ebeeeb145e92dc4fa7268e6d301f8",
+  "epoch": 11,
+  "npz_sha256": "e1e470eb589e6ba3be056ddf2458a265298c262777bee396cba3be2d85a74828",
+  "extraction_seconds": 9.87017546966672,
+  "device": "cuda:0",
+  "torch_version": "2.12.0+cu130",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "species": [
+    1,
+    6,
+    7,
+    8
+  ],
+  "columns": "atomic-number ascending, then four channels",
+  "force_basis": "-d(features)/dR",
+  "energy_offset": "original_intercept includes the train mean energy",
+  "dtype": "original FP32 model; FP64 sums over atoms and storage for linear algebra",
+  "checks": {
+    "train": {
+      "max_abs_energy_reconstruction_eV": 5.962465365882963e-07,
+      "max_abs_force_reconstruction_eV_A": 3.770010753023634e-07
+    },
+    "val": {
+      "max_abs_energy_reconstruction_eV": 4.932480806019157e-07,
+      "max_abs_force_reconstruction_eV_A": 4.792256689256646e-07
+    },
+    "test": {
+      "max_abs_energy_reconstruction_eV": 5.887704901397228e-07,
+      "max_abs_force_reconstruction_eV_A": 3.5864119196649114e-07
+    },
+    "archived_test": {
+      "max_abs_energy_reconstruction_eV": 6.228474376257509e-07,
+      "max_abs_force_reconstruction_eV_A": 3.5864119196649114e-07
+    }
+  }
+}

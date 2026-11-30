@@ -1,0 +1,148 @@
+{
+  "stages": [
+    "rigid",
+    "cc",
+    "ch",
+    "angle"
+  ],
+  "design_sha256": "2a070af099eb2bee3e8df73e18a638f9c1750dc1ff6657a21d41990e48aa318b",
+  "original_surface_sha256": "ff8970c4b30f377863bd539b2bd332b0a60512c9c5d6a21f2d7730f082768da2",
+  "seed": 66183,
+  "reference": "PySCF 2.10.0 RKS pbe0/6-31g*",
+  "grid_level": 3,
+  "grid_response": true,
+  "scf_tol_hartree": 1e-11,
+  "atom_numbers": [
+    6,
+    1,
+    1,
+    1,
+    6,
+    1,
+    1,
+    1
+  ],
+  "energy_units": "absolute eV",
+  "force_units": "eV/Angstrom",
+  "tangent_units": "Angstrom/rad",
+  "torque_units": "eV/rad",
+  "tangent": "rotate positions 5..7 rigidly about C0->C4; sum_i Fi dot tangent_i",
+  "nominal_phi": "mean azimuth of right minus left methyl group about central axis, modulo symmetry for rigid methyls only",
+  "angles_by_split": {
+    "train": [
+      2,
+      4,
+      6,
+      9,
+      12,
+      13,
+      17,
+      19,
+      20,
+      24,
+      27,
+      28,
+      32,
+      34,
+      36,
+      40,
+      42,
+      43,
+      47,
+      50,
+      51,
+      54,
+      57,
+      58
+    ],
+    "val": [
+      3,
+      10,
+      18,
+      26,
+      33,
+      41,
+      48,
+      56
+    ],
+    "test": [
+      0,
+      7,
+      8,
+      14,
+      16,
+      22,
+      23,
+      30,
+      31,
+      37,
+      38,
+      44,
+      46,
+      52,
+      53,
+      60
+    ]
+  },
+  "eight_training_angles": [
+    4,
+    12,
+    19,
+    27,
+    34,
+    42,
+    50,
+    57
+  ],
+  "test_barrier": "rigid E(0)-E(60) from two test geometries",
+  "deformation": "Match CC per angle across cc/ch/angle. Match CH lengths per atom between ch/angle. All CH length offsets independent uniform ±0.06 Angstrom. All polar angle offsets uniform ±5 degrees. Six azimuth offsets uniform ±5 degrees then centered within each methyl (actual individual max exceeds 5 degrees).",
+  "cc_values_A": [
+    1.505,
+    1.515,
+    1.545,
+    1.555
+  ],
+  "rigidity_bounds": "rigid & cc CH=1.09 Angstrom with tetrahedral HCC and HCH angles",
+  "topology": "same seven covalent bonds for all stages",
+  "checks": {
+    "rigid": {
+      "torque_fd_error_eV_rad": 1.7704071153534784e-08,
+      "cartesian_fd_error_eV_A": 1.3468280844752822e-08
+    },
+    "cc": {
+      "torque_fd_error_eV_rad": 3.901248177284877e-08,
+      "cartesian_fd_error_eV_A": 3.685441851697391e-08
+    },
+    "ch": {
+      "torque_fd_error_eV_rad": 3.894414327132445e-08,
+      "cartesian_fd_error_eV_A": 1.3480945920685272e-07
+    },
+    "angle": {
+      "torque_fd_error_eV_rad": 1.4529483588487935e-08,
+      "cartesian_fd_error_eV_A": 6.808157881899035e-08
+    }
+  },
+  "data_sha256": "fba96b5d5fbfad67dbe946a27239d9b05dc441facf83b3464a7f9dbd197677ed",
+  "stage_sha256": {
+    "rigid": "f907a240b33162ee3164e2aa6f0d4dbddb18b05c7c1fe1165073ccf81d7c66c4",
+    "cc": "05adb60e443f6d27ad0977bd925d9820a9a78572e51d864b79ba4eb6b71ea091",
+    "ch": "ba1d031c3f8ebbbe00eabff363d5c207735126a50b22e6db37051ade0fa673ee",
+    "angle": "d49e32d790bbd0656b28c6389b8063f81f284a383355df0a645011ede8fb2a6d"
+  },
+  "label_counts": {
+    "rigid": {
+      "pyscf_new": 32,
+      "rigid_archive": 16
+    },
+    "cc": {
+      "pyscf_new": 32,
+      "rigid_archive": 16
+    },
+    "ch": {
+      "pyscf_new": 48
+    },
+    "angle": {
+      "pyscf_new": 48
+    }
+  }
+}

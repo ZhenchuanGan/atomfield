@@ -1,0 +1,36 @@
+BEGIN {'dataset': 'rMD17', 'target': 'aspirin', 'model': 'atomfield_varpro', 'seed': 43, 'source_sha256': '6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8', 'split_sha256': 'daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91', 'sizes': [950, 50, 99000], 'steps': 32, 'adam_lr': 0.003, 'cutoff_A': 3.0, 'probe_widths_A': [0.25, 0.5, 0.85], 'energy_scale_eV': 0.2698890518352577, 'force_scale_eV_A': 1.2702025702886073}
+0 joint 0.611189 val force 0.430921 gradient 2.778103092826056
+1 joint 0.572144 val force 0.40811 gradient 2.219360265104866
+2 joint 0.541712 val force 0.391584 gradient 1.7310869958988275
+3 joint 0.517148 val force 0.378636 gradient 1.5247767393113365
+4 joint 0.496215 val force 0.367841 gradient 1.284607303519322
+5 joint 0.477749 val force 0.358427 gradient 1.1550548258821567
+6 joint 0.461586 val force 0.35024 gradient 0.983598781804259
+7 joint 0.447751 val force 0.343158 gradient 0.9885474866635181
+8 joint 0.436347 val force 0.337522 gradient 0.9579546432299009
+9 joint 0.42717 val force 0.332752 gradient 0.6189198463028548
+10 joint 0.419885 val force 0.328812 gradient 0.4760585906870752
+11 joint 0.414269 val force 0.325694 gradient 0.5847385080866223
+12 joint 0.410012 val force 0.323252 gradient 0.36500530657997865
+13 joint 0.40667 val force 0.321269 gradient 0.7905636383063553
+14 joint 0.40403 val force 0.319674 gradient 0.6002196340397138
+15 joint 0.401711 val force 0.318351 gradient 0.371394145730687
+16 joint 0.399604 val force 0.317201 gradient 0.5895521493887999
+17 joint 0.397529 val force 0.316115 gradient 0.473233623599929
+18 joint 0.395369 val force 0.315063 gradient 0.466813115606788
+19 joint 0.393133 val force 0.314029 gradient 0.3690844790837393
+20 joint 0.390769 val force 0.313029 gradient 0.3833180119883681
+21 joint 0.388255 val force 0.312027 gradient 0.46717786381600046
+22 joint 0.385626 val force 0.311023 gradient 0.433203068290345
+23 joint 0.382918 val force 0.310058 gradient 0.3490323503260308
+24 joint 0.380148 val force 0.309137 gradient 0.36897543396162974
+25 joint 0.377377 val force 0.308289 gradient 0.4776664528542816
+26 joint 0.374689 val force 0.307516 gradient 0.34979274147667394
+27 joint 0.372072 val force 0.306816 gradient 0.3346475527878248
+28 joint 0.369672 val force 0.306201 gradient 0.303425873048619
+29 joint 0.367453 val force 0.305606 gradient 0.2672680695267791
+30 joint 0.36549 val force 0.305099 gradient 0.3125351717545773
+31 joint 0.363829 val force 0.304655 gradient 0.2487192099404314
+32 joint 0.362462 val force 0.304333 gradient None
+SELECTED multiscale_mixed {'energy_mae_eV': 0.05591527032955128, 'force_mae_eV_A': 0.19720064139115276, 'force_rmse_eV_A': 0.2690500427955818, 'force_norm_ratio': 0.9816680574972314, 'force_cosine': 0.9772079473314462, 'energy_loss': 0.0726090923236779, 'force_loss': 0.04486628972719413, 'joint_loss': 0.11747538205087203, 'selection_score': 0.36243005986491206}
+VALIDATION COMPARISON {'8': {'best_step': 8, 'selected': 'multiscale_mixed', 'fit_seconds': 725.278861858882, 'val': {'energy_mae_eV': 0.06333238791579789, 'force_mae_eV_A': 0.1960525266675812, 'force_rmse_eV_A': 0.26581299706271183, 'force_norm_ratio': 0.9780275379361266, 'force_cosine': 0.9777494664682569, 'energy_loss': 0.10059737365355272, 'force_loss': 0.04379317674464124, 'joint_loss': 0.14439055039819396, 'selection_score': 0.38900827549172495}, 'per_head': {'single': {'energy_mae_eV': 0.0870126499982507, 'force_mae_eV_A': 0.29559304761430527, 'force_rmse_eV_A': 0.4225795680008323, 'force_norm_ratio': 0.9357741241622961, 'force_cosine': 0.942777905807269, 'energy_loss': 0.18369684578111267, 'force_loss': 0.11068047522318329, 'joint_loss': 0.294377321004296, 'selection_score': 0.5551148674836256}, 'multiscale': {'energy_mae_eV': 0.07005312949899235, 'force_mae_eV_A': 0.2343824562162068, 'force_rmse_eV_A': 0.32857738201837283, 'force_norm_ratio': 0.966393323545006, 'force_cosine': 0.9657945198491417, 'energy_loss': 0.11964590053493271, 'force_loss': 0.0669159049449825, 'joint_loss': 0.1865618054799152, 'selection_score': 0.44408637729275147}, 'multiscale_mixed': {'energy_mae_eV': 0.06333238791579789, 'force_mae_eV_A': 0.1960525266675812, 'force_rmse_eV_A': 0.26581299706271183, 'force_norm_ratio': 0.9780275379361266, 'force_cosine': 0.9777494664682569, 'energy_loss': 0.10059737365355272, 'force_loss': 0.04379317674464124, 'joint_loss': 0.14439055039819396, 'selection_score': 0.38900827549172495}}}, '32': {'best_step': 32, 'selected': 'multiscale_mixed', 'fit_seconds': 1605.123959844932, 'val': {'energy_mae_eV': 0.05591527032955128, 'force_mae_eV_A': 0.19720064139115276, 'force_rmse_eV_A': 0.2690500427955818, 'force_norm_ratio': 0.9816680574972314, 'force_cosine': 0.9772079473314462, 'energy_loss': 0.0726090923236779, 'force_loss': 0.04486628972719413, 'joint_loss': 0.11747538205087203, 'selection_score': 0.36243005986491206}, 'per_head': {'single': {'energy_mae_eV': 0.08075799275879035, 'force_mae_eV_A': 0.27966521923561044, 'force_rmse_eV_A': 0.39926709711211655, 'force_norm_ratio': 0.9630409559079067, 'force_cosine': 0.9491609464475264, 'energy_loss': 0.14872215120925553, 'force_loss': 0.09880548858502103, 'joint_loss': 0.24752763979427655, 'selection_score': 0.5194003502517888}, 'multiscale': {'energy_mae_eV': 0.07078281699854415, 'force_mae_eV_A': 0.22867295390714593, 'force_rmse_eV_A': 0.31733093647116395, 'force_norm_ratio': 0.9705410591510466, 'force_cosine': 0.9681365899866295, 'energy_loss': 0.109119226587535, 'force_loss': 0.06241354524810197, 'joint_loss': 0.17153277183563698, 'selection_score': 0.44229508042628873}, 'multiscale_mixed': {'energy_mae_eV': 0.05591527032955128, 'force_mae_eV_A': 0.19720064139115276, 'force_rmse_eV_A': 0.2690500427955818, 'force_norm_ratio': 0.9816680574972314, 'force_cosine': 0.9772079473314462, 'energy_loss': 0.0726090923236779, 'force_loss': 0.04486628972719413, 'joint_loss': 0.11747538205087203, 'selection_score': 0.36243005986491206}}}}

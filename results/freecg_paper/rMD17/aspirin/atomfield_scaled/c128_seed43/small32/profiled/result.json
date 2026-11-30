@@ -1,0 +1,88 @@
+{
+  "final": {
+    "epoch": 16,
+    "updates": 32,
+    "train_online": {
+      "energy_mae_eV": 0.08964060992002487,
+      "force_mae_eV_A": 0.5870321094989777,
+      "objective": 4.742345094680786,
+      "freecg_joint_loss_kcal": 336.50708511031945
+    },
+    "train": {
+      "energy_mae_eV": 0.09035037085413933,
+      "force_mae_eV_A": 0.5812556445598602,
+      "objective": 4.686586618423462,
+      "freecg_joint_loss_kcal": 333.1071771964016
+    },
+    "val": {
+      "energy_mae_eV": 0.21607008576393127,
+      "force_mae_eV_A": 0.5953463912010193,
+      "objective": 6.884376049041748,
+      "freecg_joint_loss_kcal": 347.2279115042355
+    },
+    "lr_field": 5e-06,
+    "lr_readout": 6.4e-06,
+    "epoch_seconds": 0.20761421229690313,
+    "wall_s": 4.394692436791956
+  },
+  "best": {
+    "epoch": 16,
+    "updates": 32,
+    "train_online": {
+      "energy_mae_eV": 0.08964060992002487,
+      "force_mae_eV_A": 0.5870321094989777,
+      "objective": 4.742345094680786,
+      "freecg_joint_loss_kcal": 336.50708511031945
+    },
+    "train": {
+      "energy_mae_eV": 0.09035037085413933,
+      "force_mae_eV_A": 0.5812556445598602,
+      "objective": 4.686586618423462,
+      "freecg_joint_loss_kcal": 333.1071771964016
+    },
+    "val": {
+      "energy_mae_eV": 0.21607008576393127,
+      "force_mae_eV_A": 0.5953463912010193,
+      "objective": 6.884376049041748,
+      "freecg_joint_loss_kcal": 347.2279115042355
+    },
+    "lr_field": 5e-06,
+    "lr_readout": 6.4e-06,
+    "epoch_seconds": 0.20761421229690313,
+    "wall_s": 4.394692436791956
+  },
+  "first": {
+    "epoch": 0,
+    "train": {
+      "energy_mae_eV": 0.15817195922136307,
+      "force_mae_eV_A": 0.9835380017757416,
+      "objective": 12.153068542480469,
+      "freecg_joint_loss_kcal": 860.254059115497
+    },
+    "val": {
+      "energy_mae_eV": 0.1915346384048462,
+      "force_mae_eV_A": 0.9900558590888977,
+      "objective": 13.475186347961426,
+      "freecg_joint_loss_kcal": 854.8593282661608
+    },
+    "wall_s": 0.9412182066589594
+  },
+  "n_train": 32,
+  "n_val": 16,
+  "parameters": 141635,
+  "freecg_validation_reference": {
+    "epoch500": {
+      "epoch": 500,
+      "joint_loss_kcal": 0.054802512153983116,
+      "energy_mae_eV": 0.004644975641789911,
+      "force_mae_eV_A": 0.006341036758911422
+    },
+    "best_within_500": {
+      "epoch": 463,
+      "joint_loss_kcal": 0.05300701007246971,
+      "energy_mae_eV": 0.006489190703193513,
+      "force_mae_eV_A": 0.006403234550375477
+    }
+  },
+  "validation_only": true
+}

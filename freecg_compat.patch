@@ -1,0 +1,26 @@
+diff --git a/freecg/models/output_modules.py b/freecg/models/output_modules.py
+index c7685d0..0496ee9 100644
+--- a/freecg/models/output_modules.py
++++ b/freecg/models/output_modules.py
+@@ -5,7 +5,7 @@ import torch
+ import torch.nn as nn
+ from torch_scatter import scatter
+ 
+-from visnet.models.utils import act_class_mapping
++from freecg.models.utils import act_class_mapping
+ 
+ __all__ = ["Scalar", "DipoleMoment", "ElectronicSpatialExtent", "VectorOutput"]
+ 
+diff --git a/freecg/models/utils.py b/freecg/models/utils.py
+index 8b74e46..a3ace28 100644
+--- a/freecg/models/utils.py
++++ b/freecg/models/utils.py
+@@ -3,7 +3,7 @@ import math
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+-from torch_cluster import radius_graph
++from torch_geometric.nn import radius_graph
+ from torch_geometric.nn import MessagePassing
+ 
+ 

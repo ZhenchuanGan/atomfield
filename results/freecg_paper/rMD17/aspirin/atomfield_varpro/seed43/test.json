@@ -1,0 +1,42 @@
+{
+  "dataset": "rMD17",
+  "target": "aspirin",
+  "model": "atomfield_varpro",
+  "seed": 43,
+  "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "sizes": [
+    950,
+    50,
+    99000
+  ],
+  "steps": 8,
+  "adam_lr": 0.003,
+  "cutoff_A": 3.0,
+  "probe_widths_A": [
+    0.25,
+    0.5,
+    0.85
+  ],
+  "energy_scale_eV": 0.2698890518352577,
+  "force_scale_eV_A": 1.2702025702886073,
+  "selected": "multiscale_mixed",
+  "best_step": 8,
+  "test": {
+    "energy_mae_eV": 0.07230849273856736,
+    "force_mae_eV_A": 0.20201467252807473,
+    "force_rmse_eV_A": 0.27955052771111716,
+    "force_norm_ratio": 0.9739873892641048,
+    "force_cosine": 0.9756348538018337,
+    "energy_loss": 0.12352869219945543,
+    "force_loss": 0.04843671243436165,
+    "joint_loss": 0.1719654046338171,
+    "selection_score": 0.4269606290726171
+  },
+  "test_mae": 1.667468508631171,
+  "test_force_mae": 4.658569017747371,
+  "n_evaluated": 99000,
+  "fit_seconds": 725.278861858882,
+  "test_seconds": 2135.409179084003,
+  "this_invocation_seconds": 2860.9973803022876
+}

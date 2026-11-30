@@ -1,0 +1,79 @@
+{
+  "splits": {
+    "train": {
+      "energy_mae_eV": 0.2199984244125428,
+      "force_mae_eV_A": 0.5170113912914338,
+      "force_rmse_eV_A": 0.7225777665979696,
+      "force_norm_ratio": 0.763880950023969,
+      "force_cosine": 0.7634336641044173,
+      "energy_loss": 0.43389823178670656,
+      "force_loss": 0.4171691811112957,
+      "joint_loss": 0.8510674128980023,
+      "selection_score": 1.0087085744982152
+    },
+    "val": {
+      "energy_mae_eV": 0.29782211992440466,
+      "force_mae_eV_A": 0.5276787379656424,
+      "force_rmse_eV_A": 0.7278532068259785,
+      "force_norm_ratio": 0.8050001502462123,
+      "force_cosine": 0.7787225977180032,
+      "energy_loss": 0.8129101622320003,
+      "force_loss": 0.4232828061672729,
+      "joint_loss": 1.2361929683992732,
+      "selection_score": 1.2115912381973173
+    },
+    "test": {
+      "energy_mae_eV": 0.2065594837463891,
+      "force_mae_eV_A": 0.5460188120787224,
+      "force_rmse_eV_A": 0.7652264303033641,
+      "force_norm_ratio": 0.7405922955763538,
+      "force_cosine": 0.7371188425700341,
+      "energy_loss": 0.4864943348713605,
+      "force_loss": 0.4678675790271684,
+      "joint_loss": 0.9543619138985289,
+      "selection_score": 1.0012491635860816
+    }
+  },
+  "parent_epoch": 16,
+  "training_model": "field_quadratic",
+  "parent_field_state_sha256": "99ba65d9e0e0ecbbf98f34fd350ad8f6a84919b6271ef977b66ce4c7b4bc1e3d",
+  "initial_field_state_sha256": "387e3af189b886aa4fad51664b7727a609bfea8c0a52fc27bd25cfb90b32692e",
+  "fit_split": "train",
+  "train_objective_least_squares": 0.8510679921771349,
+  "field_state_sha256": "99ba65d9e0e0ecbbf98f34fd350ad8f6a84919b6271ef977b66ce4c7b4bc1e3d",
+  "initial_state_sha256": "1b71f4bb84f0e96830e77f87edcaef3f2886350b4792108c1890fcd4b4c388c2",
+  "parent_sha256": "97cb32ee6ff804eaaa0bac3c47ead08b0ed3ae83aa9fa59dee880b15cf0370cc",
+  "phase_seconds": {
+    "topology": 1.0807311246171594,
+    "centering": 0.6348269199952483,
+    "training_field_and_force_columns": 19.655417733825743,
+    "least_squares_and_conversion": 0.030215367674827576,
+    "checkpoint_and_evaluation": 0.8123002955690026
+  },
+  "readout": "element",
+  "cpu_affinity": [
+    10
+  ],
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "torch": "2.12.0+cu130",
+  "split_frame_sha256": {
+    "train": "0620c62663cd91dca1a68ed938202c2955649c76b34a5767023e1a12881b0218",
+    "val": "2c98a0f0c716f66aa70be520a05592be8b2062fe7923a6088908675e0f5d9d59",
+    "test": "a0a811e72ba07db186b4def96adf8ab6cbdb504eccdcc5e35585db3aa95e17b7"
+  },
+  "train_scales": {
+    "energy_eV": 0.40250685154483584,
+    "force_eV_A": 1.1187382472754341
+  },
+  "train_mean_eV": -26914.45587305542,
+  "seed": 44,
+  "device": "cuda:0",
+  "topology_storage": "cuda:0",
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "checkpoint_sha256": "932be00c582bda5f9922621ee2eb2ba79c4ad9e1263e48ed2a613694398e58b5",
+  "n_train": 256,
+  "n_head_weights": 56,
+  "head_rank": 56,
+  "affine_constants": 1,
+  "refit_peak_tensor_MiB": 456.88232421875
+}

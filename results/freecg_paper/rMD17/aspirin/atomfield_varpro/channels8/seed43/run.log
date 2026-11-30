@@ -1,0 +1,14 @@
+BEGIN {'dataset': 'rMD17', 'target': 'aspirin', 'model': 'atomfield_varpro', 'seed': 43, 'source_sha256': '6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8', 'split_sha256': 'daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91', 'sizes': [950, 50, 99000], 'steps': 8, 'adam_lr': 0.003, 'cutoff_A': 3.0, 'probe_widths_A': [0.25, 0.5, 0.85], 'energy_scale_eV': 0.2698890518352577, 'force_scale_eV_A': 1.2702025702886073, 'channels': 8}
+0 joint 0.201382 val force 0.228562 gradient 45.16236561256504
+1 joint 0.201519 val force 0.228814 gradient 9.008735531059516
+2 joint 0.201512 val force 0.228967 gradient 17.491932490611873
+3 joint 0.201443 val force 0.228821 gradient 2.2578569379389997
+4 joint 0.201427 val force 0.228675 gradient 6.482676234751489
+5 joint 0.201457 val force 0.228691 gradient 7.438682869844653
+6 joint 0.201324 val force 0.228557 gradient 3.078074339790665
+7 joint 0.201165 val force 0.228453 gradient 18.91697061365225
+8 joint 0.201061 val force 0.228228 gradient None
+SELECTED multiscale_mixed {'energy_mae_eV': 0.037869766029216406, 'force_mae_eV_A': 0.13800721689604484, 'force_rmse_eV_A': 0.19027798202955712, 'force_norm_ratio': 0.9822722539365459, 'force_cosine': 0.9886817307776141, 'energy_loss': 0.027801136179814855, 'force_loss': 0.022440426117473062, 'joint_loss': 0.05024156229728792, 'selection_score': 0.24896582107773285}
+channels   train_MAE   val_MAE   oracle_basis_MAE   oracle_deployed_MAE  (eV/A)
+       4   0.199127    0.196053   0.163365           0.163374
+       8   0.135480    0.138007   0.087764           0.089288

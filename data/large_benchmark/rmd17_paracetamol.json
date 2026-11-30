@@ -1,0 +1,68 @@
+{
+  "name": "rmd17_paracetamol",
+  "atoms": 20,
+  "source_rows": 100000,
+  "source_filename": "rmd17_paracetamol.npz",
+  "raw_sha256": "e8117dfd573d0498abb38ecd7b39a932f23a59f815cb27c9b2a2441aafcb6900",
+  "subset_sha256": "ce3b2c61842a305f296bf438aa12df273aabe3af0a0e5f0994f9c2f2a4450672",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265760",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 0,
+  "source_frame_max": 106489,
+  "absent_frame_ids_within_source_span": 6490,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      907,
+      57688
+    ],
+    "val": [
+      69906,
+      79214
+    ],
+    "test": [
+      90995,
+      105990
+    ]
+  }
+}

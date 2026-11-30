@@ -1,0 +1,151 @@
+{
+  "checkpoint_sha256": "c2a3533f681ee6203a3a6b383cf2c6d95bab882a019a1b07a6819858d7527690",
+  "data_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "backend": "NVIDIA GeForce RTX 4090",
+  "batch": 2,
+  "tf32": false,
+  "scales": "probe differences formed per Gaussian kernel",
+  "inner_selection": "minimum FreeCG joint energy and force MSE over 150 training-only frames",
+  "grid": [
+    1e-10,
+    1e-12,
+    1e-13,
+    1e-14,
+    1e-15,
+    1e-16,
+    1e-17,
+    1e-19,
+    1e-23
+  ],
+  "inner": {
+    "recentered": {
+      "1e-10": {
+        "energy_mae_eV": 0.05038286211388094,
+        "force_mae_eV_A": 0.12376416361634351,
+        "joint_loss_kcal": 15.954474666558996
+      },
+      "1e-12": {
+        "energy_mae_eV": 0.036358971485934755,
+        "force_mae_eV_A": 0.08444036930960376,
+        "joint_loss_kcal": 7.43794418634729
+      },
+      "1e-13": {
+        "energy_mae_eV": 0.0359834044299292,
+        "force_mae_eV_A": 0.0723753624765059,
+        "joint_loss_kcal": 5.395570467765651
+      },
+      "1e-14": {
+        "energy_mae_eV": 0.04328263776979188,
+        "force_mae_eV_A": 0.06506591220288711,
+        "joint_loss_kcal": 4.322259411603023
+      },
+      "1e-15": {
+        "energy_mae_eV": 0.061559014482876505,
+        "force_mae_eV_A": 0.06211392524254029,
+        "joint_loss_kcal": 3.9047725872845493
+      },
+      "1e-16": {
+        "energy_mae_eV": 0.12573442432524273,
+        "force_mae_eV_A": 0.06420645070818044,
+        "joint_loss_kcal": 4.4057613339267965
+      },
+      "1e-17": {
+        "energy_mae_eV": 0.19781827145458278,
+        "force_mae_eV_A": 0.06741096774585126,
+        "joint_loss_kcal": 5.691735927890978
+      },
+      "1e-19": {
+        "energy_mae_eV": 1.0171136942249526,
+        "force_mae_eV_A": 0.09848773794262945,
+        "joint_loss_kcal": 46.60440094910554
+      },
+      "1e-23": {
+        "energy_mae_eV": 8.152500334742088,
+        "force_mae_eV_A": 2.788242237082198,
+        "joint_loss_kcal": 11162.675795103287
+      }
+    },
+    "newton": {
+      "1e-10": {
+        "energy_mae_eV": 0.044646695356445366,
+        "force_mae_eV_A": 0.11075653400116386,
+        "joint_loss_kcal": 12.824121820273552
+      },
+      "1e-12": {
+        "energy_mae_eV": 0.04655502789822389,
+        "force_mae_eV_A": 0.07668558791990517,
+        "joint_loss_kcal": 6.158897876649343
+      },
+      "1e-13": {
+        "energy_mae_eV": 0.07954570619365725,
+        "force_mae_eV_A": 0.07005331367798127,
+        "joint_loss_kcal": 5.18088563636026
+      },
+      "1e-14": {
+        "energy_mae_eV": 0.12076876424193922,
+        "force_mae_eV_A": 0.06876632899380633,
+        "joint_loss_kcal": 5.090348188881981
+      },
+      "1e-15": {
+        "energy_mae_eV": 0.21961242572660267,
+        "force_mae_eV_A": 0.07218812989604238,
+        "joint_loss_kcal": 6.686870520886654
+      },
+      "1e-16": {
+        "energy_mae_eV": 0.3622373362246581,
+        "force_mae_eV_A": 0.07636602893460948,
+        "joint_loss_kcal": 10.542462550866876
+      },
+      "1e-17": {
+        "energy_mae_eV": 0.5864832786533195,
+        "force_mae_eV_A": 0.08586171167179511,
+        "joint_loss_kcal": 21.004177386327648
+      },
+      "1e-19": {
+        "energy_mae_eV": 1.8828498785211363,
+        "force_mae_eV_A": 0.13695212203516186,
+        "joint_loss_kcal": 159.70812530438755
+      },
+      "1e-23": {
+        "energy_mae_eV": 6.010760860874088,
+        "force_mae_eV_A": 1.9695857005425732,
+        "joint_loss_kcal": 6288.370185762296
+      }
+    }
+  },
+  "selected": {
+    "recentered": 1e-15,
+    "newton": 1e-14
+  },
+  "validation": {
+    "recentered": {
+      "val_fp32": {
+        "energy_mae_eV": 0.07018309255937347,
+        "force_mae_eV_A": 0.05985581932709774,
+        "joint_loss_kcal": 3.614007029567653
+      },
+      "val_fp64": {
+        "energy_mae_eV": 0.018077113467739592,
+        "force_mae_eV_A": 0.05403213329175832,
+        "joint_loss_kcal": 2.915904653039228
+      }
+    },
+    "newton": {
+      "val_fp32": {
+        "energy_mae_eV": 0.12534210711129876,
+        "force_mae_eV_A": 0.06680264904340537,
+        "joint_loss_kcal": 4.844320453187184
+      },
+      "val_fp64": {
+        "energy_mae_eV": 0.018593382474147494,
+        "force_mae_eV_A": 0.058098036609721716,
+        "joint_loss_kcal": 3.384487674403519
+      }
+    }
+  },
+  "candidate_sha256": {
+    "recentered": "93481949da9c7c64eb94d91a99bcc12e011adbb12a75a4321a452b0087f004c7",
+    "newton": "746f21ecde09f11c5b0df256cc78a6b47d523f32d977491311d05d2f58807c69"
+  }
+}

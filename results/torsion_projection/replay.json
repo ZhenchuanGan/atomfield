@@ -1,0 +1,366 @@
+{
+  "seed": 45,
+  "fit_notes": "local_oracle QR uses 13 well torque labels. Joint OLS uses 43 training geometries and original E, Cartesian F, T scales; original checkpoint frozen.",
+  "models": {
+    "shared": {
+      "checkpoint_sha256": "0499396b693c9ac24b9ce59199fb10cbe2bd8a5fddf66469259d45fd95444c57",
+      "selected_epoch": 198,
+      "original": {
+        "train_force_error_perpendicular_rms_component_eV_A": 0.18669642824511276,
+        "train_force_error_parallel_rms_component_eV_A": 0.014139172374631198,
+        "weights": [
+          1.2952850373163705,
+          -0.9684269424998423,
+          -0.6226600705362693,
+          1.0940422659199474
+        ],
+        "weights_l2": 2.04945068589482,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          3.885780586188048e-15,
+          6.217248937900877e-15,
+          1.7208456881689926e-15
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.019658587813875892,
+          0.06142597505628024,
+          0.04715013271211947
+        ],
+        "train_objective": 0.1282346955822756,
+        "train": {
+          "energy_mae_eV": 0.025531817379157693,
+          "cartesian_force_mae_eV_A": 0.15083667988337804,
+          "torque_mae_eV_rad": 0.04035696286444391,
+          "selection_score": 0.30226390639421347
+        },
+        "test": {
+          "energy_mae_eV": 0.027649129589931185,
+          "cartesian_force_mae_eV_A": 0.13769842654129075,
+          "torque_mae_eV_rad": 0.06824897632246162,
+          "selection_score": 0.44227698456083236
+        },
+        "scan_minimum_deg": 180.0,
+        "signed_E180_minus_128_meV": -33.448073190168515,
+        "torque136_eV_rad": 0.06635927812664383,
+        "well_torque_rmse_eV_rad": 0.0819387305276324
+      },
+      "local_oracle": {
+        "train_force_error_perpendicular_rms_component_eV_A": 315602.82090312324,
+        "train_force_error_parallel_rms_component_eV_A": 0.046162255367790984,
+        "weights": [
+          130491.7604090704,
+          31852.94152673471,
+          54025.81857082115,
+          10660.39633778568
+        ],
+        "weights_l2": 145172.8023456521,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          2.3101165425032377e-10,
+          3.4924596548080444e-10,
+          1.496971435699379e-10
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.648729246664791,
+          174533173872.7806,
+          0.5025843715618777
+        ],
+        "train_objective": 174533173873.93195,
+        "train": {
+          "energy_mae_eV": 0.15551196549410612,
+          "cartesian_force_mae_eV_A": 222538.29624171855,
+          "torque_mae_eV_rad": 0.09424964602928391,
+          "selection_score": 1.1312940097650743
+        },
+        "test": {
+          "energy_mae_eV": 0.21069597300149326,
+          "cartesian_force_mae_eV_A": 237111.99892986586,
+          "torque_mae_eV_rad": 0.08593859865136844,
+          "selection_score": 1.3371929209862325
+        },
+        "scan_minimum_deg": 128.0,
+        "signed_E180_minus_128_meV": 18.486570799723268,
+        "torque136_eV_rad": -0.01938686496578157,
+        "well_torque_rmse_eV_rad": 1.4040475098377905e-05
+      },
+      "train_only_joint_ols": {
+        "train_force_error_perpendicular_rms_component_eV_A": 0.18342980578186197,
+        "train_force_error_parallel_rms_component_eV_A": 0.014134592841388799,
+        "weights": [
+          0.948104356915144,
+          0.6885218506007071,
+          -0.7032031704659928,
+          1.190884977542267
+        ],
+        "weights_l2": 1.812640598421367,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          3.774758283725532e-15,
+          5.551115123125783e-15,
+          1.942890293094024e-15
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.019757016867422518,
+          0.0593071673046113,
+          0.04711959476741207
+        ],
+        "train_objective": 0.12618377893944588,
+        "train": {
+          "energy_mae_eV": 0.025856408410747368,
+          "cartesian_force_mae_eV_A": 0.15008551996007172,
+          "torque_mae_eV_rad": 0.04020809960681953,
+          "selection_score": 0.3030067972833886
+        },
+        "test": {
+          "energy_mae_eV": 0.0262268326233594,
+          "cartesian_force_mae_eV_A": 0.13290107324654415,
+          "torque_mae_eV_rad": 0.06796517113844701,
+          "selection_score": 0.4346379890227524
+        },
+        "scan_minimum_deg": 180.0,
+        "signed_E180_minus_128_meV": -33.756416870936334,
+        "torque136_eV_rad": 0.06695875417800695,
+        "well_torque_rmse_eV_rad": 0.08275244784129253
+      },
+      "frozen_readout_bounds_at_original_train_objective": {
+        "train_objective_limit": 0.12823469558227607,
+        "train_ols_minimum_objective": 0.1261837789394465,
+        "joint_design_singular_values": [
+          10.38707830648387,
+          1.3246758598505168,
+          0.26536331962645127,
+          0.019893191131152423
+        ],
+        "torque136_eV_rad": {
+          "min": {
+            "analytic": 0.06545834229945514,
+            "model_replay": 0.06545834229945541,
+            "replay_train_objective": 0.12823469558227468,
+            "weights": [
+              0.9782911653817076,
+              0.6076340338889756,
+              -0.6758514391204569,
+              1.156089914010057
+            ]
+          },
+          "max": {
+            "analytic": 0.06845916605655826,
+            "model_replay": 0.06845916605655855,
+            "replay_train_objective": 0.12823469558227574,
+            "weights": [
+              0.9179175484485805,
+              0.7694096673124386,
+              -0.7305549018115287,
+              1.225680041074477
+            ]
+          },
+          "minimum_joint_train_loss_to_reach_zero": 4.210710590188603,
+          "zero_loss_divided_by_original_loss": 32.83596979014925
+        },
+        "signed_E180_minus_128_meV": {
+          "min": {
+            "analytic": -34.512963060478114,
+            "model_replay": -34.51296306048235,
+            "replay_train_objective": 0.12823469558227552,
+            "weights": [
+              0.9131476201020803,
+              0.7944560933537212,
+              -0.7315715038934695,
+              1.2268663563687392
+            ]
+          },
+          "max": {
+            "analytic": -32.99987068138611,
+            "model_replay": -32.99987068138677,
+            "replay_train_objective": 0.12823469558227377,
+            "weights": [
+              0.9830610937282078,
+              0.582587607847693,
+              -0.6748348370385161,
+              1.1549035987157947
+            ]
+          },
+          "minimum_joint_train_loss_to_reach_zero": 4.209281705473866,
+          "zero_loss_divided_by_original_loss": 32.82482705917267
+        }
+      }
+    },
+    "distinct": {
+      "checkpoint_sha256": "177a5f4f9bc053bff894c6f6720018a28071afd209e2ec70842a0edd8a6d267b",
+      "selected_epoch": 198,
+      "original": {
+        "train_force_error_perpendicular_rms_component_eV_A": 0.18971660821377442,
+        "train_force_error_parallel_rms_component_eV_A": 0.01899332613828685,
+        "weights": [
+          1.303882289321216,
+          -1.1799391859132577,
+          -0.17849174321684838,
+          0.5123243986374741
+        ],
+        "weights_l2": 1.8402991872777144,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          1.0547118733938987e-14,
+          6.217248937900877e-15,
+          1.942890293094024e-15
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.03343876074678719,
+          0.06369981003866247,
+          0.08508186332817012
+        ],
+        "train_objective": 0.18222043411361977,
+        "train": {
+          "energy_mae_eV": 0.033776000984714075,
+          "cartesian_force_mae_eV_A": 0.14965609458652096,
+          "torque_mae_eV_rad": 0.053804045668658644,
+          "selection_score": 0.4018120479465991
+        },
+        "test": {
+          "energy_mae_eV": 0.036233351410244835,
+          "cartesian_force_mae_eV_A": 0.138878376531815,
+          "torque_mae_eV_rad": 0.08778212771658885,
+          "selection_score": 0.5718350621942625
+        },
+        "scan_minimum_deg": 180.0,
+        "signed_E180_minus_128_meV": -43.49267581303451,
+        "torque136_eV_rad": 0.08485786743719087,
+        "well_torque_rmse_eV_rad": 0.1038346410999063
+      },
+      "local_oracle": {
+        "train_force_error_perpendicular_rms_component_eV_A": 333406.47656114463,
+        "train_force_error_parallel_rms_component_eV_A": 0.013103408399090868,
+        "weights": [
+          505.8931929336829,
+          -57.21074864715324,
+          -104742.40544702946,
+          -947.479783941481
+        ],
+        "weights_l2": 104747.92798792396,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          2.6995294888365606e-10,
+          3.4924596548080444e-10,
+          1.6471540797979856e-10
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.04954577989477256,
+          194779971316.30948,
+          0.04049519506807272
+        ],
+        "train_objective": 194779971316.39954,
+        "train": {
+          "energy_mae_eV": 0.043117117214721876,
+          "cartesian_force_mae_eV_A": 231750.74806347038,
+          "torque_mae_eV_rad": 0.026560818601671487,
+          "selection_score": 0.3156717860024397
+        },
+        "test": {
+          "energy_mae_eV": 0.058570440160183354,
+          "cartesian_force_mae_eV_A": 247197.41792215497,
+          "torque_mae_eV_rad": 0.023142704505402865,
+          "selection_score": 0.36822216234020166
+        },
+        "scan_minimum_deg": 128.0,
+        "signed_E180_minus_128_meV": 18.528467509895563,
+        "torque136_eV_rad": -0.019389042048715055,
+        "well_torque_rmse_eV_rad": 1.3802152873153319e-05
+      },
+      "train_only_joint_ols": {
+        "train_force_error_perpendicular_rms_component_eV_A": 0.1735314484189961,
+        "train_force_error_parallel_rms_component_eV_A": 0.016945129558645647,
+        "weights": [
+          2.5851399433371123,
+          -0.9912600393867784,
+          -2.4747429262518414,
+          2.283160378700782
+        ],
+        "weights_l2": 4.359210806811792,
+        "max_abs_delta_vs_feature_contraction_energy_force_torque": [
+          1.7708057242771247e-14,
+          1.27675647831893e-14,
+          4.621303340002214e-15
+        ],
+        "train_normalized_mse_energy_force_torque": [
+          0.02734347762060275,
+          0.05326894768035271,
+          0.06772121303078828
+        ],
+        "train_objective": 0.14833363833174373,
+        "train": {
+          "energy_mae_eV": 0.029936998417080606,
+          "cartesian_force_mae_eV_A": 0.1419815769470683,
+          "torque_mae_eV_rad": 0.0483898767187318,
+          "selection_score": 0.3594257430229988
+        },
+        "test": {
+          "energy_mae_eV": 0.03455072061679101,
+          "cartesian_force_mae_eV_A": 0.12355703960584295,
+          "torque_mae_eV_rad": 0.08039216840742196,
+          "selection_score": 0.5297626191208903
+        },
+        "scan_minimum_deg": 180.0,
+        "signed_E180_minus_128_meV": -39.047781362512524,
+        "torque136_eV_rad": 0.07664536778928688,
+        "well_torque_rmse_eV_rad": 0.09395583115847121
+      },
+      "frozen_readout_bounds_at_original_train_objective": {
+        "train_objective_limit": 0.18222043411361827,
+        "train_ols_minimum_objective": 0.1483336383317443,
+        "joint_design_singular_values": [
+          7.267285633172907,
+          1.3593437528447538,
+          0.5688172389679802,
+          0.03228852216743972
+        ],
+        "torque136_eV_rad": {
+          "min": {
+            "analytic": 0.05860463038040521,
+            "model_replay": 0.058604630380407086,
+            "replay_train_objective": 0.18222043411362523,
+            "weights": [
+              4.6248376260612645,
+              -0.6214184603118973,
+              -6.136728756959004,
+              5.103329581157729
+            ]
+          },
+          "max": {
+            "analytic": 0.09468610519817043,
+            "model_replay": 0.09468610519817006,
+            "replay_train_objective": 0.18222043411362104,
+            "weights": [
+              0.5454422606129601,
+              -1.3611016184616596,
+              1.1872429044553208,
+              -0.5370088237561652
+            ]
+          },
+          "minimum_joint_train_loss_to_reach_zero": 0.7599706532868232,
+          "zero_loss_divided_by_original_loss": 4.170611583621657
+        },
+        "signed_E180_minus_128_meV": {
+          "min": {
+            "analytic": -48.68127842433284,
+            "model_replay": -48.68127842432557,
+            "replay_train_objective": 0.1822204341136215,
+            "weights": [
+              0.5247806294102433,
+              -1.362251697982218,
+              1.2220073924958084,
+              -0.5656688369024896
+            ]
+          },
+          "max": {
+            "analytic": -29.41428430070011,
+            "model_replay": -29.41428430071369,
+            "replay_train_objective": 0.18222043411360367,
+            "weights": [
+              4.645499257263982,
+              -0.6202683807913391,
+              -6.171493244999491,
+              5.131989594304054
+            ]
+          },
+          "minimum_joint_train_loss_to_reach_zero": 0.7050773145064962,
+          "zero_loss_divided_by_original_loss": 3.8693646952178025
+        }
+      }
+    }
+  }
+}

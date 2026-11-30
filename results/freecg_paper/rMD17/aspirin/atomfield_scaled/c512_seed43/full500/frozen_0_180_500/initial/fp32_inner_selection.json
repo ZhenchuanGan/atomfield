@@ -1,0 +1,79 @@
+{
+  "checkpoint_sha256": "f210cdf45d592e007e19c729727e9c41e07377b24b513d7911c1f8fc404712c6",
+  "data_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "backend": "NVIDIA GeForce RTX 4090",
+  "batch": 2,
+  "tf32": false,
+  "scales": "probe differences formed per Gaussian kernel",
+  "inner_selection": "minimum FreeCG joint energy and force MSE over 150 training-only frames",
+  "grid": [
+    1e-10,
+    1e-12,
+    1e-13,
+    1e-14,
+    1e-15,
+    1e-16,
+    1e-17,
+    1e-19,
+    1e-23
+  ],
+  "inner": {
+    "recentered": {
+      "1e-10": {
+        "energy_mae_eV": 0.0532604236873239,
+        "force_mae_eV_A": 0.13343354733266893,
+        "joint_loss_kcal": 18.604612949441293
+      },
+      "1e-12": {
+        "energy_mae_eV": 0.03905135784808854,
+        "force_mae_eV_A": 0.09118934864311629,
+        "joint_loss_kcal": 8.690406714139579
+      },
+      "1e-13": {
+        "energy_mae_eV": 0.03318761588660203,
+        "force_mae_eV_A": 0.07638235218034072,
+        "joint_loss_kcal": 6.077851940381647
+      },
+      "1e-14": {
+        "energy_mae_eV": 0.034986899392994285,
+        "force_mae_eV_A": 0.06750394658830769,
+        "joint_loss_kcal": 4.659942280109658
+      },
+      "1e-15": {
+        "energy_mae_eV": 0.07767897126262104,
+        "force_mae_eV_A": 0.06292258205877925,
+        "joint_loss_kcal": 4.1116912070567855
+      },
+      "1e-16": {
+        "energy_mae_eV": 0.26929569996617925,
+        "force_mae_eV_A": 0.0629379467545679,
+        "joint_loss_kcal": 5.919199831528015
+      },
+      "1e-17": {
+        "energy_mae_eV": 0.5962044126392578,
+        "force_mae_eV_A": 0.06739955808328553,
+        "joint_loss_kcal": 14.550675935711402
+      },
+      "1e-19": {
+        "energy_mae_eV": 1.369753366729548,
+        "force_mae_eV_A": 0.10032048690372507,
+        "joint_loss_kcal": 74.03029757148659
+      },
+      "1e-23": {
+        "energy_mae_eV": 8.145043806198801,
+        "force_mae_eV_A": 2.8080049271192733,
+        "joint_loss_kcal": 13942.947625305465
+      }
+    }
+  },
+  "selected": {
+    "recentered": 1e-15
+  },
+  "validation": {},
+  "candidate_sha256": {
+    "recentered": "b0421360d3046e510cb1843c9e700f89b46a97d13a9e4cc0133334ad9f1536ba"
+  },
+  "kernel_basis": "deltas",
+  "epoch": 0
+}

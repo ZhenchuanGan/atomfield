@@ -1,0 +1,77 @@
+{
+  "family": "painn",
+  "mode": "trained",
+  "seed": 44,
+  "split_sha256": "4cc772c28ae06b262ade0edd87e8f2c7d820eaba09085e32024336b50bb21a2b",
+  "data_sha256": "8e9e00b7467297d8b0c795dade55fdf2ac12e034bb7c4489abd9ff2252f4974b",
+  "radius_graph_sha256": "d4b9fd3f19e1ef93191f641307a8b3dbb5898164a97ef927eba261a7c9efdcd1",
+  "counts_control": {
+    "iso_mae": 2.7758551381896064,
+    "aniso_frob_mae": 24.531899310406107,
+    "full_frob_mae": 25.32048750606973,
+    "aniso_magnitude_mae": 30.045317865914736,
+    "axis_median_deg": null,
+    "axis_valid_count": 0,
+    "axis_selected_count": 283,
+    "gap_threshold": 15.459666854057865
+  },
+  "target_scales": [
+    3.826808111686021,
+    25.923580797382687
+  ],
+  "gap_threshold": 15.459666854057865,
+  "cutoff_A": 3.0,
+  "species": [
+    1,
+    6,
+    7,
+    8,
+    16,
+    17
+  ],
+  "n_parameters": 1026,
+  "batch": 8,
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "cpu_affinity": [
+    10
+  ],
+  "max_rotation_error": 2.1809966597174935e-05,
+  "relative_rotation_error": 2.0327019727272102e-07,
+  "peak_MiB": 19.869140625,
+  "scores": {
+    "train": {
+      "iso_mae": 0.9326501690029027,
+      "aniso_frob_mae": 4.507326485736153,
+      "full_frob_mae": 4.974913335566216,
+      "aniso_magnitude_mae": 2.7959899336791945,
+      "axis_median_deg": 3.3600291473317037,
+      "axis_valid_count": 256,
+      "axis_selected_count": 256,
+      "gap_threshold": 15.459666854057865
+    },
+    "val": {
+      "iso_mae": 1.1566817410343266,
+      "aniso_frob_mae": 4.984138135736824,
+      "full_frob_mae": 5.585211402934294,
+      "aniso_magnitude_mae": 3.2159844592385407,
+      "axis_median_deg": 4.168525254089726,
+      "axis_valid_count": 74,
+      "axis_selected_count": 74,
+      "gap_threshold": 15.459666854057865
+    },
+    "test": {
+      "iso_mae": 1.048975739698516,
+      "aniso_frob_mae": 4.948217110024748,
+      "full_frob_mae": 5.4617206648990475,
+      "aniso_magnitude_mae": 3.155988086658218,
+      "axis_median_deg": 3.4947217857162305,
+      "axis_valid_count": 283,
+      "axis_selected_count": 283,
+      "gap_threshold": 15.459666854057865
+    }
+  },
+  "epochs": 24,
+  "updates": 1536,
+  "lr": 0.003,
+  "best_epoch": 24
+}

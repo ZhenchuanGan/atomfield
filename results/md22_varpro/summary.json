@@ -1,0 +1,196 @@
+{
+  "panels": {
+    "ala3_256": {
+      "methods": {
+        "initial_quadratic": {
+          "test_force_mae_eV_A": 0.47170910267648897,
+          "test_force_rmse_eV_A": 0.678397439353598,
+          "test_energy_mae_eV": 0.21720404129702806,
+          "wall_seconds": null
+        },
+        "profiled": {
+          "test_force_mae_eV_A": 0.4255995114535944,
+          "test_force_rmse_eV_A": 0.617044059190668,
+          "test_energy_mae_eV": 0.20411828827673162,
+          "wall_seconds": 136.7140707721313
+        },
+        "historical_initial_quadratic": {
+          "test_force_mae_eV_A": 0.4717083670368047,
+          "test_force_rmse_eV_A": 0.6783965388019443,
+          "test_energy_mae_eV": 0.2172061164982703,
+          "wall_seconds": 23.43591127110024
+        },
+        "linear_trained_ls": {
+          "test_force_mae_eV_A": 0.5170140789703253,
+          "test_force_rmse_eV_A": 0.7440329607704873,
+          "test_energy_mae_eV": 0.22847410026683215,
+          "wall_seconds": 51.30342545018842
+        },
+        "joint_trained_ls": {
+          "test_force_mae_eV_A": 0.5329192027695769,
+          "test_force_rmse_eV_A": 0.7542304573464408,
+          "test_energy_mae_eV": 0.2167011413263443,
+          "wall_seconds": 52.44336693764975
+        },
+        "painn": {
+          "test_force_mae_eV_A": 0.5015118351802422,
+          "test_force_rmse_eV_A": 0.6900799107893539,
+          "test_energy_mae_eV": 0.198531807904241,
+          "wall_seconds": 22.83598477082948
+        }
+      },
+      "initial_minus_profiled_by_seed": [
+        0.048932170686455015,
+        0.03559081005976113,
+        0.05380579292246761
+      ],
+      "initial_minus_profiled_mean": 0.04610959122289459,
+      "frame_bootstrap_interval": [
+        0.04238836600352512,
+        0.050158993826916846
+      ]
+    },
+    "stachyose_256": {
+      "methods": {
+        "initial_quadratic": {
+          "test_force_mae_eV_A": 0.5270168793551758,
+          "test_force_rmse_eV_A": 0.7392026584606826,
+          "test_energy_mae_eV": 0.7577532257628263,
+          "wall_seconds": null
+        },
+        "profiled": {
+          "test_force_mae_eV_A": 0.5018564993073731,
+          "test_force_rmse_eV_A": 0.7013099247268487,
+          "test_energy_mae_eV": 0.7338363771202694,
+          "wall_seconds": 127.82818989921361
+        },
+        "historical_initial_quadratic": {
+          "test_force_mae_eV_A": 0.5270150621556754,
+          "test_force_rmse_eV_A": 0.7391999949720183,
+          "test_energy_mae_eV": 0.7577665957657397,
+          "wall_seconds": 20.024670435426135
+        },
+        "linear_trained_ls": {
+          "test_force_mae_eV_A": 0.5341745855097263,
+          "test_force_rmse_eV_A": 0.744844406003808,
+          "test_energy_mae_eV": 0.7253298799554765,
+          "wall_seconds": 50.098253044610225
+        },
+        "joint_trained_ls": {
+          "test_force_mae_eV_A": 0.5239337330708711,
+          "test_force_rmse_eV_A": 0.7353751402790611,
+          "test_energy_mae_eV": 0.7497372222975022,
+          "wall_seconds": 51.43930162427326
+        },
+        "painn": {
+          "test_force_mae_eV_A": 0.562180668623003,
+          "test_force_rmse_eV_A": 0.7727516612614914,
+          "test_energy_mae_eV": 0.4120137345974702,
+          "wall_seconds": 22.899131389645238
+        }
+      },
+      "initial_minus_profiled_by_seed": [
+        0.03679013661381443,
+        0.018427851022216543,
+        0.020263152507377112
+      ],
+      "initial_minus_profiled_mean": 0.025160380047802692,
+      "frame_bootstrap_interval": [
+        0.023721028172806774,
+        0.02665065820435847
+      ]
+    },
+    "nanotube_256": {
+      "methods": {
+        "initial_quadratic": {
+          "test_force_mae_eV_A": 0.5088128045416608,
+          "test_force_rmse_eV_A": 0.653825491388041,
+          "test_energy_mae_eV": 1.0408275938828713,
+          "wall_seconds": null
+        },
+        "profiled": {
+          "test_force_mae_eV_A": 0.49026217482192475,
+          "test_force_rmse_eV_A": 0.6320375301846136,
+          "test_energy_mae_eV": 1.023223774438217,
+          "wall_seconds": 239.41014727267125
+        },
+        "historical_initial_quadratic": {
+          "test_force_mae_eV_A": 0.5088115971248821,
+          "test_force_rmse_eV_A": 0.6538233173433149,
+          "test_energy_mae_eV": 1.0412987126416435,
+          "wall_seconds": 51.151607315676905
+        },
+        "linear_trained_ls": {
+          "test_force_mae_eV_A": 0.5094879962174189,
+          "test_force_rmse_eV_A": 0.6544137262789792,
+          "test_energy_mae_eV": 1.0408689428683526,
+          "wall_seconds": 147.84585830351958
+        },
+        "joint_trained_ls": {
+          "test_force_mae_eV_A": 0.4932742453456564,
+          "test_force_rmse_eV_A": 0.6308629230359251,
+          "test_energy_mae_eV": 0.9895717966470935,
+          "wall_seconds": 148.8820006105428
+        },
+        "painn": {
+          "test_force_mae_eV_A": 0.5687283219261486,
+          "test_force_rmse_eV_A": 0.7371927667674038,
+          "test_energy_mae_eV": 0.6950634923123289,
+          "wall_seconds": 23.958354146840673
+        }
+      },
+      "initial_minus_profiled_by_seed": [
+        0.049138658321464676,
+        0.0,
+        0.0065125593971195475
+      ],
+      "initial_minus_profiled_mean": 0.01855040590619474,
+      "frame_bootstrap_interval": [
+        0.017832826302562853,
+        0.019282154092667363
+      ]
+    }
+  },
+  "gradient_check": {
+    "precision": "float64",
+    "frames": 16,
+    "weights": 28,
+    "rank": 28,
+    "stationarity": 1.2762596941067807e-14,
+    "profiled_loss": 0.12925095379795076,
+    "energy_directional": -0.09283279313290502,
+    "force_directional": 0.08842946367287056,
+    "envelope_derivative": -0.0044033294600344525,
+    "central_differences": [
+      {
+        "step": 0.001,
+        "refitted_central_derivative": -0.0044033145145810915,
+        "absolute_error": 1.4945453361003835e-08
+      },
+      {
+        "step": 0.0003,
+        "refitted_central_derivative": -0.004403328127076482,
+        "absolute_error": 1.3329579662268998e-09
+      },
+      {
+        "step": 0.0001,
+        "refitted_central_derivative": -0.004403329309232706,
+        "absolute_error": 1.508017460905009e-10
+      }
+    ]
+  },
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "train": 256,
+  "val": 32,
+  "test": 64,
+  "updates": 8,
+  "lr": 0.003,
+  "by_seed_improved": 8,
+  "unchanged_field": 1,
+  "comparison": "Paired improvement is same-solver step-zero error minus validation-selected error. Selecting step zero contributes zero field gain. Historical frozen-initial timing uses a separate fresh process.",
+  "interval": "95% paired circular block bootstrap (4 successive test frames, 4096 draws), conditional on these seeds/splits."
+}

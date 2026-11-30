@@ -1,0 +1,64 @@
+{
+  "panel": "rmd17_azobenzene_256",
+  "seed": 45,
+  "splits": {
+    "train": {
+      "energy_mae_eV": 0.1038174247052055,
+      "force_mae_eV_A": 0.26716965811636784,
+      "force_rmse_eV_A": 0.3733139759655961,
+      "force_norm_ratio": 0.9644306984010976,
+      "force_cosine": 0.959296500417548,
+      "energy_loss": 0.19539136059980058,
+      "force_loss": 0.07977657166641121,
+      "joint_loss": 0.2751679322662118,
+      "selection_score": 0.5610887203307862
+    },
+    "val": {
+      "energy_mae_eV": 0.09783105689598415,
+      "force_mae_eV_A": 0.26967397940309595,
+      "force_rmse_eV_A": 0.3742019808623583,
+      "force_norm_ratio": 0.9683913324867148,
+      "force_cosine": 0.9559415783883538,
+      "energy_loss": 0.16011395529430536,
+      "force_loss": 0.08015655338179577,
+      "joint_loss": 0.2402705086761011,
+      "selection_score": 0.5422855665384171
+    },
+    "test": {
+      "energy_mae_eV": 0.12503569534067083,
+      "force_mae_eV_A": 0.2626289856081741,
+      "force_rmse_eV_A": 0.3654832551923024,
+      "force_norm_ratio": 0.9447327276178256,
+      "force_cosine": 0.9574973358492679,
+      "energy_loss": 0.3048945984131603,
+      "force_loss": 0.07646484970565365,
+      "joint_loss": 0.38135944811881395,
+      "selection_score": 0.631015596851036
+    }
+  },
+  "steps": 8,
+  "adam_lr": 0.003,
+  "inner_solves": 9,
+  "n_train": 256,
+  "n_val": 32,
+  "n_test": 64,
+  "n_field_parameters": 86,
+  "n_head_weights": 42,
+  "best_step": 8,
+  "checkpoint_sha256": "71cac9c7c99e9982af8123ba79bdca38341b5bd6b957e6827c452d3370292bd1",
+  "initial_state_sha256": "5d007c590d1ac7f997df981034f78c0c2016b6cf86abc1801c2f25ca0ce15f3e",
+  "manifest_sha256": "b84133fb9493b4fc4fcc1fde8269e3bbeb93f88a959541dd37d91b1416dd797b",
+  "split_frame_sha256": {
+    "train": "c36f95512485e60095f5164cb6d9683d65f87bb4c594d9e72903e089aac5d2ef",
+    "val": "708f80a748a86352d12ebdc3f846b98865cc12246a430d72a5ee724e6f6ef9d0",
+    "test": "f4bb8bdf88e68ccf3ac7b4aac6ee982244d8d844610140e059d52807cdffe755"
+  },
+  "data_sha256": "2ccd1853a2891f8059d7ecf4393062bb271cd37b0bcb4544901a0657191a64e1",
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "cpu_affinity": [
+    10
+  ],
+  "peak_MiB": 160.34228515625,
+  "selection": "Minimum validation E_MAE/se+F_MAE/sf among step zero and eight profiled outer updates."
+}

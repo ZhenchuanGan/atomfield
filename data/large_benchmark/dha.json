@@ -1,0 +1,71 @@
+{
+  "name": "dha",
+  "atoms": 56,
+  "source_rows": 69744,
+  "source_filename": "af-md22-dha.parquet",
+  "raw_sha256": "b29b01edc17f22c2c9bcea0dbe4350cf8d9d5132d7ff46da12f8a94ff7f3d55f",
+  "subset_sha256": "37e8e8fa0f0d19a4d614b1cf0e6dd7021b9fbe1bc8671b959e36ecbedaf52862",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_DHA/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_DHA",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 69752,
+  "absent_frame_ids_within_source_span": 9,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      599,
+      37765
+    ],
+    "val": [
+      45774,
+      51879
+    ],
+    "test": [
+      59617,
+      69426
+    ]
+  }
+}

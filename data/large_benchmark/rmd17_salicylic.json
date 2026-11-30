@@ -1,0 +1,68 @@
+{
+  "name": "rmd17_salicylic",
+  "atoms": 16,
+  "source_rows": 100000,
+  "source_filename": "rmd17_salicylic.npz",
+  "raw_sha256": "8262da3037d275b87e86f5478fe541a9b3ae972218fd052be786518cd8b228f2",
+  "subset_sha256": "684c637b9617993c5b9da8c3a5b4dce4ed674b753b36c2215abdcd644621c2a8",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265748",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 2,
+  "source_frame_max": 320226,
+  "absent_frame_ids_within_source_span": 220225,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      2848,
+      173820
+    ],
+    "val": [
+      210152,
+      238452
+    ],
+    "test": [
+      273861,
+      318766
+    ]
+  }
+}

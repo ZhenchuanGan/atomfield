@@ -1,0 +1,57 @@
+{
+  "data_path": "data/qm9_small.npz",
+  "data_sha256": "019b26563760ce366c323f93db338d13101a4c45d725a3bef00f46027fd3c309",
+  "checkpoints": {
+    "full_seed43": {
+      "checkpoint": "results/bridge/full_seed43/best.pt",
+      "sha256": "fd4ec91e5bce31e362c1a8313051fcccbfe1cd327b3819f73623051ddd8d4f7f",
+      "best_epoch": 193,
+      "best_val_mae_eV": 0.2642886420497248
+    },
+    "full_seed44": {
+      "checkpoint": "results/bridge/full_seed44/best.pt",
+      "sha256": "c39bd8bcbc5078ba43325337276139615a913a4b650d135466c5e4c23feea93a",
+      "best_epoch": 137,
+      "best_val_mae_eV": 0.8637259252241958
+    },
+    "full_seed45": {
+      "checkpoint": "results/bridge/full_seed45/best.pt",
+      "sha256": "2497612685e35516e56b1cbf2152764f8e9bc629c1b44a3b4aa10ea4dfc896cf",
+      "best_epoch": 133,
+      "best_val_mae_eV": 0.8068745535670925
+    }
+  },
+  "split": "validation",
+  "qm9_ids": [
+    484,
+    21988,
+    37,
+    23832,
+    827,
+    24,
+    184,
+    490,
+    10,
+    492,
+    111,
+    3815,
+    25,
+    174,
+    3924,
+    775
+  ],
+  "rng_seeds": [
+    61031,
+    192071
+  ],
+  "rng": "NumPy default_rng(SeedSequence([bank_seed,qm9_id])); normalized Gaussian unit quaternions (w,x,y,z)",
+  "draws_per_bank": 64,
+  "dtype": "float64",
+  "torch_version": "2.12.0+cu130",
+  "device": "cuda:0",
+  "hardware": "NVIDIA GeForce RTX 4090",
+  "delta_definition": "rotated minus full molecular energy (eV); constant elemental reference cancels",
+  "source_precision": "Trained FP32 state_dict lifted to FP64 with original QM9 coordinates.",
+  "common_condition": "Atom zero's Q in each draw is applied to every local field, fixed coordinates.",
+  "controls": "Identity vs public model; all common-Q with geometry co-rotated; public model on co-rotated positions and conjugated random intervention in each bank; one draw/bank checks radial, center and shell values."
+}

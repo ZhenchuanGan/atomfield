@@ -1,0 +1,17 @@
+{
+  "wall_seconds": 40.757695404812694,
+  "command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_full_torsion_cg.py",
+    "--worker",
+    "--lmax",
+    "3",
+    "--device",
+    "cuda:0",
+    "--depth",
+    "2",
+    "--output",
+    "results/cost_cg/full_torsion"
+  ],
+  "scope": "Whole fresh child process startup to exit including imports, training, validation selection, checkpoint reload, all-angle replay and output writes."
+}

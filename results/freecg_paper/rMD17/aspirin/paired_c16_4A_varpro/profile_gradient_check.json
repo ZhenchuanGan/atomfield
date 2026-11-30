@@ -1,0 +1,58 @@
+{
+  "test": "central finite difference of reprofiled FP64 training objective",
+  "protocol_sha256": "137d860bf7f27495302f3451649bc3166ea73be0148f65617c97aae69d6d2ad7",
+  "checkpoint": "seed43/step0.pt",
+  "checkpoint_sha256": "b41f93d4c0fc59bd4ecee50c0b53f36b07ebbc7ccb046c02237bcf532147518d",
+  "fit_rows": [
+    64959,
+    39587,
+    64217,
+    69917,
+    89179,
+    24985
+  ],
+  "selection_or_holdout_labels_used": false,
+  "calibration": "unchanged initial 800-frame training calibration",
+  "loss_scales_from_first_fit_rows": 800,
+  "energy_scale": 0.27086031013390355,
+  "force_scale": 1.2693699768865996,
+  "relative_ridge": 1e-08,
+  "force_weight": 10,
+  "objective": "mean squared normalized molecular energy error + 10 * mean squared normalized force-component error + (ridge / 6) * beta.T @ diag(penalty) @ beta; unpenalized offset",
+  "penalty": "initial six-frame feature norms squared times maximum eigenvalue of their column-normalized Gram; fixed on both sides, inner head and intercept re-solved in FP64",
+  "direction_rng": "numpy.default_rng (PCG64), standard_normal, L2 normalized, model.field.parameters() order",
+  "direction_seed": 31415926,
+  "direction_size": 1106,
+  "direction_sha256": "9953034e58699ec442bc5c387179e72aa71f10b52949ad78235252c8b99d7034",
+  "base_objective": 0.11073709013945943,
+  "gradient_norm": 0.3534619802202843,
+  "envelope_directional_derivative": 0.0001810605631112746,
+  "differences": [
+    {
+      "h": 0.0001,
+      "loss_minus": 0.11073707065410768,
+      "loss_plus": 0.11073710686539817,
+      "central_derivative": 0.00018105645246957458,
+      "absolute_error": 4.110641700020689e-09,
+      "relative_error": 2.2703131092630077e-05
+    },
+    {
+      "h": 3e-05,
+      "loss_minus": 0.11073708458371218,
+      "loss_plus": 0.11073709544705579,
+      "central_derivative": 0.00018105572689256869,
+      "absolute_error": 4.8362187059149565e-09,
+      "relative_error": 2.6710502954432744e-05
+    },
+    {
+      "h": 1e-05,
+      "loss_minus": 0.1107370883151895,
+      "loss_plus": 0.1107370919362638,
+      "central_derivative": 0.00018105371507592946,
+      "absolute_error": 6.8480353451391956e-09,
+      "relative_error": 3.782179414150276e-05
+    }
+  ],
+  "pass_relative_tolerance": 0.0001,
+  "passed": true
+}

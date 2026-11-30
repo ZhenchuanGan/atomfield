@@ -1,0 +1,68 @@
+{
+  "name": "rmd17_azobenzene",
+  "atoms": 24,
+  "source_rows": 99988,
+  "source_filename": "rmd17_azobenzene.npz",
+  "raw_sha256": "4dc8196ea00da789d5b3caefe3d20b4395de04de0747bb6dfb2ccd2422efaba5",
+  "subset_sha256": "c3ac9652625cbed89943636b9244a6734a1cd97d8688a0bb8859099f4b056523",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265754",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 0,
+  "source_frame_max": 99998,
+  "absent_frame_ids_within_source_span": 11,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      859,
+      54143
+    ],
+    "val": [
+      65627,
+      74377
+    ],
+    "test": [
+      85468,
+      99530
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "model": "field_distinct",
+  "checkpoint_sha256": "e82365403e8cbb4d8df95c32c1395ecdcaa90d7f91a06858afdd785c38bfb0d6",
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "linear_archive_sha256": "835108051ab89cea66c68c1fe48247b2348c57fb9cfc13db21f8100bd986f0f0",
+  "npz_sha256": "15d36ad5df4624ca8c0521a90fbe848fa5be98ea1d5bd8183586a030f9273836",
+  "extraction_seconds": 136.6170481061563,
+  "device": "cuda:0",
+  "epoch": 11,
+  "columns": "element-major, then np.triu_indices(4); product once for c<=d",
+  "centering": "mean training atom features by element; force columns are negative Jacobians",
+  "precision": "FP32 hidden model, FP64 products, element sums and force-column reconstruction",
+  "max_quadratic_feature_centering_error": 4.664172803536815e-06,
+  "direct_quadratic_energy_force_checks": [
+    {
+      "frame_idx": 91,
+      "energy_error_eV": 6.209802771550699e-06,
+      "max_force_error_eV_A": 1.0506125946996292e-06
+    },
+    {
+      "frame_idx": 46719,
+      "energy_error_eV": 1.3950360209236123e-06,
+      "max_force_error_eV_A": 5.458585212725353e-07
+    },
+    {
+      "frame_idx": 55454,
+      "energy_error_eV": 2.7361926768776357e-06,
+      "max_force_error_eV_A": 7.995856212694719e-07
+    },
+    {
+      "frame_idx": 63699,
+      "energy_error_eV": 1.1247332487585027e-06,
+      "max_force_error_eV_A": 1.3757602905783983e-06
+    },
+    {
+      "frame_idx": 72442,
+      "energy_error_eV": 3.322806543692991e-06,
+      "max_force_error_eV_A": 1.0244345540755262e-06
+    },
+    {
+      "frame_idx": 85009,
+      "energy_error_eV": 2.2734626714537853e-06,
+      "max_force_error_eV_A": 1.5541588641587722e-06
+    }
+  ]
+}

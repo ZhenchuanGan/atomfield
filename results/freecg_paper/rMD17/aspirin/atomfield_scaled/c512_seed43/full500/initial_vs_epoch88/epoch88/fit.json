@@ -1,0 +1,120 @@
+{
+  "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+  "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+  "checkpoint_sha256": "87fdb92d7d7c14dc833f4a23e3558077f407b07bd9d847682896b54eedcbb4a4",
+  "epoch": 88,
+  "strategy": "from zero, no retained readout coefficients",
+  "coefficients": 5040,
+  "intercept_eV": 2526.3713313756957,
+  "largest_abs_coefficient": 600.1461404840464,
+  "energy_scale_eV": 0.2700152699150674,
+  "force_scale_eV_A": 1.2702025698160224,
+  "force_weight": 10.0,
+  "inner_seed": 923,
+  "inner_fit": 800,
+  "inner_holdout": 150,
+  "training_frames": 950,
+  "validation_frames": 50,
+  "channel_ids": [
+    0,
+    16,
+    33,
+    49,
+    66,
+    82,
+    99,
+    115,
+    132,
+    148,
+    165,
+    181,
+    198,
+    214,
+    231,
+    247,
+    264,
+    280,
+    297,
+    313,
+    330,
+    346,
+    363,
+    379,
+    396,
+    412,
+    429,
+    445,
+    462,
+    478,
+    495,
+    511
+  ],
+  "relative_ridge_grid": [
+    1e-12,
+    1e-10,
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01
+  ],
+  "selection_metric": "joint_loss_kcal on inner_holdout only",
+  "inner_grid": {
+    "1e-12": {
+      "energy_mae_eV": 0.03517336954574604,
+      "force_mae_eV_A": 0.08495994577232811,
+      "joint_loss_kcal": 7.520797177169543
+    },
+    "1e-10": {
+      "energy_mae_eV": 0.05052893310858159,
+      "force_mae_eV_A": 0.12553500809134752,
+      "joint_loss_kcal": 16.45365168132391
+    },
+    "1e-08": {
+      "energy_mae_eV": 0.06265827235831258,
+      "force_mae_eV_A": 0.1611874744755359,
+      "joint_loss_kcal": 27.510630483729987
+    },
+    "1e-06": {
+      "energy_mae_eV": 0.0842850442330138,
+      "force_mae_eV_A": 0.21512852267572327,
+      "joint_loss_kcal": 49.42516094426187
+    },
+    "0.0001": {
+      "energy_mae_eV": 0.12511912452984925,
+      "force_mae_eV_A": 0.35875534796502195,
+      "joint_loss_kcal": 138.06476204345574
+    },
+    "0.01": {
+      "energy_mae_eV": 0.17456806194920133,
+      "force_mae_eV_A": 0.6429024202291288,
+      "joint_loss_kcal": 412.76494721906204
+    }
+  },
+  "selected_ridge": 1e-12,
+  "selected_at_grid_edge": true,
+  "gram_spectrum_internal": {
+    "gram_largest": 1221.3149105564853,
+    "gram_smallest": -2.649533566807134e-13,
+    "resolved_modes_above_1e12_inverse": 677,
+    "total_modes": 5040
+  },
+  "gram_spectrum_refit": {
+    "gram_largest": 1221.5023511275351,
+    "gram_smallest": -1.6799178683293452e-13,
+    "resolved_modes_above_1e12_inverse": 678,
+    "total_modes": 5040
+  },
+  "regularized_gram_condition_upper_bound": 1000000000001.0001,
+  "note": "Gram eigenvalues are for the column-normalized, profiled energy and force design before ridge.",
+  "train": {
+    "energy_mae_eV": 0.027657973026653737,
+    "force_mae_eV_A": 0.08304235626062612,
+    "joint_loss_kcal": 6.993785652712381
+  },
+  "validation": {
+    "energy_mae_eV": 0.024785421000543005,
+    "force_mae_eV_A": 0.08381180776360413,
+    "joint_loss_kcal": 7.27315036650132
+  },
+  "elapsed_seconds": 44.68714420031756
+}

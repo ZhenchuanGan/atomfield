@@ -1,0 +1,576 @@
+{
+  "locked_sha256": "d832480702ffde994b25595eafe1055ef0d283f0d86cee38c9c8b7a1d421a9c6",
+  "calibration_angle": 100,
+  "calibration_length_A": 1.49,
+  "fit_target": "12 Cartesian force components",
+  "models": {
+    "shared": {
+      "43": {
+        "scalar": 2617.7911569006924,
+        "updated_weights": [
+          -81.91988220062048,
+          8.32777761210394,
+          -66.4813259489205,
+          -75.17443606525497,
+          -1042.7370858714787,
+          224.30799247894143,
+          936.1325259916707,
+          2385.903935466201
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 3.2456166664995476,
+            "force_mae_eV_A": 0.10937046082662658,
+            "force_rmse_eV_A": 0.16616277772219087,
+            "single_scalar_force_rmse_floor_eV_A": 0.16283766137690006,
+            "torque_mae_eV_rad": 0.02638329509222427
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 1.6096103314121173,
+            "force_mae_eV_A": 0.080006853642581,
+            "force_rmse_eV_A": 0.10660512508317176,
+            "single_scalar_force_rmse_floor_eV_A": 0.10313845710127653,
+            "torque_mae_eV_rad": 0.03564186108159681
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 1.0301269153619619,
+            "force_mae_eV_A": 0.08114203344803426,
+            "force_rmse_eV_A": 0.11314070877075812,
+            "single_scalar_force_rmse_floor_eV_A": 0.11036770138541649,
+            "torque_mae_eV_rad": 0.02230962021478692
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 1.2385366800896773,
+            "force_mae_eV_A": 0.10174561467854826,
+            "force_rmse_eV_A": 0.13597500760161613,
+            "single_scalar_force_rmse_floor_eV_A": 0.13592238157828582,
+            "torque_mae_eV_rad": 0.026250139706883516
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 2.685442649852668,
+            "force_mae_eV_A": 0.12394497381753734,
+            "force_rmse_eV_A": 0.16757937232272963,
+            "single_scalar_force_rmse_floor_eV_A": 0.1675752301054555,
+            "torque_mae_eV_rad": 0.03303109442264873
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 3.463654500725305,
+            "force_mae_eV_A": 0.13561332780223534,
+            "force_rmse_eV_A": 0.18930251842476653,
+            "single_scalar_force_rmse_floor_eV_A": 0.18927545484031916,
+            "torque_mae_eV_rad": 0.023328326856515643
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 2.1475264906323925,
+            "force_mae_eV_A": 0.1019759137300592,
+            "force_rmse_eV_A": 0.1404412665887038,
+            "single_scalar_force_rmse_floor_eV_A": 0.1396884833438172,
+            "torque_mae_eV_rad": 0.03433647775212277
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 2.503458940208745,
+            "force_mae_eV_A": 0.10765680835415267,
+            "force_rmse_eV_A": 0.15523751710046668,
+            "single_scalar_force_rmse_floor_eV_A": 0.15417753482304497,
+            "torque_mae_eV_rad": 0.02738038619133425
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 2.328986904330253,
+            "force_mae_eV_A": 0.10684147129544858,
+            "force_rmse_eV_A": 0.15272512819204045,
+            "single_scalar_force_rmse_floor_eV_A": 0.1518971717713338,
+            "torque_mae_eV_rad": 0.02722449012451346
+          }
+        },
+        "calibration_force_response_l2": 0.00020525959117494036,
+        "max_rigid_E_F_T_change": [
+          2.7006553093499093e-12,
+          2.9063320160512743e-12,
+          7.716183672372953e-13
+        ],
+        "max_abs_null_torque_on_stretch": 2.2052078601910353e-16
+      },
+      "44": {
+        "scalar": -8703.906300898832,
+        "updated_weights": [
+          -117.04604816292911,
+          67.47917888822738,
+          -54.73721093117447,
+          -306.80768814549043,
+          -346.2018245132931,
+          9599.792539779157,
+          1994.8299586853523,
+          -6495.033548516954
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 5.228659845625039,
+            "force_mae_eV_A": 0.24030722409247168,
+            "force_rmse_eV_A": 0.29944692256961364,
+            "single_scalar_force_rmse_floor_eV_A": 0.2994365242775264,
+            "torque_mae_eV_rad": 0.02040570308165383
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 3.9812256315705508,
+            "force_mae_eV_A": 0.21371370572484705,
+            "force_rmse_eV_A": 0.24620112622420942,
+            "single_scalar_force_rmse_floor_eV_A": 0.24601991631758827,
+            "torque_mae_eV_rad": 0.02709346296128326
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 2.3156406840811883,
+            "force_mae_eV_A": 0.15868503326473482,
+            "force_rmse_eV_A": 0.19478395866349307,
+            "single_scalar_force_rmse_floor_eV_A": 0.194009259958025,
+            "torque_mae_eV_rad": 0.017917556916763038
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 1.5365741313873027,
+            "force_mae_eV_A": 0.15863135792982944,
+            "force_rmse_eV_A": 0.19092545850491663,
+            "single_scalar_force_rmse_floor_eV_A": 0.18871350259526437,
+            "torque_mae_eV_rad": 0.02152867047686994
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 2.729474537599863,
+            "force_mae_eV_A": 0.20740872115453537,
+            "force_rmse_eV_A": 0.2406242160803757,
+            "single_scalar_force_rmse_floor_eV_A": 0.23833838170884555,
+            "torque_mae_eV_rad": 0.025952935703552962
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 5.260689489702782,
+            "force_mae_eV_A": 0.2636293684289978,
+            "force_rmse_eV_A": 0.31563512358186757,
+            "single_scalar_force_rmse_floor_eV_A": 0.3081377011868148,
+            "torque_mae_eV_rad": 0.018802676782131714
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 3.355350084585207,
+            "force_mae_eV_A": 0.21056121343969125,
+            "force_rmse_eV_A": 0.24342864243794776,
+            "single_scalar_force_rmse_floor_eV_A": 0.2425381479379017,
+            "torque_mae_eV_rad": 0.02652319933241811
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 4.054284004362003,
+            "force_mae_eV_A": 0.2200613771588008,
+            "force_rmse_eV_A": 0.2682929688595124,
+            "single_scalar_force_rmse_floor_eV_A": 0.2670550798294098,
+            "torque_mae_eV_rad": 0.021480946337034932
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 3.707013677055148,
+            "force_mae_eV_A": 0.21158827105825306,
+            "force_rmse_eV_A": 0.25899927115511434,
+            "single_scalar_force_rmse_floor_eV_A": 0.25770415892969006,
+            "torque_mae_eV_rad": 0.02148752897701218
+          }
+        },
+        "calibration_force_response_l2": 0.00030654550325432393,
+        "max_rigid_E_F_T_change": [
+          1.8542148144725422e-12,
+          7.730621743550288e-12,
+          1.575681798470397e-12
+        ],
+        "max_abs_null_torque_on_stretch": 1.4209777812526613e-16
+      },
+      "45": {
+        "scalar": 18798.713955085554,
+        "updated_weights": [
+          573.8619335390279,
+          802.1089756845313,
+          403.87034409338526,
+          245.67800526951703,
+          18481.022572269932,
+          -3351.010837058395,
+          5172.113614588686,
+          9641.09931619685
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 128.0091659200302,
+            "force_mae_eV_A": 4.0368838927047115,
+            "force_rmse_eV_A": 4.99573203307206,
+            "single_scalar_force_rmse_floor_eV_A": 4.995104830384023,
+            "torque_mae_eV_rad": 0.022844652131890172
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 80.5039180038003,
+            "force_mae_eV_A": 3.3492985501165466,
+            "force_rmse_eV_A": 3.96335773639302,
+            "single_scalar_force_rmse_floor_eV_A": 3.9631732703605684,
+            "torque_mae_eV_rad": 0.030439761016638617
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 44.66292733680248,
+            "force_mae_eV_A": 2.367219916226552,
+            "force_rmse_eV_A": 2.8996283041457382,
+            "single_scalar_force_rmse_floor_eV_A": 2.8995863692406143,
+            "torque_mae_eV_rad": 0.020477557922137495
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 42.65389742996262,
+            "force_mae_eV_A": 2.169960120940638,
+            "force_rmse_eV_A": 2.6383127742557897,
+            "single_scalar_force_rmse_floor_eV_A": 2.638189878993912,
+            "torque_mae_eV_rad": 0.023737534303714163
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 74.84915612631538,
+            "force_mae_eV_A": 2.9444388463898328,
+            "force_rmse_eV_A": 3.4758987904487464,
+            "single_scalar_force_rmse_floor_eV_A": 3.475752692127245,
+            "torque_mae_eV_rad": 0.0301139475227913
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 114.77613186372022,
+            "force_mae_eV_A": 3.445829239022221,
+            "force_rmse_eV_A": 4.240077220558997,
+            "single_scalar_force_rmse_floor_eV_A": 4.239213970779579,
+            "torque_mae_eV_rad": 0.021950752697605106
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 77.67653706505784,
+            "force_mae_eV_A": 3.1468686982531895,
+            "force_rmse_eV_A": 3.7276049246177805,
+            "single_scalar_force_rmse_floor_eV_A": 3.727602643865879,
+            "torque_mae_eV_rad": 0.030276854269714958
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 92.05754879627932,
+            "force_mae_eV_A": 3.2762931183007944,
+            "force_rmse_eV_A": 4.053704920680276,
+            "single_scalar_force_rmse_floor_eV_A": 4.053703682793807,
+            "torque_mae_eV_rad": 0.02453500210981519
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 85.2432520560977,
+            "force_mae_eV_A": 3.123695463492497,
+            "force_rmse_eV_A": 3.8892241349209296,
+            "single_scalar_force_rmse_floor_eV_A": 3.8892241167183363,
+            "torque_mae_eV_rad": 0.02442500655035298
+          }
+        },
+        "calibration_force_response_l2": 0.0004796354843382406,
+        "max_rigid_E_F_T_change": [
+          6.286721739415084e-12,
+          1.2522459039766934e-11,
+          4.214622431886392e-12
+        ],
+        "max_abs_null_torque_on_stretch": 1.20036395596016e-16
+      }
+    },
+    "distinct": {
+      "43": {
+        "scalar": 6765.225590627375,
+        "updated_weights": [
+          -1352.0410719456702,
+          2.193122425684237,
+          -229.70562108410363,
+          97.11569620354959,
+          2124.07488480295,
+          41.546501593527495,
+          6337.020117788162,
+          -1791.1733073916616
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 50.67351206309804,
+            "force_mae_eV_A": 1.5850521487658664,
+            "force_rmse_eV_A": 2.2674195195905886,
+            "single_scalar_force_rmse_floor_eV_A": 2.2673806912916254,
+            "torque_mae_eV_rad": 0.013392523126774082
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 31.706410910894434,
+            "force_mae_eV_A": 1.2569255878892898,
+            "force_rmse_eV_A": 1.708379083740521,
+            "single_scalar_force_rmse_floor_eV_A": 1.708206276256557,
+            "torque_mae_eV_rad": 0.018413876186793715
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 18.071510866654705,
+            "force_mae_eV_A": 0.9512312005147695,
+            "force_rmse_eV_A": 1.3406314102828647,
+            "single_scalar_force_rmse_floor_eV_A": 1.3406279977297353,
+            "torque_mae_eV_rad": 0.011859196682547174
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 18.483812251439247,
+            "force_mae_eV_A": 0.9734654182028502,
+            "force_rmse_eV_A": 1.2884121275281444,
+            "single_scalar_force_rmse_floor_eV_A": 1.2884035684816948,
+            "torque_mae_eV_rad": 0.009455223532125016
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 33.58136078766272,
+            "force_mae_eV_A": 1.3246182989287525,
+            "force_rmse_eV_A": 1.654585408464828,
+            "single_scalar_force_rmse_floor_eV_A": 1.654445776872751,
+            "torque_mae_eV_rad": 0.013566149661054086
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 51.27244480145284,
+            "force_mae_eV_A": 1.6278310446721218,
+            "force_rmse_eV_A": 2.146221883943593,
+            "single_scalar_force_rmse_floor_eV_A": 2.146216766659875,
+            "torque_mae_eV_rad": 0.008808757577820538
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 32.643885849278576,
+            "force_mae_eV_A": 1.2907719434090212,
+            "force_rmse_eV_A": 1.681697352032586,
+            "single_scalar_force_rmse_floor_eV_A": 1.6815410939222366,
+            "torque_mae_eV_rad": 0.0159900129239239
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 38.52737529259258,
+            "force_mae_eV_A": 1.374385228418958,
+            "force_rmse_eV_A": 1.8983789788078167,
+            "single_scalar_force_rmse_floor_eV_A": 1.8983776987256644,
+            "torque_mae_eV_rad": 0.012816950841267865
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 35.76274590760591,
+            "force_mae_eV_A": 1.319085944251219,
+            "force_rmse_eV_A": 1.8263973575370536,
+            "single_scalar_force_rmse_floor_eV_A": 1.826396723818907,
+            "torque_mae_eV_rad": 0.01235326431586885
+          }
+        },
+        "calibration_force_response_l2": 0.001753490265350709,
+        "max_rigid_E_F_T_change": [
+          3.2969120301216284e-12,
+          6.008727373998268e-12,
+          1.409716002004821e-12
+        ],
+        "max_abs_null_torque_on_stretch": 1.6693958397400298e-16
+      },
+      "44": {
+        "scalar": -29502.665706420314,
+        "updated_weights": [
+          1368.213709465261,
+          552.9967529561602,
+          61.647435499962896,
+          258.2467610016002,
+          -18917.771801478288,
+          26671.41051153584,
+          7828.356719958802,
+          4870.41526912012
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 220.26431213808746,
+            "force_mae_eV_A": 4.399903382937963,
+            "force_rmse_eV_A": 6.879702537082664,
+            "single_scalar_force_rmse_floor_eV_A": 6.796879397621999,
+            "torque_mae_eV_rad": 0.009482617802164568
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 139.07097447331873,
+            "force_mae_eV_A": 3.5255802902239295,
+            "force_rmse_eV_A": 5.381186983073029,
+            "single_scalar_force_rmse_floor_eV_A": 5.332102310140333,
+            "torque_mae_eV_rad": 0.012501215469526011
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 77.07802872507834,
+            "force_mae_eV_A": 2.606157689021456,
+            "force_rmse_eV_A": 3.990306037457061,
+            "single_scalar_force_rmse_floor_eV_A": 3.962112409175462,
+            "torque_mae_eV_rad": 0.0112296512119405
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 73.03178353093864,
+            "force_mae_eV_A": 2.543903335361813,
+            "force_rmse_eV_A": 3.697136333399865,
+            "single_scalar_force_rmse_floor_eV_A": 3.697124995495547,
+            "torque_mae_eV_rad": 0.01138840463082514
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 128.09432075395134,
+            "force_mae_eV_A": 3.446784685305236,
+            "force_rmse_eV_A": 4.841735848947588,
+            "single_scalar_force_rmse_floor_eV_A": 4.840684390522809,
+            "torque_mae_eV_rad": 0.010994548810403668
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 197.38200970646216,
+            "force_mae_eV_A": 4.2207787875718275,
+            "force_rmse_eV_A": 5.996276005143707,
+            "single_scalar_force_rmse_floor_eV_A": 5.992362459648529,
+            "torque_mae_eV_rad": 0.009314328055847554
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 133.58264761363503,
+            "force_mae_eV_A": 3.4861824877645824,
+            "force_rmse_eV_A": 5.1185730129489615,
+            "single_scalar_force_rmse_floor_eV_A": 5.109150380976462,
+            "torque_mae_eV_rad": 0.01174788213996484
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 158.39717022407157,
+            "force_mae_eV_A": 3.7057736548113067,
+            "force_rmse_eV_A": 5.617561130759752,
+            "single_scalar_force_rmse_floor_eV_A": 5.604130366370528,
+            "torque_mae_eV_rad": 0.010516519533099778
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 146.62263412846704,
+            "force_mae_eV_A": 3.545515679714825,
+            "force_rmse_eV_A": 5.393482959878687,
+            "single_scalar_force_rmse_floor_eV_A": 5.382222852152906,
+            "torque_mae_eV_rad": 0.010636779546579137
+          }
+        },
+        "calibration_force_response_l2": 0.0006035076425598403,
+        "max_rigid_E_F_T_change": [
+          3.4712505229820376e-12,
+          6.264305536910358e-11,
+          4.6577973671685285e-12
+        ],
+        "max_abs_null_torque_on_stretch": 1.2081192141442833e-16
+      },
+      "45": {
+        "scalar": -3464076.664844395,
+        "updated_weights": [
+          87.09529494139706,
+          -0.5790764207099457,
+          -44904.406767538894,
+          -1.5628315090852247,
+          392239.43404885824,
+          -119929.31708580753,
+          -3423753.400535766,
+          340257.73046506016
+        ],
+        "splits": {
+          "1.450": {
+            "n": 6,
+            "stretch_energy_mae_meV": 345.39753863377126,
+            "force_mae_eV_A": 195.1314717054511,
+            "force_rmse_eV_A": 233.00212260910223,
+            "single_scalar_force_rmse_floor_eV_A": 232.21473075109182,
+            "torque_mae_eV_rad": 0.0033646878342691046
+          },
+          "1.455": {
+            "n": 4,
+            "stretch_energy_mae_meV": 250.68215077399714,
+            "force_mae_eV_A": 158.12540302314105,
+            "force_rmse_eV_A": 178.59989911882357,
+            "single_scalar_force_rmse_floor_eV_A": 177.64186039073442,
+            "torque_mae_eV_rad": 0.0069053254776885765
+          },
+          "1.460": {
+            "n": 5,
+            "stretch_energy_mae_meV": 159.07389639176017,
+            "force_mae_eV_A": 114.59850454026119,
+            "force_rmse_eV_A": 136.96294182284612,
+            "single_scalar_force_rmse_floor_eV_A": 136.65122997061172,
+            "torque_mae_eV_rad": 0.012179365913787899
+          },
+          "1.490": {
+            "n": 4,
+            "stretch_energy_mae_meV": 261.89404487706724,
+            "force_mae_eV_A": 107.31607352794875,
+            "force_rmse_eV_A": 131.2645556968325,
+            "single_scalar_force_rmse_floor_eV_A": 131.26188615202148,
+            "torque_mae_eV_rad": 0.00906993387904504
+          },
+          "1.495": {
+            "n": 4,
+            "stretch_energy_mae_meV": 495.51185423769084,
+            "force_mae_eV_A": 147.27704704283556,
+            "force_rmse_eV_A": 169.05605782830062,
+            "single_scalar_force_rmse_floor_eV_A": 169.03051947619457,
+            "torque_mae_eV_rad": 0.00820573406693113
+          },
+          "1.500": {
+            "n": 6,
+            "stretch_energy_mae_meV": 816.6996335907774,
+            "force_mae_eV_A": 178.18208715403955,
+            "force_rmse_eV_A": 217.71193177450024,
+            "single_scalar_force_rmse_floor_eV_A": 217.6654610211793,
+            "torque_mae_eV_rad": 0.005039237444690194
+          },
+          "primary8": {
+            "n": 8,
+            "stretch_energy_mae_meV": 373.097002505844,
+            "force_mae_eV_A": 152.70122503298833,
+            "force_rmse_eV_A": 173.89346545183878,
+            "single_scalar_force_rmse_floor_eV_A": 173.55813621242925,
+            "torque_mae_eV_rad": 0.007555529772309853
+          },
+          "other_lengths": {
+            "n": 25,
+            "stretch_energy_mae_meV": 430.10914141414105,
+            "force_mae_eV_A": 161.37934704488626,
+            "force_rmse_eV_A": 194.5082601888805,
+            "single_scalar_force_rmse_floor_eV_A": 194.31881462045354,
+            "torque_mae_eV_rad": 0.006870584776846964
+          },
+          "remaining29": {
+            "n": 29,
+            "stretch_energy_mae_meV": 406.9070591331653,
+            "force_mae_eV_A": 153.92234380117074,
+            "force_rmse_eV_A": 187.0605762453268,
+            "single_scalar_force_rmse_floor_eV_A": 186.89919042274488,
+            "torque_mae_eV_rad": 0.007173943273701872
+          }
+        },
+        "calibration_force_response_l2": 0.00027272315503390216,
+        "max_rigid_E_F_T_change": [
+          6.435319671748211e-10,
+          4.230487439614666e-09,
+          3.700762511316371e-10
+        ],
+        "max_abs_null_torque_on_stretch": 1.1095374771984482e-16
+      }
+    }
+  }
+}

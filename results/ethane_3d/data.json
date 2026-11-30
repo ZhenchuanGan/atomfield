@@ -1,0 +1,38 @@
+{
+  "data_sha256": "6c8e24c2289193ef61e5b985be9082d45f94edefa8aaa8b26d251e39970c6360",
+  "data_method": "RKS PBE0/6-31G*, same grid and analytic derivatives as rigid ethane",
+  "base_CC_A": 1.53,
+  "angles_by_split_deg": {
+    "train": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60
+    ],
+    "val": [
+      8,
+      32
+    ],
+    "test": [
+      16,
+      28,
+      44,
+      56
+    ]
+  },
+  "perturbation_atom_rms_A": [
+    0.015,
+    0.035,
+    0.06
+  ],
+  "repeats": 4,
+  "seed": 21617,
+  "sizes": {
+    "train": 72,
+    "val": 24,
+    "test": 48
+  },
+  "perturbation": "Cartesian Gaussian draw with infinitesimal rigid motions projected out"
+}

@@ -1,0 +1,58 @@
+{
+  "molecule": "h2o2",
+  "start": "warm",
+  "seed": 45,
+  "data_sha256": "631d8a2789fd2521487eee84af2feaa1f06ac6ace85c904dff8228f22687aa38",
+  "outer_updates": 8,
+  "train_n": 72,
+  "val_n": 24,
+  "test_n": 48,
+  "best_step": 8,
+  "lr": 0.0003,
+  "initial_field_sha256": "1395c44dd767417939729f2ed612480b3c77230525f63fb7ff8f45b19742180a",
+  "source_sha256": "e27c9f60beae6a8947abab7b25c9bd98707a99810e7ce5633cdb83199a0add02",
+  "best_sha256": "bc6b4e6aec966d23f944b6f2b2646bf7ebaca64a23f47ab545b732bbe87cc616",
+  "step0_sha256": "044def2a1fe4799381d5001c08829b3d925419651e2682dca8bfe960efc57ee6",
+  "splits": {
+    "step0": {
+      "train": {
+        "energy_mae_eV": 0.018171757148222476,
+        "force_mae_eV_A": 0.17375073179218012,
+        "force_rmse_eV_A": 0.26635964976939736,
+        "selection": 0.1619353989270752
+      },
+      "val": {
+        "energy_mae_eV": 0.020181289273607145,
+        "force_mae_eV_A": 0.15456219662074075,
+        "force_rmse_eV_A": 0.22302200685414608,
+        "selection": 0.15970984755543954
+      },
+      "test": {
+        "energy_mae_eV": 0.019973655457770523,
+        "force_mae_eV_A": 0.17754084847277843,
+        "force_rmse_eV_A": 0.27775873182320515,
+        "selection": 0.1709472659701567
+      }
+    },
+    "best": {
+      "train": {
+        "energy_mae_eV": 0.01794450851003044,
+        "force_mae_eV_A": 0.17086138993125868,
+        "force_rmse_eV_A": 0.2629000220597328,
+        "selection": 0.15953467232856228
+      },
+      "val": {
+        "energy_mae_eV": 0.019778095998326844,
+        "force_mae_eV_A": 0.1544352147722002,
+        "force_rmse_eV_A": 0.22429826462374297,
+        "selection": 0.15807139465033512
+      },
+      "test": {
+        "energy_mae_eV": 0.019312368021121833,
+        "force_mae_eV_A": 0.17608713161110628,
+        "force_rmse_eV_A": 0.2746985225965782,
+        "selection": 0.16760705231662903
+      }
+    }
+  }
+}

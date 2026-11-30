@@ -1,0 +1,68 @@
+{
+  "name": "rmd17_naphthalene",
+  "atoms": 18,
+  "source_rows": 100000,
+  "source_filename": "rmd17_naphthalene.npz",
+  "raw_sha256": "0359330803cf09a90b51e10476c03505b7ecccdb2db1a4b01d69a29179dd0bf6",
+  "subset_sha256": "8a5b5e2848d496927fdd0350f2bb3110c4d06d353334631b7ca07d7431a35216",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [56,atoms,3]",
+  "primary_source": "https://ndownloader.figshare.com/files/62265751",
+  "source_units_reference": "https://doi.org/10.6084/m9.figshare.12672038.v4",
+  "method": "Revised MD17 PBE/def2-SVP",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "kcal/mol",
+    "force": "kcal/mol/Angstrom"
+  },
+  "kcal_per_mol_to_eV": 0.043364104241800934,
+  "frame_id_source": "old_indices column, original MD17 frame IDs",
+  "source_frame_min": 2,
+  "source_frame_max": 326246,
+  "absent_frame_ids_within_source_span": 226245,
+  "split_method": "Sort by original MD trajectory frame ID. Within each fractional block, select the midpoint available frame by rank from each equally sized bin. Geometry and label values do not participate in selection.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 32,
+      "fraction_range": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 8,
+      "fraction_range": [
+        0.65,
+        0.75
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 16,
+      "fraction_range": [
+        0.85,
+        1.0
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      2853,
+      177037
+    ],
+    "val": [
+      213810,
+      242366
+    ],
+    "test": [
+      278614,
+      324708
+    ]
+  }
+}

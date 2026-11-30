@@ -1,0 +1,37 @@
+{
+  "n_checkpoints": 72,
+  "n_curves_with_seeds": 126,
+  "device": "cuda:1",
+  "reference_sha256": "4ad12eb56ea9604d6684fbfc996b7c835eea77531e9ab27165c8ed15b1a9e8f0",
+  "selection": {
+    "model": [
+      "abb",
+      "direct",
+      "compressed"
+    ],
+    "stage": [
+      "rigid",
+      "cc",
+      "ch",
+      "angle"
+    ],
+    "budget": [
+      8,
+      24
+    ],
+    "seed": [
+      43,
+      44,
+      45
+    ],
+    "skip_missing": false
+  },
+  "energy": "meV relative to 0 degrees separately for prediction and reference",
+  "torque": "eV/rad; force dotted with the derivative of coordinates for a twist of the right methyl",
+  "force": "all 24 Cartesian components in eV/Angstrom",
+  "minima": "All unique angles within 1e-07 eV of sampled minimum. Nearest and worst compare each predicted minimum to its closest reference minimum using the physical period.",
+  "means": "Skip the repeated endpoint. Average unique frames within each curve, then curves and seeds equally within each stage/model/budget.",
+  "nonperiodic": "On the two asymmetric stages, remove the per-triple mean of values at phi+120k degrees (k=0,1,2). Report RMS of remaining reference, prediction and their difference.",
+  "rigid_scope": "Originally archived 1.53 Angstrom scan; includes primary-training angles. Its full-grid MAE is descriptive only.",
+  "deformed_scope": "Both C-C lengths are strictly unseen by every primary split, within its length range. Two deformations are paired between the ch and angle stages. No deformed curve is used for training, normalization, validation or cost/accuracy cutoffs."
+}

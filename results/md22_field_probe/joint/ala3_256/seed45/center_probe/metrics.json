@@ -1,0 +1,29 @@
+{
+  "panel": "ala3_256",
+  "seed": 45,
+  "model": "center_probe",
+  "ridge": 1e-08,
+  "data_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+  "source_checkpoint_sha256": "2b6b366d757cb3128103a0933258f892bc53d2043cc21916cb3208cb63296cad",
+  "checkpoint_sha256": "386d6709a2c3ffe29dc8fd45790649a86305409340bc6bd2f04de3f4dc12b6b9",
+  "steps": 2,
+  "lr": 0.0003,
+  "best_step": 2,
+  "test": {
+    "energy_mae_eV": 0.17648393206404478,
+    "force_mae_eV_A": 0.36145249415198,
+    "force_rmse_eV_A": 0.49873876292464986,
+    "force_norm_ratio": 0.8873438141847269,
+    "force_cosine": 0.8978451320759941,
+    "energy_loss": 0.32027196304050837,
+    "force_loss": 0.19874182593515993,
+    "joint_loss": 0.5190137889756683,
+    "selection_score": 0.761551355147127,
+    "projected_force_rmse_eV_A": {
+      "stretch": 0.377233659589528,
+      "bend": 0.3207946117119622
+    }
+  },
+  "training_wall_seconds": 76.37957149464637,
+  "device": "cuda:0"
+}

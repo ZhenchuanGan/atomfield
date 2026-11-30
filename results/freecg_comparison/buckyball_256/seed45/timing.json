@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 327.50338999181986,
+  "command": [
+    "/tmp/atomfield-freecg/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "freecg",
+    "--data",
+    "data/large_benchmark/buckyball_256.npz",
+    "--output",
+    "results/freecg_comparison/buckyball_256/seed45",
+    "--device",
+    "cuda:1",
+    "--seed",
+    "45"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

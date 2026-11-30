@@ -1,0 +1,17 @@
+{
+  "scope": "single geometry host-to-host, interleaved with identical frames and resident graph",
+  "device": "cuda:1",
+  "checkpoint_sha256": "241b14a112f2f0fac5400fbcef4a8a0faff07ec8aa151f73edd5e65bd71d31f6",
+  "mace_sha256": "4ac0e83c037f1c6fba7ded6931023a9b463d89bcfd9507e8b9855046f5bfd30f",
+  "selected": "multiscale_mixed",
+  "latency": {
+    "atomfield": {
+      "p50_ms": 6.652063690125942,
+      "n": 36
+    },
+    "mace": {
+      "p50_ms": 11.710072867572308,
+      "n": 36
+    }
+  }
+}

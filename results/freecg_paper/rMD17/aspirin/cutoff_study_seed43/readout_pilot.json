@@ -1,0 +1,24 @@
+{
+  "cutoff_A": 3,
+  "seed": 43,
+  "sampling": "Identical 64 train / 25 ridge selection / 25 held development frames as pilot.json.",
+  "force_evaluation": "Gradient design matrix contracted with fitted weights for alternative heads. Mixed reference is deployed FP32 autograd.",
+  "methods": {
+    "original_mixed_deployed": {
+      "held_force_mae_eV_A": 0.1731002466583882,
+      "held_energy_mae_eV": 0.04772
+    },
+    "element_pca12_cubic": {
+      "params": 1362,
+      "ridge": 1e-10,
+      "held_force_mae_eV_A": 0.2275799574249678,
+      "held_energy_mae_eV": 0.08950862239688888
+    },
+    "element_pca12_quadratic_plus_two_rbf_widths": {
+      "params": 1350,
+      "ridge": 1e-08,
+      "held_force_mae_eV_A": 0.2650098500177327,
+      "held_energy_mae_eV": 0.07099128007040675
+    }
+  }
+}

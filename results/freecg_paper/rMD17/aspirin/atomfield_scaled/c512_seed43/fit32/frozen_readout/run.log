@@ -1,0 +1,33 @@
+Computed 512 frozen channels and Cartesian derivatives in 14.6 s
+Fitted all 1186560 coefficients plus intercept in 88.1 s. Direct replay: (1e-06, 1e-08, 1e-10, 1e-12, 1e-14)
+Traceback (most recent call last):
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ganzhenchuan/code/atom_field_gnn/freecg_study/aspirin_fit32_readout.py", line 219, in <module>
+    run(args.checkpoint,args.outdir,args.threads,args.replay_device)
+  File "/home/ganzhenchuan/code/atom_field_gnn/freecg_study/aspirin_fit32_readout.py", line 185, in run
+    e,d = direct(model,z,xyz,heads,offsets,scale,dtype,replay_device,batch_size)
+  File "/home/ganzhenchuan/code/atom_field_gnn/freecg_study/aspirin_fit32_readout.py", line 81, in direct
+    model.to(device=device, dtype=dtype)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1383, in to
+    return self._apply(convert)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/nn/modules/module.py", line 964, in _apply
+    param_applied = fn(param)
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1369, in convert
+    return t.to(
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/cuda/__init__.py", line 491, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero.
+Computed 512 frozen channels and Cartesian derivatives in 15.8 s
+Fitted all 1186560 coefficients plus intercept in 96.2 s. Direct replay: (1e-06, 1e-08, 1e-10, 1e-12, 1e-14)
+/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/site-packages/torch/autograd/graph.py:882: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+fp64 {'batch_size': 1, 'original': {'energy_mae_eV': 0.051435838295720945, 'force_mae_eV_A': 0.35539346772310154}, 'grid': {'1e-06': {'energy_mae_eV': 0.020650749115201584, 'force_mae_eV_A': 0.22887965864898407}, '1e-08': {'energy_mae_eV': 0.011945158098763462, 'force_mae_eV_A': 0.16707274900802013}, '1e-10': {'energy_mae_eV': 0.007197090602006529, 'force_mae_eV_A': 0.1126953322956496}, '1e-12': {'energy_mae_eV': 0.002690084169462419, 'force_mae_eV_A': 0.06171944881367238}, '1e-14': {'energy_mae_eV': 0.0004823112556307135, 'force_mae_eV_A': 0.026765766584920102}}, 'best': {'energy_mae_eV': 0.0004823112556307135, 'force_mae_eV_A': 0.026765766584920102}, 'best_relative_ridge': 1e-14}
+fp32 {'batch_size': 16, 'original': {'energy_mae_eV': 0.05143694374693853, 'force_mae_eV_A': 0.35539347745617905}, 'grid': {'1e-06': {'energy_mae_eV': 0.020647999935243737, 'force_mae_eV_A': 0.22887981776316857}, '1e-08': {'energy_mae_eV': 0.011958109242888978, 'force_mae_eV_A': 0.16707172256967712}, '1e-10': {'energy_mae_eV': 0.007793764163437869, 'force_mae_eV_A': 0.11269978559560404}, '1e-12': {'energy_mae_eV': 0.005426588827900359, 'force_mae_eV_A': 0.061728086973089874}, '1e-14': {'energy_mae_eV': 0.02554177426355212, 'force_mae_eV_A': 0.028614446073225948}}, 'best': {'energy_mae_eV': 0.02554177426355212, 'force_mae_eV_A': 0.028614446073225948}, 'best_relative_ridge': 1e-14}
+results/freecg_paper/rMD17/aspirin/atomfield_scaled/c512_seed43/fit32/frozen_readout/result.json

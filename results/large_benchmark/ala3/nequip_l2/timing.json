@@ -1,0 +1,17 @@
+{
+  "wall_seconds": 14.561783527955413,
+  "command": [
+    "/tmp/atom-field-nequip/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "nequip_l2",
+    "--data",
+    "data/large_benchmark/ala3.npz",
+    "--output",
+    "results/large_benchmark/ala3/nequip_l2",
+    "--device",
+    "cuda:0"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

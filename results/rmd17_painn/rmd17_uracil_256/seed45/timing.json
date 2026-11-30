@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 22.90738003142178,
+  "command": [
+    "/tmp/atomfield-painn/bin/python",
+    "/home/ganzhenchuan/code/atom_field_gnn/benchmark_large_training.py",
+    "--worker",
+    "--model",
+    "painn",
+    "--data",
+    "data/large_benchmark/rmd17_uracil_256.npz",
+    "--output",
+    "results/rmd17_painn/rmd17_uracil_256/seed45",
+    "--device",
+    "cuda:1",
+    "--seed",
+    "45"
+  ],
+  "scope": "Fresh process start to exit: import, data loading, graph and model setup, full energy+force training, validation per epoch, save/reload selected checkpoint, evaluate train/validation/test and write predictions."
+}

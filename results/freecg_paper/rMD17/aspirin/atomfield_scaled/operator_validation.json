@@ -1,0 +1,258 @@
+{
+  "model_source_sha256": "82d79e4cdf8be1f46cf2874cb7748790ba82fb403f67f41a36731fa7d0de1027",
+  "checker_sha256": "e16ea61ba4eabf59f6b6d0e22f29f42fbda0d6b70f1ae1623db7761cda4a8b0c",
+  "cpu_validation": {
+    "torch_version": "2.12.0+cu130",
+    "seed": 43,
+    "device": "CPU float64",
+    "fixed_geometry": "two five-atom conformations, three local element types, 3.3 \u00c5 cutoff",
+    "reference": "exact sparse graph contraction (dense pair_readout per recipient)",
+    "checks": {
+      "16": {
+        "uncalibrated": {
+          "max_abs_energy": 2.78e-17,
+          "max_abs_force": 6.94e-18,
+          "max_abs_force_loss_grad_field": 4.39e-18
+        },
+        "calibrated": {
+          "max_abs_energy": 1.54e-14,
+          "max_abs_force": 2.91e-13,
+          "max_abs_force_loss_grad_field": 1.91e-10
+        }
+      },
+      "384": {
+        "uncalibrated": {
+          "max_abs_energy": 8.67e-19,
+          "max_abs_force": 8.67e-19,
+          "max_abs_force_loss_grad_field": 2.17e-19
+        },
+        "calibrated": {
+          "max_abs_energy": 6.67e-14,
+          "max_abs_force": 2.33e-11,
+          "max_abs_force_loss_grad_field": 1.8e-06
+        }
+      },
+      "512": {
+        "uncalibrated": {
+          "max_abs_energy": 8.67e-19,
+          "max_abs_force": 6.91e-19,
+          "max_abs_force_loss_grad_field": 1.02e-19
+        },
+        "calibrated": {
+          "max_abs_energy": 8.72e-15,
+          "max_abs_force": 9.99e-14,
+          "max_abs_force_loss_grad_field": 2.36e-10
+        }
+      }
+    },
+    "direct_ref_tolerance": {
+      "atol": 1e-08,
+      "rtol": 2e-08
+    },
+    "invariance": "translation and orthogonal transforms, energy atol=rtol=1e-9; force transformation atol=rtol=1e-8",
+    "force_finite_difference": "centered difference displacement 1e-5 \u00c5, atol=rtol=2e-6",
+    "command": "python -m freecg_study.validate_aspirin_scaled --channels {16,384,512}, one width per invocation"
+  },
+  "timing": {
+    "device": "NVIDIA GeForce RTX 4090, physical GPU 0",
+    "precision": "FP32, CUDA TF32 disabled",
+    "seed": 43,
+    "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+    "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+    "calibration_train_source_rows": [
+      64959,
+      39587,
+      64217,
+      69917,
+      89179,
+      24985,
+      68675,
+      19870,
+      8123,
+      85568,
+      64749,
+      24307,
+      35394,
+      99527,
+      61744,
+      87248
+    ],
+    "training_measurement": "shared 4 \u00c5 field; 3 optimizer steps repeated on first B of first 16 train frames; .05 energy MSE + .95 force MSE in native kcal/mol; differentiation includes energy -> force -> field, finite gradient check and Adam step; steps synchronized. Three steps are a throughput measurement only.",
+    "evaluation_measurement": "two energy and force evals (no force-loss parameter backward), measured on same batch, no test frames read",
+    "excluded": "Data loading, fitting input normalization, checkpoint I/O and complete validation excluded from per-step timing.",
+    "settings": [
+      {
+        "channels": 64,
+        "batch_size": 4,
+        "trainable_parameters": 36003,
+        "train_step_seconds": [
+          0.07752368599176407,
+          0.017588825896382332,
+          0.016661683097481728
+        ],
+        "warm_train_step_seconds": 0.01712525449693203,
+        "evaluation_step_seconds": [],
+        "peak_allocated_bytes": 451254272,
+        "third_step_weighted_loss": 736.1936645507812
+      },
+      {
+        "channels": 128,
+        "batch_size": 4,
+        "trainable_parameters": 141635,
+        "train_step_seconds": [
+          0.02861257828772068,
+          0.027983245439827442,
+          0.027934761717915535
+        ],
+        "warm_train_step_seconds": 0.02795900357887149,
+        "evaluation_step_seconds": [],
+        "peak_allocated_bytes": 870888960,
+        "third_step_weighted_loss": 743.4769287109375
+      },
+      {
+        "channels": 64,
+        "batch_size": 8,
+        "trainable_parameters": 36003,
+        "train_step_seconds": [
+          0.022592046298086643,
+          0.021606300957500935,
+          0.021630427800118923
+        ],
+        "warm_train_step_seconds": 0.02161836437880993,
+        "evaluation_step_seconds": [],
+        "peak_allocated_bytes": 882136576,
+        "third_step_weighted_loss": 848.2446899414062
+      },
+      {
+        "channels": 128,
+        "batch_size": 8,
+        "trainable_parameters": 141635,
+        "train_step_seconds": [
+          0.040782833471894264,
+          0.04040433466434479,
+          0.04044824931770563
+        ],
+        "warm_train_step_seconds": 0.04042629199102521,
+        "evaluation_step_seconds": [],
+        "peak_allocated_bytes": 1713927680,
+        "third_step_weighted_loss": 786.6324462890625
+      },
+      {
+        "channels": 64,
+        "batch_size": 16,
+        "trainable_parameters": 36003,
+        "train_step_seconds": [
+          0.034727273508906364,
+          0.034423223696649075,
+          0.034611416049301624
+        ],
+        "warm_train_step_seconds": 0.03451731987297535,
+        "evaluation_step_seconds": [],
+        "peak_allocated_bytes": 1743996416,
+        "third_step_weighted_loss": 756.927490234375
+      },
+      {
+        "channels": 256,
+        "batch_size": 8,
+        "trainable_parameters": 561795,
+        "train_step_seconds": [
+          0.13920856453478336,
+          0.0846822215244174,
+          0.08431867137551308
+        ],
+        "warm_train_step_seconds": 0.08450044644996524,
+        "evaluation_step_seconds": [
+          0.02644895203411579,
+          0.02648825291544199
+        ],
+        "peak_allocated_bytes": 3474978816,
+        "third_step_weighted_loss": 3684.0224609375
+      },
+      {
+        "channels": 256,
+        "batch_size": 16,
+        "trainable_parameters": 561795,
+        "train_step_seconds": [
+          0.14583962317556143,
+          0.14541579876095057,
+          0.14535427372902632
+        ],
+        "warm_train_step_seconds": 0.14538503624498844,
+        "evaluation_step_seconds": [
+          0.04586476739495993,
+          0.045533888041973114
+        ],
+        "peak_allocated_bytes": 6924581376,
+        "third_step_weighted_loss": 3256.5068359375
+      },
+      {
+        "channels": 384,
+        "batch_size": 8,
+        "trainable_parameters": 1260483,
+        "train_step_seconds": [
+          0.144475769251585,
+          0.13167234510183334,
+          0.13171094190329313
+        ],
+        "warm_train_step_seconds": 0.13169164350256324,
+        "evaluation_step_seconds": [
+          0.04158781748265028,
+          0.04180380888283253
+        ],
+        "peak_allocated_bytes": 5357658112,
+        "third_step_weighted_loss": 27890.9296875
+      },
+      {
+        "channels": 384,
+        "batch_size": 16,
+        "trainable_parameters": 1260483,
+        "train_step_seconds": [
+          0.2324053104966879,
+          0.23275057785212994,
+          0.23359212279319763
+        ],
+        "warm_train_step_seconds": 0.23317135032266378,
+        "evaluation_step_seconds": [
+          0.07270724698901176,
+          0.07282747514545918
+        ],
+        "peak_allocated_bytes": 10644910080,
+        "third_step_weighted_loss": 34611.40625
+      },
+      {
+        "channels": 512,
+        "batch_size": 8,
+        "trainable_parameters": 2237699,
+        "train_step_seconds": [
+          0.19357484485954046,
+          0.1849085222929716,
+          0.1844495479017496
+        ],
+        "warm_train_step_seconds": 0.1846790350973606,
+        "evaluation_step_seconds": [
+          0.058595236390829086,
+          0.05861161556094885
+        ],
+        "peak_allocated_bytes": 7362670592,
+        "third_step_weighted_loss": 248467.421875
+      },
+      {
+        "channels": 512,
+        "batch_size": 16,
+        "trainable_parameters": 2237699,
+        "train_step_seconds": [
+          0.3335378700867295,
+          0.32704003155231476,
+          0.32563277520239353
+        ],
+        "warm_train_step_seconds": 0.32633640337735415,
+        "evaluation_step_seconds": [
+          0.10324980318546295,
+          0.10285092238336802
+        ],
+        "peak_allocated_bytes": 14615771136,
+        "third_step_weighted_loss": 198002.359375
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "budget": 24,
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "model": [
+    "abb",
+    "direct",
+    "compressed"
+  ],
+  "arms": [
+    "sector",
+    "orbit"
+  ],
+  "fit_steps": 8,
+  "main_test_frames": 16,
+  "curves": [
+    "confirm_0",
+    "confirm_1",
+    "confirm_2",
+    "confirm_3"
+  ],
+  "curve_evaluation": "Drop duplicate 360\u00b0 frame; pool the centered 120\u00b0-triples across four curves before computing nonperiodic R2 separately for each seed.",
+  "curve_means": "All curves have 24 unique angles; ordinary energy, torque, full force and barrier metrics weight all four equally.",
+  "force_supervision": "Identical normalized energy and Cartesian forces, no torque term; val uses only the common 8 geometries.",
+  "main_sha256": {
+    "sector": "db30877e96395e161ffc02c10dcffa1bd31e6c5a031c90c6208a2c90bc90ea6d",
+    "orbit": "f396752d372c58e5046b1b5b4233dc6b35d50d547cf538fd09b613a891b8b1cf"
+  },
+  "curve_sha256": "9af925420f5e86d6bc769047696d3105f31847ff1581f204c22922b741318461",
+  "initial": "Same-seed initial field with training-fitted head and validation-selected fixed ridge; compare with validation-selected field update.",
+  "device": "cuda:1"
+}

@@ -1,0 +1,200 @@
+{
+  "graph": "radius",
+  "seed": 45,
+  "source_sha256": "4141cf0a06ca57ec16fe6c0bce0543156fc92adb217545fe8ce84488ce631f4d",
+  "data_sha256": "ff8970c4b30f377863bd539b2bd332b0a60512c9c5d6a21f2d7730f082768da2",
+  "candidates": {
+    "quadratic": [
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 0.0,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 5.972963796103019e-06,
+        "val_score": 0.266189985503418
+      },
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 1e-08,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 2.668795330245113e-05,
+        "val_score": 0.12642192702864424
+      },
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 1e-06,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 8.565058489737399e-05,
+        "val_score": 0.10548425855981378
+      },
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 0.0001,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 0.00019731859768675034,
+        "val_score": 0.17596201179512208
+      },
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 0.01,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 0.003449163335014617,
+        "val_score": 0.36308995125027255
+      },
+      {
+        "sigmas_A": [
+          0.0
+        ],
+        "ridge": 0.1,
+        "rank": 28,
+        "condition": 675668.3150839147,
+        "train_scaled_mse": 0.05667141246219329,
+        "val_score": 1.5832019526590997
+      }
+    ]
+  },
+  "selected": {
+    "quadratic": {
+      "sigmas_A": [
+        0.0
+      ],
+      "ridge": 1e-06,
+      "rank": 28,
+      "condition": 675668.3150839147,
+      "train_scaled_mse": 8.565058489737399e-05,
+      "val_score": 0.10548425855981378,
+      "weights": [
+        0.07182800074132499,
+        -0.04703588034275892,
+        -0.04013026521773869,
+        0.06034110098718134,
+        -0.02128437120281619,
+        0.03167213593855686,
+        0.03220778330938488,
+        -0.007041067152398004,
+        -0.14853912259877686,
+        0.17481193528419686,
+        0.18317648679880374,
+        0.06631558130833742,
+        -0.014163780079223684,
+        0.2301583684777129,
+        0.040180329085763536,
+        0.037762184960975824,
+        -0.09784226178802401,
+        0.07307603430441914,
+        -0.006929171746354706,
+        0.06403526933501767,
+        -0.010614493312398611,
+        -0.012223824315525062,
+        -0.041743752968471284,
+        -0.042593056858426556,
+        -0.1842470375425854,
+        0.08277089870164683,
+        0.01805458932696495,
+        0.21280073140869216
+      ],
+      "splits": {
+        "train": {
+          "energy_mae_eV": 0.0003947031635577854,
+          "cartesian_force_mae_eV_A": 0.005464019042178015,
+          "torque_mae_eV_rad": 0.0026797166383542782,
+          "selection_score": 0.02419782643070787,
+          "1.515": {
+            "energy_mae_eV": 0.00036880095955081247,
+            "cartesian_force_mae_eV_A": 0.00590018929123181,
+            "torque_mae_eV_rad": 0.002170427755446068,
+            "selection_score": 0.020498852360701342,
+            "min_angle_deg": 60.0,
+            "target_min_angle_deg": 60.0,
+            "barrier_meV": 155.7986054899506,
+            "target_barrier_meV": 155.83245572588567,
+            "periodicity_error_meV": 5.950101522600448e-13,
+            "torsion_relative_energy_mae_eV": 0.0003004749181637504,
+            "stretch_mae_eV_A": 0.03596020317708978
+          },
+          "1.53": {
+            "energy_mae_eV": 0.00042060536756475836,
+            "cartesian_force_mae_eV_A": 0.0050278487931242205,
+            "torque_mae_eV_rad": 0.003189005521262487,
+            "selection_score": 0.027896800500714386,
+            "min_angle_deg": 60.0,
+            "target_min_angle_deg": 60.0,
+            "barrier_meV": 146.36448481846412,
+            "target_barrier_meV": 146.7763309633483,
+            "periodicity_error_meV": 5.77889415694733e-14,
+            "torsion_relative_energy_mae_eV": 0.00042060536756475836,
+            "stretch_mae_eV_A": 0.024842650815241167
+          },
+          "stretch_mae_eV_A": 0.030401426996165472
+        },
+        "val": {
+          "energy_mae_eV": 0.0005982430209103215,
+          "cartesian_force_mae_eV_A": 0.016222167849871825,
+          "torque_mae_eV_rad": 0.004382124603409329,
+          "selection_score": 0.03870546827805332,
+          "1.545": {
+            "energy_mae_eV": 0.0005982430209103215,
+            "cartesian_force_mae_eV_A": 0.016222167849871825,
+            "torque_mae_eV_rad": 0.004382124603409329,
+            "selection_score": 0.03870546827805332,
+            "min_angle_deg": 60.0,
+            "target_min_angle_deg": 60.0,
+            "barrier_meV": 135.79531258983775,
+            "target_barrier_meV": 138.2336729625422,
+            "periodicity_error_meV": 1.0234868508263162e-13,
+            "torsion_relative_energy_mae_eV": 0.0016604483807806608,
+            "stretch_mae_eV_A": 0.05094672911649348
+          },
+          "stretch_mae_eV_A": 0.05094672911649348
+        },
+        "test": {
+          "energy_mae_eV": 0.002350865367810239,
+          "cartesian_force_mae_eV_A": 0.04522969523334956,
+          "torque_mae_eV_rad": 0.006799123822940595,
+          "selection_score": 0.08612156826673592,
+          "1.505": {
+            "energy_mae_eV": 0.000558870559717972,
+            "cartesian_force_mae_eV_A": 0.014394410412842364,
+            "torque_mae_eV_rad": 0.0016450425877532003,
+            "selection_score": 0.02065528784149799,
+            "min_angle_deg": 60.0,
+            "target_min_angle_deg": 60.0,
+            "barrier_meV": 161.01680175363015,
+            "target_barrier_meV": 162.16978634656698,
+            "periodicity_error_meV": 5.342948306008566e-13,
+            "torsion_relative_energy_mae_eV": 0.0007724233862937928,
+            "stretch_mae_eV_A": 0.1508723680743922
+          },
+          "1.555": {
+            "energy_mae_eV": 0.004142860175902507,
+            "cartesian_force_mae_eV_A": 0.07606498005385676,
+            "torque_mae_eV_rad": 0.01195320505812799,
+            "selection_score": 0.1515878486919739,
+            "min_angle_deg": 60.0,
+            "target_min_angle_deg": 60.0,
+            "barrier_meV": 120.35721082487628,
+            "target_barrier_meV": 132.80982541209596,
+            "periodicity_error_meV": 1.1102230246251565e-13,
+            "torsion_relative_energy_mae_eV": 0.00797029868358493,
+            "stretch_mae_eV_A": 0.6282972822345089
+          },
+          "stretch_mae_eV_A": 0.38958482515445053
+        }
+      }
+    }
+  }
+}

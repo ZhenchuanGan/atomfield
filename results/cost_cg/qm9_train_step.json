@@ -1,0 +1,50 @@
+{
+  "data_sha256": "019b26563760ce366c323f93db338d13101a4c45d725a3bef00f46027fd3c309",
+  "torch": "2.12.0+cu130",
+  "nequip": "0.6.2",
+  "e3nn": "0.5.9",
+  "dtype": "float32",
+  "device": "cpu",
+  "logical_cpu": [
+    4
+  ],
+  "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900KF",
+  "threads": 1,
+  "interop_threads": 1,
+  "molecules": 64,
+  "atoms": 461,
+  "batch_size": 8,
+  "warmup_passes": 3,
+  "timed_passes": 7,
+  "timing": "Energy-only Adam, lr 0.003, original normalized residual energy loss. Eight optimizer updates per pass, fixed 64 molecules in stored training order. Trainable parameters and optimizer state evolve throughout warmup and timed passes; fresh coordinates and graphs, no validation, logging or checkpoint writing in timing.",
+  "models": {
+    "field_collected": {
+      "checkpoint": "results/tuning/field_lr0.003/best.pt",
+      "parameters": 103,
+      "seconds_per_64": [
+        0.01996203511953354,
+        0.019801472313702106,
+        0.019261043518781662,
+        0.019742964766919613,
+        0.019946559332311153,
+        0.01920408010482788,
+        0.01994926016777754
+      ],
+      "median_seconds": 0.019801472313702106
+    },
+    "nequip_l1": {
+      "checkpoint": "results/tuning/nequip_lr0.003/best.pt",
+      "parameters": 1110,
+      "seconds_per_64": [
+        0.022833628579974174,
+        0.022854210808873177,
+        0.022842240519821644,
+        0.02279790211468935,
+        0.02281064260751009,
+        0.02299725729972124,
+        0.022900238633155823
+      ],
+      "median_seconds": 0.022842240519821644
+    }
+  }
+}

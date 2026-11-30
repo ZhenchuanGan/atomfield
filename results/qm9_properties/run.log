@@ -1,0 +1,46 @@
+Start atomfield_multiscale 43 cuda:0
+Start painn 43 cuda:1
+Done painn 43
+Start mace 43 cuda:1
+Done atomfield_multiscale 43
+Start freecg 43 cuda:0
+Done mace 43
+Start atomfield_multiscale 44 cuda:1
+Failed freecg 43 /home/ganzhenchuan/code/atom_field_gnn/results/qm9_properties/freecg/seed43/process.log
+Start painn 44 cuda:0
+Done painn 44
+Start mace 44 cuda:0
+Done atomfield_multiscale 44
+Start freecg 44 cuda:1
+Done mace 44
+Start atomfield_multiscale 45 cuda:0
+Done atomfield_multiscale 45
+Start painn 45 cuda:0
+Done painn 45
+Start mace 45 cuda:0
+Done mace 45
+Start freecg 45 cuda:0
+Failed freecg 44 /home/ganzhenchuan/code/atom_field_gnn/results/qm9_properties/freecg/seed44/process.log
+Done freecg 45
+Traceback (most recent call last):
+  File "/home/ganzhenchuan/code/atom_field_gnn/benchmark_qm9_properties.py", line 296, in <module>
+    summarize(args)
+  File "/home/ganzhenchuan/code/atom_field_gnn/benchmark_qm9_properties.py", line 242, in summarize
+    scores = json.loads((path/"metrics.json").read_text())
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'results/qm9_properties/freecg/seed43/metrics.json'
+Traceback (most recent call last):
+  File "/home/ganzhenchuan/code/atom_field_gnn/run_qm9_properties.py", line 68, in <module>
+    subprocess.run([sys.executable,"benchmark_qm9_properties.py"],env=env,cwd=ROOT,check=True)
+  File "/home/ganzhenchuan/code/atom_field_gnn/run_qm9_properties.py", line 64, in main
+    with ThreadPoolExecutor(max_workers=len(gpus)) as pool:
+  File "/home/ganzhenchuan/miniconda3/envs/yolov5/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/ganzhenchuan/miniconda3/envs/yolov5/bin/python', 'benchmark_qm9_properties.py']' returned non-zero exit status 1.
+Retry freecg 43 cuda:0
+Done freecg 43 cuda:0
+Retry freecg 44 cuda:0
+Done freecg 44 cuda:0

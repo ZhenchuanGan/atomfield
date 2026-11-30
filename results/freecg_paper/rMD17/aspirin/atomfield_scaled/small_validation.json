@@ -1,0 +1,368 @@
+{
+  "scope": "32 train and 16 held exclusively from the 950 training rows; one seed; width-specific learning rates",
+  "widths": {
+    "16": {
+      "parameters": 2475,
+      "field_parameters": 1106,
+      "n_train": 32,
+      "n_held": 16,
+      "held_source_rows": [
+        94257,
+        84946,
+        90367,
+        150,
+        93167,
+        6637,
+        77659,
+        43559,
+        88864,
+        41409,
+        54067,
+        70246,
+        90252,
+        35380,
+        31193,
+        75280
+      ],
+      "train_source_rows": [
+        47798,
+        24394,
+        65927,
+        24389,
+        14079,
+        2125,
+        71420,
+        68931,
+        87797,
+        39484,
+        15304,
+        79925,
+        29848,
+        62625,
+        43090,
+        36574,
+        66252,
+        86943,
+        66712,
+        17150,
+        74537,
+        19778,
+        66807,
+        10498,
+        47380,
+        2813,
+        25051,
+        2228,
+        70019,
+        77861,
+        78595,
+        25467
+      ],
+      "seed": 43,
+      "field_lr": 0.0004,
+      "readout_lr": 0.0016,
+      "checkpoint_sha256": "51153eacee513403132b8405ee70973c69e4bbd9d490d9880bcbd180fe1d08e0",
+      "epoch": 16,
+      "field_change_l2": {
+        "embedding.weight": 0.009726249601182025,
+        "layers.0.gamma": 0.0065888834076494734,
+        "layers.0.log_tau": 0.0005685091018676758,
+        "layers.0.self_mix.weight": 0.017485789150721003,
+        "layers.0.neighbor_mix.weight": 0.021782332136335163,
+        "layers.1.gamma": 0.006889069002320309,
+        "layers.1.log_tau": 0.0008785128593444824,
+        "layers.1.self_mix.weight": 0.02215865107119073,
+        "layers.1.neighbor_mix.weight": 0.02493128597990746
+      },
+      "first": {
+        "epoch": 0,
+        "train": {
+          "energy_mae_eV": 0.15473468601703644,
+          "force_mae_eV_A": 0.9651276767253876,
+          "objective": 12.043808460235596,
+          "freecg_joint_loss_kcal": 848.1840765030635
+        },
+        "val": {
+          "energy_mae_eV": 0.21401038765907288,
+          "force_mae_eV_A": 0.9645999073982239,
+          "objective": 13.276976585388184,
+          "freecg_joint_loss_kcal": 823.0755233239108
+        },
+        "wall_s": 0.8828888647258282
+      },
+      "final": {
+        "epoch": 16,
+        "updates": 32,
+        "train_online": {
+          "energy_mae_eV": 0.10542794317007065,
+          "force_mae_eV_A": 0.6534113585948944,
+          "objective": 6.274859666824341,
+          "freecg_joint_loss_kcal": 448.16913994488203
+        },
+        "train": {
+          "energy_mae_eV": 0.10226504132151604,
+          "force_mae_eV_A": 0.6511954069137573,
+          "objective": 6.226114273071289,
+          "freecg_joint_loss_kcal": 446.0274900193497
+        },
+        "val": {
+          "energy_mae_eV": 0.20604868233203888,
+          "force_mae_eV_A": 0.6433629393577576,
+          "objective": 7.896093368530273,
+          "freecg_joint_loss_kcal": 429.70449776218425
+        },
+        "lr_field": 4e-05,
+        "lr_readout": 0.00016,
+        "epoch_seconds": 0.04444584157317877,
+        "wall_s": 1.6993302712216973
+      },
+      "dense_fp64_check": {
+        "source_row": 94257,
+        "energy_abs_delta_eV": 7.134789516461543e-06,
+        "max_force_component_delta_eV_A": 2.0316987130897246e-05
+      }
+    },
+    "128": {
+      "parameters": 141635,
+      "field_parameters": 66178,
+      "n_train": 32,
+      "n_held": 16,
+      "held_source_rows": [
+        94257,
+        84946,
+        90367,
+        150,
+        93167,
+        6637,
+        77659,
+        43559,
+        88864,
+        41409,
+        54067,
+        70246,
+        90252,
+        35380,
+        31193,
+        75280
+      ],
+      "train_source_rows": [
+        47798,
+        24394,
+        65927,
+        24389,
+        14079,
+        2125,
+        71420,
+        68931,
+        87797,
+        39484,
+        15304,
+        79925,
+        29848,
+        62625,
+        43090,
+        36574,
+        66252,
+        86943,
+        66712,
+        17150,
+        74537,
+        19778,
+        66807,
+        10498,
+        47380,
+        2813,
+        25051,
+        2228,
+        70019,
+        77861,
+        78595,
+        25467
+      ],
+      "seed": 43,
+      "field_lr": 5e-05,
+      "readout_lr": 6.4e-05,
+      "checkpoint_sha256": "a555fac9548331274abc0f72bbb5908cc06054f7fb031924f4f1129f52e04760",
+      "epoch": 16,
+      "field_change_l2": {
+        "embedding.weight": 0.002485257664936274,
+        "layers.0.gamma": 0.0014149762876020996,
+        "layers.0.log_tau": 4.565715789794922e-05,
+        "layers.0.self_mix.weight": 0.013965765813372982,
+        "layers.0.neighbor_mix.weight": 0.01633353127378709,
+        "layers.1.gamma": 0.0016770258987349551,
+        "layers.1.log_tau": 1.1205673217773438e-05,
+        "layers.1.self_mix.weight": 0.014439732607172325,
+        "layers.1.neighbor_mix.weight": 0.018109597310517037
+      },
+      "first": {
+        "epoch": 0,
+        "train": {
+          "energy_mae_eV": 0.15817195922136307,
+          "force_mae_eV_A": 0.9835380017757416,
+          "objective": 12.153068542480469,
+          "freecg_joint_loss_kcal": 860.254059115497
+        },
+        "val": {
+          "energy_mae_eV": 0.1915346384048462,
+          "force_mae_eV_A": 0.9900558590888977,
+          "objective": 13.475186347961426,
+          "freecg_joint_loss_kcal": 854.8593282661608
+        },
+        "wall_s": 0.9412182066589594
+      },
+      "final": {
+        "epoch": 16,
+        "updates": 32,
+        "train_online": {
+          "energy_mae_eV": 0.08964060992002487,
+          "force_mae_eV_A": 0.5870321094989777,
+          "objective": 4.742345094680786,
+          "freecg_joint_loss_kcal": 336.50708511031945
+        },
+        "train": {
+          "energy_mae_eV": 0.09035037085413933,
+          "force_mae_eV_A": 0.5812556445598602,
+          "objective": 4.686586618423462,
+          "freecg_joint_loss_kcal": 333.1071771964016
+        },
+        "val": {
+          "energy_mae_eV": 0.21607008576393127,
+          "force_mae_eV_A": 0.5953463912010193,
+          "objective": 6.884376049041748,
+          "freecg_joint_loss_kcal": 347.2279115042355
+        },
+        "lr_field": 5e-06,
+        "lr_readout": 6.4e-06,
+        "epoch_seconds": 0.20761421229690313,
+        "wall_s": 4.394692436791956
+      },
+      "dense_fp64_check": {
+        "source_row": 94257,
+        "energy_abs_delta_eV": 1.3235967400992976e-06,
+        "max_force_component_delta_eV_A": 1.5396524584737614e-05
+      }
+    },
+    "512": {
+      "parameters": 2237699,
+      "field_parameters": 1051138,
+      "n_train": 32,
+      "n_held": 16,
+      "held_source_rows": [
+        94257,
+        84946,
+        90367,
+        150,
+        93167,
+        6637,
+        77659,
+        43559,
+        88864,
+        41409,
+        54067,
+        70246,
+        90252,
+        35380,
+        31193,
+        75280
+      ],
+      "train_source_rows": [
+        47798,
+        24394,
+        65927,
+        24389,
+        14079,
+        2125,
+        71420,
+        68931,
+        87797,
+        39484,
+        15304,
+        79925,
+        29848,
+        62625,
+        43090,
+        36574,
+        66252,
+        86943,
+        66712,
+        17150,
+        74537,
+        19778,
+        66807,
+        10498,
+        47380,
+        2813,
+        25051,
+        2228,
+        70019,
+        77861,
+        78595,
+        25467
+      ],
+      "seed": 43,
+      "field_lr": 1.25e-05,
+      "readout_lr": 4e-06,
+      "checkpoint_sha256": "838c693f850af7783f5058abcf7d24bc7302828287e300b3f45bb33348487b4f",
+      "epoch": 16,
+      "field_change_l2": {
+        "embedding.weight": 0.0012986343771830328,
+        "layers.0.gamma": 0.0007041569776668969,
+        "layers.0.log_tau": 1.0371208190917969e-05,
+        "layers.0.self_mix.weight": 0.014600005131625703,
+        "layers.0.neighbor_mix.weight": 0.016202291244720623,
+        "layers.1.gamma": 0.0007844420002978329,
+        "layers.1.log_tau": 2.384185791015625e-07,
+        "layers.1.self_mix.weight": 0.014828338128241145,
+        "layers.1.neighbor_mix.weight": 0.0176034953622037
+      },
+      "first": {
+        "epoch": 0,
+        "train": {
+          "energy_mae_eV": 0.1657889261841774,
+          "force_mae_eV_A": 0.9978661835193634,
+          "objective": 12.680140972137451,
+          "freecg_joint_loss_kcal": 891.239041513579
+        },
+        "val": {
+          "energy_mae_eV": 0.2130523920059204,
+          "force_mae_eV_A": 0.9871309399604797,
+          "objective": 13.949522972106934,
+          "freecg_joint_loss_kcal": 853.8935328994828
+        },
+        "wall_s": 1.2771627213805914
+      },
+      "final": {
+        "epoch": 16,
+        "updates": 32,
+        "train_online": {
+          "energy_mae_eV": 0.09860089421272278,
+          "force_mae_eV_A": 0.5937264859676361,
+          "objective": 5.071603059768677,
+          "freecg_joint_loss_kcal": 356.1405435943023
+        },
+        "train": {
+          "energy_mae_eV": 0.09880272671580315,
+          "force_mae_eV_A": 0.5894690752029419,
+          "objective": 5.020867586135864,
+          "freecg_joint_loss_kcal": 353.911757040848
+        },
+        "val": {
+          "energy_mae_eV": 0.20211248099803925,
+          "force_mae_eV_A": 0.6002264022827148,
+          "objective": 6.680335998535156,
+          "freecg_joint_loss_kcal": 362.30517686327306
+        },
+        "lr_field": 1.25e-06,
+        "lr_readout": 4e-07,
+        "epoch_seconds": 1.0192954363301396,
+        "wall_s": 18.767066545784473
+      },
+      "dense_fp64_check": {
+        "source_row": 94257,
+        "energy_abs_delta_eV": 6.927168723740162e-07,
+        "max_force_component_delta_eV_A": 4.220175108926583e-06
+      }
+    }
+  }
+}

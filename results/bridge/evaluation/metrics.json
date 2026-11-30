@@ -1,0 +1,524 @@
+{
+  "data_sha256": {
+    "data/qm9_small.npz": "019b26563760ce366c323f93db338d13101a4c45d725a3bef00f46027fd3c309",
+    "data/qm9_fresh.npz": "4fc27ec3bccec5f9bd211a6a212a98c5c71608ab91bde1a2d85ecad826bc47b8"
+  },
+  "checkpoints": {
+    "full_seed43": {
+      "path": "results/bridge/full_seed43/best.pt",
+      "sha256": "fd4ec91e5bce31e362c1a8313051fcccbfe1cd327b3819f73623051ddd8d4f7f",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 43,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "full"
+      }
+    },
+    "center_gaussian_seed43": {
+      "path": "results/bridge/center_gaussian_seed43/best.pt",
+      "sha256": "ba61366557b8a94dc927194ca3803e14251e7b838864e705f3690e625838fc0c",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 43,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "center_gaussian"
+      }
+    },
+    "full_seed44": {
+      "path": "results/bridge/full_seed44/best.pt",
+      "sha256": "c39bd8bcbc5078ba43325337276139615a913a4b650d135466c5e4c23feea93a",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 44,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "full"
+      }
+    },
+    "center_gaussian_seed44": {
+      "path": "results/bridge/center_gaussian_seed44/best.pt",
+      "sha256": "8d7185cf3af5850a65db6b54a1621e237e023b190df2488dfe77b497d5feeabf",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 44,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "center_gaussian"
+      }
+    },
+    "full_seed45": {
+      "path": "results/bridge/full_seed45/best.pt",
+      "sha256": "2497612685e35516e56b1cbf2152764f8e9bc629c1b44a3b4aa10ea4dfc896cf",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 45,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "full"
+      }
+    },
+    "center_gaussian_seed45": {
+      "path": "results/bridge/center_gaussian_seed45/best.pt",
+      "sha256": "6699a72f23e0f18f0a24ee296184b2819f047092f77073e1d3bf534a451d787d",
+      "config": {
+        "model": "field",
+        "depth": 2,
+        "no_square": false,
+        "zero_readout": false,
+        "cutoff": 3.0,
+        "seed": 45,
+        "lr": 0.003,
+        "max_epochs": 200,
+        "patience": 0,
+        "batch_size": 8,
+        "threads": 1,
+        "interlayer": "center_gaussian"
+      }
+    }
+  },
+  "reference_eV": [
+    -2.776757063707978,
+    -6.397046928096639,
+    -3.9660135440463824,
+    -4.152866582079979,
+    -3.50174452899929
+  ],
+  "species": [
+    1,
+    6,
+    7,
+    8,
+    9
+  ],
+  "split_ids": {
+    "old_test": [
+      116,
+      109,
+      485,
+      790,
+      8962,
+      23876,
+      325,
+      189,
+      7,
+      23859,
+      12,
+      4220,
+      171,
+      34,
+      28,
+      144
+    ],
+    "fresh": [
+      9,
+      17,
+      20,
+      23,
+      166,
+      177,
+      324,
+      724,
+      725,
+      773,
+      828,
+      21754
+    ]
+  },
+  "scores": {
+    "composition": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.5741794419650412,
+        "rmse_eV": 0.6950155687601495,
+        "mae_eV_per_atom": 0.07738317599618844,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.9879307357520141,
+        "rmse_eV": 1.1564027316283088,
+        "mae_eV_per_atom": 0.14340579881169732,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.8396066883238618,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": 0.0,
+              "abs_error_eV": 0.8396066883238618
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.8396066883238618,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": 0.0,
+            "abs_error_eV": 0.8396066883238618
+          }
+        ]
+      }
+    },
+    "full_seed43": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.2677509826254221,
+        "rmse_eV": 0.37992369263840803,
+        "mae_eV_per_atom": 0.0359973648166991,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.5056492422172987,
+        "rmse_eV": 0.6814832792059837,
+        "mae_eV_per_atom": 0.07140195801227113,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.42158211677944024,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": 1.261188805103302,
+              "abs_error_eV": 0.42158211677944024
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.42158211677944024,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": 1.261188805103302,
+            "abs_error_eV": 0.42158211677944024
+          }
+        ]
+      }
+    },
+    "center_gaussian_seed43": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.38811055769620695,
+        "rmse_eV": 0.49808888773126764,
+        "mae_eV_per_atom": 0.05142279371334696,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.41868276283388983,
+        "rmse_eV": 0.538388010163844,
+        "mae_eV_per_atom": 0.05816957508725084,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.2377314707604583,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": 1.07733815908432,
+              "abs_error_eV": 0.2377314707604583
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.2377314707604583,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": 1.07733815908432,
+            "abs_error_eV": 0.2377314707604583
+          }
+        ]
+      }
+    },
+    "full_seed44": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.605850310345845,
+        "rmse_eV": 0.7018994029063629,
+        "mae_eV_per_atom": 0.08156231624743382,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.9892525072445751,
+        "rmse_eV": 1.1908253682257581,
+        "mae_eV_per_atom": 0.14320869890706414,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.7192702302368943,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": 0.12033645808696747,
+              "abs_error_eV": 0.7192702302368943
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.7192702302368943,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": 0.12033645808696747,
+            "abs_error_eV": 0.7192702302368943
+          }
+        ]
+      }
+    },
+    "center_gaussian_seed44": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.565064352291311,
+        "rmse_eV": 0.7103051290982373,
+        "mae_eV_per_atom": 0.07624249393790578,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.9535961891760708,
+        "rmse_eV": 1.1090830623773411,
+        "mae_eV_per_atom": 0.1387315374393975,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.8282237061890427,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": 0.01138298213481903,
+              "abs_error_eV": 0.8282237061890427
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.8282237061890427,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": 0.01138298213481903,
+            "abs_error_eV": 0.8282237061890427
+          }
+        ]
+      }
+    },
+    "full_seed45": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.6233767344683094,
+        "rmse_eV": 0.7546548579896917,
+        "mae_eV_per_atom": 0.08513513689379035,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 1.0188476004253106,
+        "rmse_eV": 1.2074454421784717,
+        "mae_eV_per_atom": 0.1476862013526214,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.8468216517599885,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": -0.007214963436126709,
+              "abs_error_eV": 0.8468216517599885
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.8468216517599885,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": -0.007214963436126709,
+            "abs_error_eV": 0.8468216517599885
+          }
+        ]
+      }
+    },
+    "center_gaussian_seed45": {
+      "old_test": {
+        "n": 16,
+        "mae_eV": 0.6004629212493551,
+        "rmse_eV": 0.743730246030377,
+        "mae_eV_per_atom": 0.08159085737457558,
+        "isomers": {
+          "n_pairs": 0,
+          "n_formulas": 0,
+          "gap_mae_eV": null,
+          "pairs": []
+        }
+      },
+      "fresh": {
+        "n": 12,
+        "mae_eV": 0.9804119401226717,
+        "rmse_eV": 1.1630264068708875,
+        "mae_eV_per_atom": 0.14230040879417036,
+        "isomers": {
+          "n_pairs": 1,
+          "n_formulas": 1,
+          "gap_mae_eV": 0.8418531128796403,
+          "pairs": [
+            {
+              "formula": "C2H2N4",
+              "id_i": 724,
+              "id_j": 725,
+              "true_j_minus_i_eV": 0.8396066883238618,
+              "pred_j_minus_i_eV": -0.0022464245557785034,
+              "abs_error_eV": 0.8418531128796403
+            }
+          ]
+        }
+      },
+      "pooled_isomers": {
+        "n_pairs": 1,
+        "n_formulas": 1,
+        "gap_mae_eV": 0.8418531128796403,
+        "pairs": [
+          {
+            "formula": "C2H2N4",
+            "id_i": 724,
+            "id_j": 725,
+            "true_j_minus_i_eV": 0.8396066883238618,
+            "pred_j_minus_i_eV": -0.0022464245557785034,
+            "abs_error_eV": 0.8418531128796403
+          }
+        ]
+      }
+    }
+  },
+  "selected_runs": {
+    "full_seed43": "full_seed43",
+    "center_gaussian_seed43": "center_gaussian_seed43",
+    "full_seed44": "full_seed44",
+    "center_gaussian_seed44": "center_gaussian_seed44",
+    "full_seed45": "full_seed45",
+    "center_gaussian_seed45": "center_gaussian_seed45"
+  }
+}

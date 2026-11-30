@@ -1,0 +1,51 @@
+{
+  "provenance": {
+    "seed": 44,
+    "channels": 16,
+    "steps": 0,
+    "cutoff_A": 3.0,
+    "widths_A": [
+      0.25,
+      0.5,
+      0.85
+    ],
+    "source_sha256": "6efe3d2454c1a9215efe2bf271c58084ae556afa188a740ae06955bf43456ee8",
+    "split_sha256": "daa294f6544770fd3253142c3ace3bdee9fb213b29ad2e714633c926603c4c91",
+    "n_train": 950,
+    "n_val": 50
+  },
+  "readout": "multiscale_mixed",
+  "widths": {
+    "16": {
+      "train": {
+        "energy_mae_eV": 0.020837214514988437,
+        "force_mae_eV_A": 0.10077508151817562,
+        "force_rmse_eV_A": 0.1384691240752526,
+        "force_norm_ratio": 0.9976889186717192,
+        "force_cosine": 0.9940468255873618,
+        "energy_loss": 0.009765163160463315,
+        "force_loss": 0.011883925361665798,
+        "joint_loss": 0.021649088522129115,
+        "selection_score": 0.15654439741880177
+      },
+      "val": {
+        "energy_mae_eV": 0.03377297423787241,
+        "force_mae_eV_A": 0.10111830265160744,
+        "force_rmse_eV_A": 0.14003583320718754,
+        "force_norm_ratio": 0.992110292726913,
+        "force_cosine": 0.9938760733409985,
+        "energy_loss": 0.024363023622049545,
+        "force_loss": 0.012154368103471732,
+        "joint_loss": 0.03651739172552128,
+        "selection_score": 0.2047445236955881
+      },
+      "val_oracle_basis_mae_eV_A": 0.03870855464663422,
+      "val_oracle_deployed_mae_eV_A": 0.06312014154035923,
+      "rank": 1368,
+      "coefficients": 1368,
+      "selected_head": "multiscale_mixed",
+      "checkpoint_sha256": "9c89758140348855abdbd6c51e6e52e95de9dd973d873a44cbf2b99f10fe2a6c",
+      "fit_seconds": 2343.164809542708
+    }
+  }
+}

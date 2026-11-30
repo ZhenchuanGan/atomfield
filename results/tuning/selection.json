@@ -1,0 +1,122 @@
+{
+  "field_selected": {
+    "run": "field_lr0.003",
+    "checkpoint": "results/tuning/field_lr0.003/best.pt",
+    "config": {
+      "model": "field",
+      "depth": 2,
+      "no_square": false,
+      "zero_readout": false,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.003,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 193,
+    "val_mae_eV": 0.2642886420497248,
+    "sha256": "4cc95008fa99ff710cf3c0dfab765407bc506ae041f005d637c47b838e019f19"
+  },
+  "nequip_selected": {
+    "run": "nequip_lr0.003",
+    "checkpoint": "results/tuning/nequip_lr0.003/best.pt",
+    "config": {
+      "model": "nequip",
+      "depth": 2,
+      "no_square": false,
+      "zero_readout": false,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.003,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 200,
+    "val_mae_eV": 0.2285448033519788,
+    "sha256": "b6860cfcefffd5e9843b4e0b58ee80f26f7e98a868fdd718cf802759e3ec2398"
+  },
+  "field_lr0.001": {
+    "run": "field_lr0.001",
+    "checkpoint": "results/tuning/field_lr0.001/best.pt",
+    "config": {
+      "model": "field",
+      "depth": 2,
+      "no_square": false,
+      "zero_readout": false,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.001,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 200,
+    "val_mae_eV": 0.7716082850343693,
+    "sha256": "d097e57a489d592e66dab8136435ad39fcee14ce2d647862bbe309006be5218b"
+  },
+  "field_zero": {
+    "run": "field_zero",
+    "checkpoint": "results/tuning/field_zero/best.pt",
+    "config": {
+      "model": "field",
+      "depth": 2,
+      "no_square": false,
+      "zero_readout": true,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.001,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 2,
+    "val_mae_eV": 0.8312038983818522,
+    "sha256": "eb5066aca8f3ebc07dae1fa4d07f2658b482e12eaa9fa4bac355ffeedc432c4b"
+  },
+  "field_no_square": {
+    "run": "field_no_square",
+    "checkpoint": "results/tuning/field_no_square/best.pt",
+    "config": {
+      "model": "field",
+      "depth": 2,
+      "no_square": true,
+      "zero_readout": false,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.001,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 106,
+    "val_mae_eV": 0.8344330166106257,
+    "sha256": "9b80cd146bb4669594fe9c367e2300b29e5035d7b95c369297f0f9c577d1f539"
+  },
+  "field_depth1": {
+    "run": "field_depth1",
+    "checkpoint": "results/tuning/field_depth1/best.pt",
+    "config": {
+      "model": "field",
+      "depth": 1,
+      "no_square": false,
+      "zero_readout": false,
+      "cutoff": 3.0,
+      "seed": 43,
+      "lr": 0.001,
+      "max_epochs": 200,
+      "patience": 20,
+      "batch_size": 8,
+      "threads": 1
+    },
+    "best_epoch": 45,
+    "val_mae_eV": 0.7644064624573075,
+    "sha256": "d187691acc3e935fe573af2df4f1e8f0f37a8f91a5df0a5e578595b98eeed908"
+  }
+}

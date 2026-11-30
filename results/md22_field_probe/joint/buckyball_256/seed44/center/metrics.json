@@ -1,0 +1,29 @@
+{
+  "panel": "buckyball_256",
+  "seed": 44,
+  "model": "center",
+  "ridge": 1e-10,
+  "data_sha256": "85a31d094b50f8f034d98c0d23212205a20e33c814441a540e5e973a819c2693",
+  "source_checkpoint_sha256": "1e379b03a4e03315929afd305936ee070f6fb01a46bc5b93d388eed0eb1b1a24",
+  "checkpoint_sha256": "ef78a9db73f08662aadffa05266698eaca1ee0befa6e9ff55fad7032a4aebc51",
+  "steps": 2,
+  "lr": 0.0003,
+  "best_step": 2,
+  "test": {
+    "energy_mae_eV": 0.29406881701007137,
+    "force_mae_eV_A": 0.4451696210560817,
+    "force_rmse_eV_A": 0.5988020555946175,
+    "force_norm_ratio": 0.807232097756438,
+    "force_cosine": 0.8455794482105808,
+    "energy_loss": 0.3072430026228491,
+    "force_loss": 0.31799896054288934,
+    "joint_loss": 0.6252419631657384,
+    "selection_score": 0.8483448644116001,
+    "projected_force_rmse_eV_A": {
+      "stretch": 0.5171537537544183,
+      "bend": 0.29678892854700045
+    }
+  },
+  "training_wall_seconds": 39.137142825871706,
+  "device": "cuda:1"
+}

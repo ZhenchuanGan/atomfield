@@ -1,0 +1,33 @@
+{
+  "check": "CPU explicit local Gaussian product and convolution vs exported accelerated predictions",
+  "angle_deg": [
+    0,
+    128,
+    136,
+    180
+  ],
+  "weights": "validation-selected",
+  "by_seed": {
+    "43": {
+      "selected_epoch": 199,
+      "max_abs_rel_energy_diff_eV": 1.9095836023552692e-14,
+      "max_abs_torque_diff_eV_rad": 8.326672684688674e-16,
+      "signed_E180_E128_meV": -19.001181253816224,
+      "torque_136_eV_rad": 0.040888281076833954
+    },
+    "44": {
+      "selected_epoch": 199,
+      "max_abs_rel_energy_diff_eV": 5.329070518200751e-15,
+      "max_abs_torque_diff_eV_rad": 3.3306690738754696e-16,
+      "signed_E180_E128_meV": -43.07237049892265,
+      "torque_136_eV_rad": 0.08379781777220674
+    },
+    "45": {
+      "selected_epoch": 198,
+      "max_abs_rel_energy_diff_eV": 2.1316282072803006e-14,
+      "max_abs_torque_diff_eV_rad": 9.43689570931383e-16,
+      "signed_E180_E128_meV": -43.492675813027404,
+      "torque_136_eV_rad": 0.08485786743718982
+    }
+  }
+}

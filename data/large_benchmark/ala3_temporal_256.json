@@ -1,0 +1,176 @@
+{
+  "name": "ala3_temporal_256",
+  "atoms": 42,
+  "source_rows": 85099,
+  "source_filename": "af-ala3.parquet",
+  "raw_sha256": "ad517c75e62c49d31146274ecf31735e4bff2efeefe2af1bc41b2bc0bea867cf",
+  "subset_sha256": "852c7f0254e1a9c9d1408e6cd8858a1755a290eb3f1ff0a18a99803e1ace3bd7",
+  "output_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "layout": "pos/force [352,42,3]",
+  "primary_source": "https://huggingface.co/datasets/colabfit/MD22_Ac_Ala3_NHMe/resolve/main/co/co_0.parquet",
+  "mirror_repository": "https://huggingface.co/datasets/colabfit/MD22_Ac_Ala3_NHMe",
+  "original_dataset": "https://www.sgdml.org/",
+  "primary_paper": "https://doi.org/10.1126/sciadv.adf0873",
+  "source_units_reference": "https://materials.colabfit.org/docs/units",
+  "method": "MD22 PBE+MBD; ColabFit curated MD22 data",
+  "input_units": {
+    "pos": "Angstrom",
+    "energy": "eV/molecule",
+    "force": "eV/Angstrom"
+  },
+  "energy_force_multiplier": 1.0,
+  "frame_id_source": "numeric suffix of original MD22 frame name in ColabFit names column",
+  "source_frame_min": 0,
+  "source_frame_max": 85108,
+  "absent_frame_ids_within_source_span": 10,
+  "split_method": "Divide each predeclared native-trajectory-time interval into equal-duration bins. Select the available unused frame closest to each bin midpoint, resolving ties by earlier time. Only frame identity and time determine selection.",
+  "window_rationale": "Use the two time gaps in the earlier Ala3 protocols. Retain a one-percentage-point guard at the margins of each gap. Reserve a two-percentage-point guard between validation and test. Test is a single later window on the same trajectory.",
+  "blocks": [
+    {
+      "split": "train",
+      "samples": 256,
+      "fraction_range": [
+        0.56,
+        0.64
+      ]
+    },
+    {
+      "split": "val",
+      "samples": 32,
+      "fraction_range": [
+        0.76,
+        0.78
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 64,
+      "fraction_range": [
+        0.8,
+        0.84
+      ]
+    }
+  ],
+  "frame_spans": {
+    "train": [
+      47674,
+      54456
+    ],
+    "val": [
+      64709,
+      66358
+    ],
+    "test": [
+      68114,
+      71465
+    ]
+  },
+  "split_frame_sha256": {
+    "train": "0020fa53e05787b62f8e59ffa582e0fef82bfd32e8359ac25a621c921725e967",
+    "val": "b91437abfcaef0fbdba26aca114a601104a5d6b4ed092fd306cea517f3c659e5",
+    "test": "0f4f039773521382e5312bbfe42f48391118afb1461a86481fe39892fa6a1f9b"
+  },
+  "historical_panels": {
+    "ala3": {
+      "subset_sha256": "5c570802f8820c9b17b85617d4cdb9a8a11d4bb3a90ed9928fee4f4e3abb4514",
+      "frame_spans": {
+        "train": [
+          731,
+          46077
+        ],
+        "val": [
+          55850,
+          63300
+        ],
+        "test": [
+          72741,
+          84710
+        ]
+      },
+      "blocks": [
+        {
+          "split": "train",
+          "samples": 32,
+          "fraction_range": [
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "split": "val",
+          "samples": 8,
+          "fraction_range": [
+            0.65,
+            0.75
+          ]
+        },
+        {
+          "split": "test",
+          "samples": 16,
+          "fraction_range": [
+            0.85,
+            1.0
+          ]
+        }
+      ]
+    },
+    "ala3_256": {
+      "subset_sha256": "a10479e08ace22ef9f77da6a09c8bc6807000a53ea427d6fc5290ae087e64d38",
+      "frame_spans": {
+        "train": [
+          91,
+          46719
+        ],
+        "val": [
+          55454,
+          63699
+        ],
+        "test": [
+          72442,
+          85009
+        ]
+      },
+      "blocks": [
+        {
+          "split": "train",
+          "samples": 256,
+          "fraction_range": [
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "split": "val",
+          "samples": 32,
+          "fraction_range": [
+            0.65,
+            0.75
+          ]
+        },
+        {
+          "split": "test",
+          "samples": 64,
+          "fraction_range": [
+            0.85,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "unique_previously_selected_frames": 408,
+  "historical_frame_overlap": 0,
+  "minimum_frame_distance_from_any_historical_example": {
+    "train": 955,
+    "val": 1010,
+    "test": 977
+  },
+  "unused_frames_between_selected_spans": {
+    "train_to_val": 10252,
+    "val_to_test": 1755
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "panel": "ala3_temporal_256",
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "data_sha256": "852c7f0254e1a9c9d1408e6cd8858a1755a290eb3f1ff0a18a99803e1ace3bd7",
+  "radius_graph_sha256": "64140bee0828cd19ef72eda9938adf24d8893eb5a6d17981dc397e444995ebab",
+  "protocol_sha256": "7473f9d63c501f901f0c69679148324ddfb1ec1247ddedc2967dbfc454d4b107",
+  "methods": {
+    "full": {
+      "force_mae_eV_A": 0.47347810312207245,
+      "force_rmse_eV_A": 0.6601122607790443,
+      "energy_mae_eV": 0.17752582100717973,
+      "energy_rmse_eV": 0.22596769469257016,
+      "wall_seconds": 141.2268984771023
+    },
+    "spherical": {
+      "force_mae_eV_A": 0.4571323100717228,
+      "force_rmse_eV_A": 0.6488815028643075,
+      "energy_mae_eV": 0.1875196512759203,
+      "energy_rmse_eV": 0.24266044434291567,
+      "wall_seconds": 129.07987726914385
+    }
+  },
+  "paired": [
+    {
+      "seed": 43,
+      "full_step": 8,
+      "spherical_step": 8,
+      "shell_minus_full_force_mae_eV_A": -0.004952768364150356,
+      "shell_minus_full_energy_mae_eV": 0.022432184579997738,
+      "frames_lower_force_mae_full": 25,
+      "frames_lower_energy_ae_full": 39
+    },
+    {
+      "seed": 44,
+      "full_step": 8,
+      "spherical_step": 8,
+      "shell_minus_full_force_mae_eV_A": -0.04441570341225227,
+      "shell_minus_full_energy_mae_eV": -0.006101381906319148,
+      "frames_lower_force_mae_full": 2,
+      "frames_lower_energy_ae_full": 33
+    },
+    {
+      "seed": 45,
+      "full_step": 3,
+      "spherical_step": 8,
+      "shell_minus_full_force_mae_eV_A": 0.000331092625353413,
+      "shell_minus_full_energy_mae_eV": 0.01365068813254311,
+      "frames_lower_force_mae_full": 35,
+      "frames_lower_energy_ae_full": 32
+    }
+  ],
+  "shell_minus_full_force_mae_eV_A": -0.016345793050349736,
+  "shell_minus_full_energy_mae_eV": 0.009993830268740567,
+  "force_interval": [
+    -0.021875146588600045,
+    -0.010454515622690978
+  ],
+  "energy_interval": [
+    -0.008686072361480038,
+    0.02910116607353075
+  ],
+  "interval": "95% paired circular four-frame bootstrap on chronological test frames, 4096 draws; conditional on these three initializations and this trajectory window."
+}

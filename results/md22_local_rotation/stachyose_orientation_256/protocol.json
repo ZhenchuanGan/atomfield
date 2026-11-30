@@ -1,0 +1,24 @@
+{
+  "panel": "stachyose_orientation_256",
+  "seeds": [
+    43,
+    44
+  ],
+  "checkpoint_sha256": {
+    "43": "e84ea79dd40795a51128f2013ef510e046220582a200d368c08a5529c26db772",
+    "44": "986a9dcdcaf1268fa96027e17c277996a3deec5953d3ba486b663731a6bb5129"
+  },
+  "subset_sha256": "01251ce4918eb6a2b664a6d0726ef87f3933472f7ab18e039ce16a5a78286ab1",
+  "test_ids_sha256": "2e0960f050fedabc55a9f12e822345731662ecc138801d39110a7e1db6afef55",
+  "reference": "All 64 original test frames; selected for this follow-up because the full and spherical arms were previously compared on these frames.",
+  "bank_seed": 61031,
+  "draws": 16,
+  "variants": [
+    "haar",
+    "10deg"
+  ],
+  "intervention": "For each frame and draw independently rotate each sender about its atom using one SO(3) matrix shared by all its Gaussians and channels, before self or neighbour translation in layer two. Leave the molecular coordinates and frozen parameters fixed. Derive force as minus the full derivative with respect to atomic coordinates holding each sampled matrix fixed in the lab frame.",
+  "rotation_bank": "NumPy default_rng(SeedSequence([61031, native frame ID])). Gaussian unit quaternions in xyzw order transformed by scipy Rotation. Small-angle arm uses the signed axes from the corresponding Haar rotations, normalized to ten degrees. Same bank for every checkpoint.",
+  "primary": "Mean over draws of full Cartesian test force-component MAE after independent uniform rotations minus unrotated baseline; also report the difference relative to identity through the same code and mean absolute energy change. Ten-degree perturbations probe local sensitivity.",
+  "controls": "Compare identity to original implementation and archive, require max per-frame component mean force difference <0.001 eV/A and max molecule energy difference <0.02 eV. Check joint rotation and translation with conjugated Q on test ordinals 0,31,63. Frame-conditional paired block uncertainty; no population claim or new test set."
+}

@@ -1,0 +1,149 @@
+{
+  "method": "At each signed perturbation re-solve the train-only quadratic energy/force readout.",
+  "quadrature": {
+    "radial_order": 12,
+    "angular_order": 16,
+    "grid_step_A": 0.08
+  },
+  "directions": {
+    "first_width": {
+      "precision": "float64",
+      "frames": 16,
+      "weights": 28,
+      "rank": 28,
+      "stationarity": 1.7792692939226128e-14,
+      "profiled_loss": 0.16025627136530335,
+      "energy_directional": -0.22796592937319315,
+      "force_directional": 0.0738826051065049,
+      "envelope_derivative": -0.15408332426668825,
+      "central_differences": [
+        {
+          "step": 0.0001,
+          "refitted_central_derivative": -0.1540833079102799,
+          "absolute_error": 1.6356408338857875e-08
+        },
+        {
+          "step": 3e-05,
+          "refitted_central_derivative": -0.1540833227994809,
+          "absolute_error": 1.4672073556099008e-09
+        },
+        {
+          "step": 1e-05,
+          "refitted_central_derivative": -0.15408332407207403,
+          "absolute_error": 1.946142136333151e-10
+        },
+        {
+          "step": 1e-06,
+          "refitted_central_derivative": -0.1540833250296414,
+          "absolute_error": 7.629531451058824e-10
+        }
+      ]
+    },
+    "second_width": {
+      "precision": "float64",
+      "frames": 16,
+      "weights": 28,
+      "rank": 28,
+      "stationarity": 1.7792692939226128e-14,
+      "profiled_loss": 0.16025627136530335,
+      "energy_directional": -1.0512968311836581,
+      "force_directional": 1.0853567879264752,
+      "envelope_derivative": 0.03405995674281703,
+      "central_differences": [
+        {
+          "step": 0.0001,
+          "refitted_central_derivative": 0.03406772922376344,
+          "absolute_error": 7.772480946410809e-06
+        },
+        {
+          "step": 3e-05,
+          "refitted_central_derivative": 0.03405496333449184,
+          "absolute_error": 4.993408325271176e-06
+        },
+        {
+          "step": 1e-05,
+          "refitted_central_derivative": 0.03410175266893578,
+          "absolute_error": 4.179592611874838e-05
+        },
+        {
+          "step": 1e-06,
+          "refitted_central_derivative": 0.0340599837361788,
+          "absolute_error": 2.699336176803513e-08
+        }
+      ]
+    },
+    "embedding_and_mixing": {
+      "precision": "float64",
+      "frames": 16,
+      "weights": 28,
+      "rank": 28,
+      "stationarity": 1.7792692939226128e-14,
+      "profiled_loss": 0.16025627136530335,
+      "energy_directional": -0.14430555714793314,
+      "force_directional": 0.06244550898062547,
+      "envelope_derivative": -0.08186004816730766,
+      "central_differences": [
+        {
+          "step": 0.0001,
+          "refitted_central_derivative": -0.08186004981342032,
+          "absolute_error": 1.6461126559064176e-09
+        },
+        {
+          "step": 3e-05,
+          "refitted_central_derivative": -0.08186004829269233,
+          "absolute_error": 1.2538466792610947e-10
+        },
+        {
+          "step": 1e-05,
+          "refitted_central_derivative": -0.0818600481636289,
+          "absolute_error": 3.678758686564976e-12
+        },
+        {
+          "step": 1e-06,
+          "refitted_central_derivative": -0.08186004707422256,
+          "absolute_error": 1.0930851015999998e-09
+        }
+      ]
+    }
+  },
+  "refined_second_width": {
+    "quadrature": {
+      "radial_order": 18,
+      "angular_order": 24,
+      "grid_step": 0.05
+    },
+    "check": {
+      "precision": "float64",
+      "frames": 16,
+      "weights": 28,
+      "rank": 28,
+      "stationarity": 1.0075016462545073e-14,
+      "profiled_loss": 0.16025622091521258,
+      "energy_directional": -1.0513033172973691,
+      "force_directional": 1.0853642678331583,
+      "envelope_derivative": 0.03406095053578917,
+      "central_differences": [
+        {
+          "step": 0.0001,
+          "refitted_central_derivative": 0.03405452804611242,
+          "absolute_error": 6.422489676749521e-06
+        },
+        {
+          "step": 3e-05,
+          "refitted_central_derivative": 0.03405283196117326,
+          "absolute_error": 8.118574615911811e-06
+        },
+        {
+          "step": 1e-05,
+          "refitted_central_derivative": 0.03406360831043065,
+          "absolute_error": 2.6577746414790937e-06
+        },
+        {
+          "step": 1e-06,
+          "refitted_central_derivative": 0.034060950504510856,
+          "absolute_error": 3.1278313272764535e-11
+        }
+      ]
+    }
+  }
+}
